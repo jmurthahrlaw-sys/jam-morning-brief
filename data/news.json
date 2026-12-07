@@ -1,15 +1,471 @@
 [
   {
-    "id": "49316b540878f7c79ee09f15",
-    "title": "Watch: What hurdles remain before a new Israeli government forms?",
+    "id": "267fa6e3004c6fd1101fd331",
+    "title": "Zelensky warns UK that Russia 'hates you'",
+    "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+    "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-07T07:41:57+00:00",
+    "collected_at": "2026-12-07T08:11:07.185335+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "663ab77deaacf4e287dc570a",
+    "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+    "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+    "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-07T07:39:15+00:00",
+    "collected_at": "2026-12-07T08:11:07.186603+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "3ea39b426c48c8d722a58266",
+    "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
+    "url": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit",
+    "summary": "Begay was among some 400 Navajo men recruited by the U.S. Marine Corps during World War II to learn a complex military code based on the then-unwritten Navajo language.",
+    "source": "NPR Top Stories",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T07:28:30+00:00",
+    "collected_at": "2026-12-07T08:11:07.125517+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "1cbbcdcb9dfdea8fe1e93d76",
+    "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+    "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+    "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-07T07:27:16+00:00",
+    "collected_at": "2026-12-07T08:11:07.186850+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "3b12e3c176e0e9db40de7eb0",
+    "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+    "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+    "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-07T07:11:13+00:00",
+    "collected_at": "2026-12-07T08:11:07.187604+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "2367a51394c6ea78abde4968",
+    "title": "Norway government in last-minute budget talks to avert collapse - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmVLbmJveTYzb3FaN1VqUGFHWk5wRF9mSWVmMlp3Qk40SENMZ1AtM1RPRDI0Yms5azdsUlM4RFAyWHpiclYzb0F0Y2IwX0JUOG9RazVGamVHaXV1RVkwcUxFSXBFM2hxSm1YN1VvMEdoZ0ZDVFBEY2Y1VVI2Wlg4ZlNzRi1aTU9PMk5HMjlGTlY3UDNsM1NaMTBZT2xYQmRSLVRBVFdDVWtmUQ?oc=5",
+    "summary": "Norway government in last-minute budget talks to avert collapse Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T06:47:51+00:00",
+    "collected_at": "2026-12-07T08:11:08.367649+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "1489194659e97c8f6164c552",
+    "title": "Taiwan working with US to investigate transshipment of AI servers to China - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
+    "summary": "Taiwan working with US to investigate transshipment of AI servers to China Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T06:25:47+00:00",
+    "collected_at": "2026-12-07T08:11:08.375748+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "951d978f0f551f0fb8e8aa29",
+    "title": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pMVZfY29yYzNodGpEYXRVVF85TE52LXRSRURtdmVoVGpmNnotSXFJSzdtX3YweDdrZ0VLUG1mLUNvY1lURW5ZdUc4QzkyU2x5Ri15cVp1Q21ub3BUeGoyZWNxV0dqeHl3VVBtaVlJVEVubGc2QUR0R2IzdXJVc3M?oc=5",
+    "summary": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T06:17:09+00:00",
+    "collected_at": "2026-12-07T08:11:08.372425+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "333f158c1223bc20206ccf9a",
+    "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+    "summary": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T05:57:09+00:00",
+    "collected_at": "2026-12-07T08:11:08.370502+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "b53a5092451bf8b93925d896",
+    "title": "'Russia hates the UK': Zelensky warns during visit - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wZHp1ekVfV2x6UkVzcXV1WlRtM09YY2xHQjhfZjEyQUNzMC1qMHI1NEdMYWpXNFYyaFBZbXNVOUkxc29peXU0NnR2Y1JXaEtRa05USHlCX0g1VFU?oc=5",
+    "summary": "'Russia hates the UK': Zelensky warns during visit BBC",
+    "source": "BBC",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T05:49:18+00:00",
+    "collected_at": "2026-12-07T08:11:08.375132+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "0d1297f392b83f784cb89504",
+    "title": "Gold falls as firm dollar shifts focus to Fed meeting - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
+    "summary": "Gold falls as firm dollar shifts focus to Fed meeting Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T05:33:11+00:00",
+    "collected_at": "2026-12-07T08:11:08.375440+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "1a8642035e897a8201b2aae3",
+    "title": "Nepal flood survivors seethe as aid lags 100 days after thousands killed - AP News",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbm1zTEpDd0ZzZDlreUxvREljOTVhZUh0S214Z0V5d3NpWTVBd1ZIS3NUMmZ6X2g5clhIcmFJLTJXdnJUclRoYV83cU50SlZwaDR4bTRDMjVaSk9NMUxXdUdNN3FUWTBIc3hDUnlTQXdtR0RUSGVHUWV4TlhESTZGZFd5Rlp6U25kWGdSbTRuZldvWDhn?oc=5",
+    "summary": "Nepal flood survivors seethe as aid lags 100 days after thousands killed AP News",
+    "source": "AP News",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-07T05:27:00+00:00",
+    "collected_at": "2026-12-07T08:11:16.290599+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "c26b3fbe454739267570d59a",
+    "title": "With Kirk Cousins in command, Vikings offense breaks out in big way vs. Panthers - Star Tribune",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMHg1LWFDRUgzdlpDSzFSUnhZbWxmYUwwYU5iNmNqVExuekFjUURCVGNfTVNLcDY5M0ZTWDVkak9hdmJueWhVb3MtT3IxWmtmMlFEVW9nSkxZdDhBRXU0Tno3aWg3R3NuekYtcjJfbWwzN2IxRzUyRkcyNkJIbXBUaV9mNHhhWEZXaGhDdjA2N0dEWXhJOHNUUkdUa25DNWZsRGJJbG1rMlhEdzktMjR5aldvTVpDMlhJM251TEZHaG1hMHcwQTljYmNoMGQ?oc=5",
+    "summary": "With Kirk Cousins in command, Vikings offense breaks out in big way vs. Panthers Star Tribune",
+    "source": "Star Tribune",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-07T05:13:52+00:00",
+    "collected_at": "2026-12-07T08:11:08.903012+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "8a0953b73d6e5aea8b0ac677",
+    "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
+    "summary": "Israel's Eisenkot announces new government, set to unseat Netanyahu Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T05:10:39+00:00",
+    "collected_at": "2026-12-07T08:11:08.371786+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "0698a33c2d4cbd97d23b2ae5",
+    "title": "Fuyao Glass America Fined for Safety Violations - EHS Today",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeF9mZ3ViVWVMc2VBRERzc19JUTNadlFQd0tERWRObDV0a2FtY1NXNWowTWFRLXVqNE9uSkxzRW41TXFXdXFhSHZONGxyVS1fdGpvQ2JrZ0huMVdsSzdkTEl1NVJjdEVVMHhNSEdydTRGbGdMNjFabEFSUzQ4dEdoNVRfZ182YUVUb0M5VFBSUlgxalpOUnBmR2k5LW9VZ29iSk85dG1n?oc=5",
+    "summary": "Fuyao Glass America Fined for Safety Violations EHS Today",
+    "source": "EHS Today",
+    "category_hint": "Employment Law",
+    "priority": 10,
+    "published_at": "2026-12-07T05:07:18+00:00",
+    "collected_at": "2026-12-07T08:11:12.060792+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "7b753b71de707c11b4fabf20",
+    "title": "Watch the Golden Globes Nominations Livestream - The Hollywood Reporter",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOelRkRnpGbWtkRlAyVTJjMFNQSUNrVGRwWmx5bFlMYXVFaDZjcEx6ak9fb0ZyZFBPdlFDVVB2cVBkNE53WGxPT0RTQ1hfMlFEWXVEdlBEOHk2S1MtUW94OWVMNTJ2UElmRXhMSG9mcnBOZjVBaTlIVDdvbzEyVkM3T2xERHNVVDVVNFhFSVh4aFFNWGROMVNFSC1GZElKQ1o2X2lYcGViZUNKc2hHVWRUN0lSMG1fbWtvdmc?oc=5",
+    "summary": "Watch the Golden Globes Nominations Livestream The Hollywood Reporter",
+    "source": "The Hollywood Reporter",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-07T05:00:31+00:00",
+    "collected_at": "2026-12-07T08:11:15.638304+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "3df71c2f845128b245b6fb88",
+    "title": "Thomas Begay, one of the last two surviving Navajo Code Talkers from World War II, has died - AP News",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
+    "summary": "Thomas Begay, one of the last two surviving Navajo Code Talkers from World War II, has died AP News",
+    "source": "AP News",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T04:50:00+00:00",
+    "collected_at": "2026-12-07T08:11:08.370839+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "ac977c73f19c4e2a983dbd8e",
+    "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+    "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-07T04:25:00+00:00",
+    "collected_at": "2026-12-07T08:11:07.185917+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "d3b9e76b9345d3d92cf32878",
+    "title": "Scoggins: The real Justin Jefferson is back, and Vikings have their alpha again - Star Tribune",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUVBVdE01QUhDQ3RHTVFLeVNOR0t5WXZKUk9yZm5KRlpySF8yNmtuU2tiNDAzUTdGemh0ektsYzFfaXViMGw0ZFRPUlBZTkdpcGotRnVqdGxrdlpvVHI3Zl80S1pqSC10dlU5N3RiTzhMN25mTWNuYTRlUm1CaVZsOEpOSVlfTDdSSFIzb2d6eU85N3c3NEU1TzZvRGRBa2FIWFlBU2FpeWtqZ1praUpfY2RKc1lnT2ttaWcwcjBlajY?oc=5",
+    "summary": "Scoggins: The real Justin Jefferson is back, and Vikings have their alpha again Star Tribune",
+    "source": "Star Tribune",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-07T01:56:55+00:00",
+    "collected_at": "2026-12-07T08:11:08.910319+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "22febb0cc38441d1e9638218",
+    "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+    "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+    "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-07T01:32:32+00:00",
+    "collected_at": "2026-12-07T08:11:07.185088+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "86857b1763f963a67e073367",
+    "title": "Eisenkot says he is ready to form Israeli government - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfX29BUFJaZWhDaEczLU5kYVFJY3dPbFF3YUZxckhLNnJVd3pjQnF1WEtVUXkxMG5XSFpuSklUX0FjRjhOMlA2ZHMtbjJ4WWhYN1M1c1RNWFNhU0U?oc=5",
+    "summary": "Eisenkot says he is ready to form Israeli government BBC",
+    "source": "BBC",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T01:32:32+00:00",
+    "collected_at": "2026-12-07T08:11:08.368697+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "ac75eb05521e8ccacf09f1fb",
+    "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+    "summary": "Israeli military kills chief of Hamas' armed wing in Gaza strike Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T01:29:51+00:00",
+    "collected_at": "2026-12-07T08:11:08.373538+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "369e5da2894a9f93762d9041",
+    "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+    "summary": "Huge car bomb was used in Pakistan gold mine attack, regional minister says Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T01:28:11+00:00",
+    "collected_at": "2026-12-07T08:11:08.378419+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "917426b0ddc7ddd01c7b1437",
+    "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+    "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+    "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-07T01:20:04+00:00",
+    "collected_at": "2026-12-07T08:11:07.191855+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "8cd1225ad12e8003667f8b0a",
+    "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+    "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-07T00:45:21+00:00",
+    "collected_at": "2026-12-07T08:11:07.185564+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "fe4398e96a4c19ced533b413",
+    "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5",
+    "summary": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says BBC",
+    "source": "BBC",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T00:45:21+00:00",
+    "collected_at": "2026-12-07T08:11:08.374799+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "6735db215dc8f6238a713995",
+    "title": "Minimum wage rises in 16 states on Jan. 1, 2027, up to $17.73 - MLQ.ai",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSmU5SkNsMGVyUTZnc2JRbWpyc29KQmpGRlNLVU11dWU3MW5QUEk2RnFRdGlYN3dyQ1c1QVR4VkNic1dvNXRlbU5rdjExRWJSMmN2T2l5RktwSTZLOTNtN3BrbDdIaFVvek1RV0hsS0lPUVFwU1RXdG45RVEtSUR3aXNfcw?oc=5",
+    "summary": "Minimum wage rises in 16 states on Jan. 1, 2027, up to $17.73 MLQ.ai",
+    "source": "MLQ.ai",
+    "category_hint": "Employment Law",
+    "priority": 10,
+    "published_at": "2026-12-07T00:41:45+00:00",
+    "collected_at": "2026-12-07T08:11:12.073180+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "725118034ff2e0a757d8b9be",
+    "title": "India wants to be a chip powerhouse. What's standing in its way?",
+    "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+    "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-07T00:28:13+00:00",
+    "collected_at": "2026-12-07T08:11:07.192061+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "e720de04c2940beb37f95389",
+    "title": "Israel’s Eisenkot says he has formed a new government for parliament approval - AP News",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+    "summary": "Israel’s Eisenkot says he has formed a new government for parliament approval AP News",
+    "source": "AP News",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T00:25:00+00:00",
+    "collected_at": "2026-12-07T08:11:08.370189+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "09f18479615f9f6f0a919e22",
+    "title": "US Department of Labor launches audit of H-1B and PERM programmes - TechGig",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWlLeUt3Zkd2TDRBaWJzY2FibGtsMXNXRV9vSXA3c3VuX2VVUW9melVhc0VRLXVlaWlaVHhuOXpVMmxubW5GbzlLbEMtVzFkZXJicnJueExPcGxDeXJIdmdjYTdMZHhMS3BVY0R5dGNZVjBqUDFjLVFuT29wT1p0UzhKYkJIZjlTMk5JOTJzOUJ0ejdtY01YOC11cFNrN0dqaXJja1hCSVI1NlhOUDFrMGgwbHhBeEk3NENmM2NtcmxGNVg0T0V5Sm5tdTlPLTJUVWVCYkloYXpGMUNOZXNyLWNMSnh6eklnNnh4OTRRVdIBvwFBVV95cUxNd1ZzaUZRMnZhWjMzckdCSVBfd3ZYTVlmdDFMX00tY1M0X051ajVYY0U2OE9rQTZzQzVXLXFGcE9tYjVGRWIwaDNDdE8zYllKMzBjZzIwN2g5LWZvcmpsbnhWUEt2bmZpSVZ0ODR0Q2ZFTkR1RWNiNWNrOXJ6OUhvNG91SkxDajBhMHFHQ1V6N3lQck9aY2p5bDlDaVFjSkhJWUlEdTZlUmtEd05XUEtCS1luVWpJdVFqOE1lLUU1VQ?oc=5",
+    "summary": "US Department of Labor launches audit of H-1B and PERM programmes TechGig",
+    "source": "TechGig",
+    "category_hint": "Employment Law",
+    "priority": 10,
+    "published_at": "2026-12-07T00:24:30+00:00",
+    "collected_at": "2026-12-07T08:11:12.068364+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "f18aa86fc09380f33730a386",
+    "title": "India supertanker among vessels attacked off UAE over the weekend - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE?oc=5",
+    "summary": "India supertanker among vessels attacked off UAE over the weekend Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-07T00:18:24+00:00",
+    "collected_at": "2026-12-07T08:11:08.369056+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "7955ce746bb70d3224ce1676",
+    "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+    "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+    "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-07T00:05:38+00:00",
+    "collected_at": "2026-12-07T08:11:07.192264+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "d945a32e6a9f155faf17b3ca",
+    "title": "Newshour | Eisenkot ready to form a government in Israel - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kcGVnX2dBWG1tckZrMjBZd2N2Um5aMm1ib1JXWTNhWm82ZDlqbHpKZFhyTUlSZkN1Z3J6STlieDdYcFVOeS1jX2FEN0VDTDhwLTliNF9mM0pWdw?oc=5",
+    "summary": "Newshour | Eisenkot ready to form a government in Israel BBC",
+    "source": "BBC",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-06T23:09:16+00:00",
+    "collected_at": "2026-12-07T08:11:08.372118+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "e32e3659ef326c9e51c3410c",
+    "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
     "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
     "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
     "source": "BBC World",
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T22:51:59+00:00",
-    "collected_at": "2026-12-06T23:22:11.966272+00:00",
+    "collected_at": "2026-12-07T08:11:07.190459+00:00",
     "origin": "rss"
+  },
+  {
+    "id": "6e7897831f359bf08f918794",
+    "title": "Gadi Eisenkot is ready to form the next Israeli government - what happens now? - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZbVEwRzhESV9QWlEyREQ4NnFsVnBOZmRtUExsc0loLTl1NlRjb0RCWEdYWmlYZjhpSTYxZU5mLV9pLWNWajREOXdPUjd4SEl4ZnY0anFOTWw?oc=5",
+    "summary": "Gadi Eisenkot is ready to form the next Israeli government - what happens now? BBC",
+    "source": "BBC",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-06T22:51:59+00:00",
+    "collected_at": "2026-12-07T08:11:08.367304+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "88fbee59a63e2daa963cd719",
+    "title": "Israel’s Gadi Eisenkot announces formation of government - NPR",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdUNvNnFqSFZRMHpFb0NBeEdoZnB2SUZ1VXFxc3BhS0FTX3ZkZUlQVUNpTzlNMGZRTmJOaGsyUkJtZUhwU0tKa0ZDUUgwUlJmZl9xbkhyR0hjbjUwRnR5T1dxLWtrUGlUazlKNFlUQi1tZ1JDc1BnSGV2T252MEx4Z2NIdWFsTDFrSlU1d255TWpHYVdpNU1hSzl5clpaOUZUQmc?oc=5",
+    "summary": "Israel’s Gadi Eisenkot announces formation of government NPR",
+    "source": "NPR",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-06T22:49:07+00:00",
+    "collected_at": "2026-12-07T08:11:08.366952+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "73ea27070879c91747103ce0",
+    "title": "Funeral set for Minnesota police chief killed outside his Minneapolis home - Star Tribune",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGWHJIM191bjc5dVBTOVJTUlpPenVqTkVpZHlGSWVCSWlXNDFRN1BobTBLVEJCOVZOZ1dDMTNhMXpsS2pzd05uN3VwQVg0VVFnMHVRZzNFWnA3ajJvZHhUR0VuUDdmQ0o0UjJoaHY1YUZwY21FM2k5Yw?oc=5",
+    "summary": "Funeral set for Minnesota police chief killed outside his Minneapolis home Star Tribune",
+    "source": "Star Tribune",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-06T22:40:28+00:00",
+    "collected_at": "2026-12-07T08:11:08.906161+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "f9844fb7e1e64fb6f1d3b9d5",
+    "title": "Godzilla Minus team won’t turn to generative AI. - The Verge",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUkkzT2Rpd2YxamNDd1pBb294d3Z0NkM3Q3Z5M0FXbFp2X3FHb2lVa2JrRDBoM3B3UWVrYzNUeDVVM2s0QUxxUW9HdkdqR2lnY1BnRUZxVWxiMTA5cnQ5MEJweVNFdWQ4UXpSa0JaWHJQTlRyVUZYbUVKa0F5dzc2aVNkS0loYlF6NkhhY3VpZWh5aDV5WWJsZ2M1bDBHUVdFQnBsMS1yTVNMZw?oc=5",
+    "summary": "Godzilla Minus team won’t turn to generative AI. The Verge",
+    "source": "The Verge",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-06T22:08:05+00:00",
+    "collected_at": "2026-12-07T08:11:14.954413+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "cf7c4ace1875a4f1e0d0b3bd",
+    "title": "Spin, Bird have pulled scooters from Minneapolis, other U.S. cities - Star Tribune",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcHByQnJmbmw2T0dTVlJzTGt5QmRab2twcGRkX3M3aDhPSHNjTzU1TWdkS1lmLXVubS0wQVZNRzVSRVpmU1JxaWtvSjN6VHBQRmVPVVI2aTJxQ3dMMHltRHd3VEc4WUtPTmE4eW5oV1VsYUpkMzBlNFA5TlltM2o1ZE1Xck9IVHVqajZYcXlHcnlYT0FfakpjS09EcVdwNkx6Z2Y2YnBBMDlUTldWX3FCXzdKaTdOQ0dPNW5kVjR1MUxnWDJaX29MeDdjSQ?oc=5",
+    "summary": "Spin, Bird have pulled scooters from Minneapolis, other U.S. cities Star Tribune",
+    "source": "Star Tribune",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-06T22:00:00+00:00",
+    "collected_at": "2026-12-07T08:11:08.914024+00:00",
+    "origin": "google_news"
   },
   {
     "id": "7fee0c4f650cc44a28894375",
@@ -32,8 +488,20 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-06T21:45:56+00:00",
-    "collected_at": "2026-12-06T23:22:20.182528+00:00",
+    "collected_at": "2026-12-07T08:11:14.987099+00:00",
     "origin": "rss"
+  },
+  {
+    "id": "fbe4fe03452609d89a566219",
+    "title": "California Protects Employees' Rights To Have Their Claims Heard In The State, Under California Law - Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMHlmdGc3Zzg2TFBfdmdzTGtMdHpxVHlaOUw2dzN2MUJFTk9VdHVUU1RKZFVqYW51ZzFLQUljdDhKcm9YNVg0S1g1TmswVlhIUmhuN0lwaWpVMVFsR3hINm1DZklMZnpfaHVfOS0tSFlCWWlOU0xaTnJtVHdZWGpHTndlazVEUU1kaFpJNjJQcVNIT1dfakhONFpRUzZCdTlzc2FteDJ5NXdWN0ZzMkN1S1V1UjM1ZlVCa0lNYW14WWROS3JGcGlzdERrVVJJWE55bWx6alktUjl3b1VjSWhESHF1M2NpdnI3UmVBSFNyYk5weWgwM1JIWDBPWE8?oc=5",
+    "summary": "California Protects Employees' Rights To Have Their Claims Heard In The State, Under California Law Legal 500",
+    "source": "Legal 500",
+    "category_hint": "California Law",
+    "priority": 10,
+    "published_at": "2026-12-06T21:38:28+00:00",
+    "collected_at": "2026-12-07T08:11:16.935426+00:00",
+    "origin": "google_news"
   },
   {
     "id": "294ce93fc4db6ae484feb3ac",
@@ -44,7 +512,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T21:27:27+00:00",
-    "collected_at": "2026-12-06T23:22:11.966394+00:00",
+    "collected_at": "2026-12-07T08:11:07.190904+00:00",
     "origin": "rss"
   },
   {
@@ -56,7 +524,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T20:46:57+00:00",
-    "collected_at": "2026-12-06T23:22:11.837347+00:00",
+    "collected_at": "2026-12-07T08:11:07.125893+00:00",
     "origin": "rss"
   },
   {
@@ -68,7 +536,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T20:46:57+00:00",
-    "collected_at": "2026-12-06T23:22:13.172114+00:00",
+    "collected_at": "2026-12-07T08:11:08.368019+00:00",
     "origin": "google_news"
   },
   {
@@ -80,19 +548,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-06T20:35:52+00:00",
-    "collected_at": "2026-12-06T23:22:13.885309+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "333f158c1223bc20206ccf9a",
-    "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
-    "summary": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-12-06T20:29:04+00:00",
-    "collected_at": "2026-12-06T23:22:19.915736+00:00",
+    "collected_at": "2026-12-07T08:11:08.903390+00:00",
     "origin": "google_news"
   },
   {
@@ -104,19 +560,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-06T20:11:30+00:00",
-    "collected_at": "2026-12-06T23:22:13.885053+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "8a0953b73d6e5aea8b0ac677",
-    "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
-    "summary": "Israel's Eisenkot announces new government, set to unseat Netanyahu Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-06T19:45:58+00:00",
-    "collected_at": "2026-12-06T23:22:13.168393+00:00",
+    "collected_at": "2026-12-07T08:11:08.903729+00:00",
     "origin": "google_news"
   },
   {
@@ -128,8 +572,20 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T19:42:03+00:00",
-    "collected_at": "2026-12-06T23:22:11.964913+00:00",
+    "collected_at": "2026-12-07T08:11:07.189365+00:00",
     "origin": "rss"
+  },
+  {
+    "id": "40fd3d487f5d76d922925a50",
+    "title": "Opinion | Why we can’t clean the world of PFAS - Star Tribune",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcDZoaGd4Q1NmeFNmb1I2eVR4S0EwYkVXcTdoX1d2YWJSX1pEckRrVTNvaEFING94Y0RydUROTzB3T3VVVU1zWkluN3YwX3dxNndkdEhlbW9nTWFMaDd4cmlBTXdNWG9Gb0ZXazFHb2RUZExYVGJiN1FwcWtNdWVfRXNoZEdyU1FmRkxYeWV3VmloYWpBQXFjSzR5WQ?oc=5",
+    "summary": "Opinion | Why we can’t clean the world of PFAS Star Tribune",
+    "source": "Star Tribune",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-06T19:30:00+00:00",
+    "collected_at": "2026-12-07T08:11:08.914988+00:00",
+    "origin": "google_news"
   },
   {
     "id": "dbe050c07e16e56eecb3bfb3",
@@ -140,7 +596,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T19:23:02+00:00",
-    "collected_at": "2026-12-06T23:22:13.166516+00:00",
+    "collected_at": "2026-12-07T08:11:08.365833+00:00",
     "origin": "google_news"
   },
   {
@@ -152,7 +608,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T19:17:22+00:00",
-    "collected_at": "2026-12-06T23:22:13.166757+00:00",
+    "collected_at": "2026-12-07T08:11:08.366209+00:00",
     "origin": "google_news"
   },
   {
@@ -164,7 +620,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-06T19:15:35+00:00",
-    "collected_at": "2026-12-06T23:22:20.720481+00:00",
+    "collected_at": "2026-12-07T08:11:15.636902+00:00",
     "origin": "google_news"
   },
   {
@@ -176,7 +632,19 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-06T19:11:59+00:00",
-    "collected_at": "2026-12-06T23:22:19.912465+00:00",
+    "collected_at": "2026-12-07T08:11:14.935409+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "85574a3155b0fdee155e162e",
+    "title": "Thousands flood Mexico streets in protest over election rules - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVNrZFEtSk1hZC1ISHZNZ0xvNUwyeHZ5eGdRQktoR1Fxby1pMnJWMG5NcEh2ckEwVTJXZHIyT21sMXZHWjZXaS13aGY5bTVkODF4ekk1eDJ3amZwdlYyc3NCdGNxRXllMEtmb0w1THpPazh5YVpXaWFHbDJWT0xOeHdGdDlfb1A1NGdUVnMzVWl5ZHh4TzZDVkpqMjJ6WHpneWc3NkJlbFNYY2dFY0E?oc=5",
+    "summary": "Thousands flood Mexico streets in protest over election rules Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-06T18:53:58+00:00",
+    "collected_at": "2026-12-07T08:11:08.366558+00:00",
     "origin": "google_news"
   },
   {
@@ -188,7 +656,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T18:53:33+00:00",
-    "collected_at": "2026-12-06T23:22:11.963950+00:00",
+    "collected_at": "2026-12-07T08:11:07.187845+00:00",
     "origin": "rss"
   },
   {
@@ -200,7 +668,19 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T18:53:33+00:00",
-    "collected_at": "2026-12-06T23:22:13.167967+00:00",
+    "collected_at": "2026-12-07T08:11:08.371150+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "6b736a09523bb8a135c6ce30",
+    "title": "‘Chicago Med’ Stars Pay Tribute to Marlyne Barrett: “A Truly Gifted Actor” - The Hollywood Reporter",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZEhtY3RFU0FfMVp0cHNjb0t2STNDdmxrMDhhOEVqdzVXRXgyV0R0cWZ2THZXcm9XS2FCelBOdFp1VW5RS09zcEFVc3lrb194dW5kWTZ6NjV1aUk2WTNkX2dXUjRZa0ZTWEY1YzlXd1d0N2VJZnpNWUxsTFdaOWpYRlJiNmhUOVhpTm1Qa1UybmlxRFY4OEVnLVVYV3liQVVNX1lJLXBB?oc=5",
+    "summary": "‘Chicago Med’ Stars Pay Tribute to Marlyne Barrett: “A Truly Gifted Actor” The Hollywood Reporter",
+    "source": "The Hollywood Reporter",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-06T18:46:09+00:00",
+    "collected_at": "2026-12-07T08:11:15.639297+00:00",
     "origin": "google_news"
   },
   {
@@ -212,7 +692,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T18:02:44+00:00",
-    "collected_at": "2026-12-06T23:22:11.963268+00:00",
+    "collected_at": "2026-12-07T08:11:07.187389+00:00",
     "origin": "rss"
   },
   {
@@ -224,7 +704,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T18:02:44+00:00",
-    "collected_at": "2026-12-06T23:22:13.166985+00:00",
+    "collected_at": "2026-12-07T08:11:08.368359+00:00",
     "origin": "google_news"
   },
   {
@@ -236,7 +716,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T17:18:09+00:00",
-    "collected_at": "2026-12-06T23:22:11.963805+00:00",
+    "collected_at": "2026-12-07T08:11:07.187084+00:00",
     "origin": "rss"
   },
   {
@@ -248,7 +728,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T17:18:08+00:00",
-    "collected_at": "2026-12-06T23:22:11.964081+00:00",
+    "collected_at": "2026-12-07T08:11:07.188085+00:00",
     "origin": "rss"
   },
   {
@@ -260,7 +740,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-06T17:18:08+00:00",
-    "collected_at": "2026-12-06T23:22:21.348297+00:00",
+    "collected_at": "2026-12-07T08:11:16.290927+00:00",
     "origin": "google_news"
   },
   {
@@ -272,7 +752,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T17:13:38+00:00",
-    "collected_at": "2026-12-06T23:22:11.837569+00:00",
+    "collected_at": "2026-12-07T08:11:07.126225+00:00",
     "origin": "rss"
   },
   {
@@ -284,7 +764,19 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T17:13:38+00:00",
-    "collected_at": "2026-12-06T23:22:13.168191+00:00",
+    "collected_at": "2026-12-07T08:11:08.369517+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "2d5bb4419be6a14722171b5f",
+    "title": "Diane Warren Reflects on Writing ‘Say Don’t Go’ with Taylor Swift Nearly a Decade Before Its Release (Exclusive) - People.com",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdndYaEN1YnRZUUVUaHJwRzZBWDN3ZTljdU9rVkh2cFM3MzIwTmFKR3VqTGxoSFBBUkVZZWZuWnh4eUk1RC0wYklzQ0tRcnl4U3F1NjlnU3BrdmdnQkpyRm4wYk1WTGhjY0tWTlVZTXdvOFVaM3VCNlAyZUZlSkZUMF9MUjkyaUlKX0FIamNDR2RSR1Y5d2IxV1A5U1ZMWm5oUEE?oc=5",
+    "summary": "Diane Warren Reflects on Writing ‘Say Don’t Go’ with Taylor Swift Nearly a Decade Before Its Release (Exclusive) People.com",
+    "source": "People.com",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-06T16:59:00+00:00",
+    "collected_at": "2026-12-07T08:11:15.637885+00:00",
     "origin": "google_news"
   },
   {
@@ -296,7 +788,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T16:56:54+00:00",
-    "collected_at": "2026-12-06T23:22:13.170756+00:00",
+    "collected_at": "2026-12-07T08:11:08.378110+00:00",
     "origin": "google_news"
   },
   {
@@ -308,7 +800,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T16:45:42+00:00",
-    "collected_at": "2026-12-06T23:22:11.963678+00:00",
+    "collected_at": "2026-12-07T08:11:07.186378+00:00",
     "origin": "rss"
   },
   {
@@ -320,7 +812,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T16:45:33+00:00",
-    "collected_at": "2026-12-06T23:22:11.963409+00:00",
+    "collected_at": "2026-12-07T08:11:07.186157+00:00",
     "origin": "rss"
   },
   {
@@ -332,7 +824,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-06T16:21:15+00:00",
-    "collected_at": "2026-12-06T23:22:19.915149+00:00",
+    "collected_at": "2026-12-07T08:11:14.939909+00:00",
     "origin": "google_news"
   },
   {
@@ -344,19 +836,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-06T15:30:59+00:00",
-    "collected_at": "2026-12-06T23:22:17.227087+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "ac75eb05521e8ccacf09f1fb",
-    "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
-    "summary": "Israeli military kills chief of Hamas' armed wing in Gaza strike Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-06T15:07:29+00:00",
-    "collected_at": "2026-12-06T17:09:08.225286+00:00",
+    "collected_at": "2026-12-07T08:11:12.067630+00:00",
     "origin": "google_news"
   },
   {
@@ -372,6 +852,18 @@
     "origin": "google_news"
   },
   {
+    "id": "08d83b27e24a89e631179b6f",
+    "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+    "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+    "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+    "source": "BBC Entertainment & Arts",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-06T15:00:43+00:00",
+    "collected_at": "2026-12-07T08:11:14.987744+00:00",
+    "origin": "rss"
+  },
+  {
     "id": "fa86e03d3d43f35b1b73aaa5",
     "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms - BBC",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uTVVVZl9kbC1aZXhueTFlTThGR04yVGxZY1hPeldBRWUzTzhPVFV1cDJ3RDllZVdDZ2xrQnFINmhXZzBsZnNrM3I1Z0pQaThsN0preE9BWUNoS2M?oc=5",
@@ -384,18 +876,6 @@
     "origin": "google_news"
   },
   {
-    "id": "08d83b27e24a89e631179b6f",
-    "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-    "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-    "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
-    "source": "BBC Entertainment & Arts",
-    "category_hint": "Entertainment & Culture",
-    "priority": 7,
-    "published_at": "2026-12-06T15:00:43+00:00",
-    "collected_at": "2026-12-06T23:22:20.182981+00:00",
-    "origin": "rss"
-  },
-  {
     "id": "1988fec3cf83d480aceda601",
     "title": "Israeli strike kills Hamas military chief in Gaza",
     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
@@ -404,7 +884,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T14:55:35+00:00",
-    "collected_at": "2026-12-06T23:22:11.837785+00:00",
+    "collected_at": "2026-12-07T08:11:07.126478+00:00",
     "origin": "rss"
   },
   {
@@ -416,7 +896,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T14:55:35+00:00",
-    "collected_at": "2026-12-06T23:22:13.167416+00:00",
+    "collected_at": "2026-12-07T08:11:08.369856+00:00",
     "origin": "google_news"
   },
   {
@@ -428,8 +908,20 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T14:08:35+00:00",
-    "collected_at": "2026-12-06T23:22:11.964404+00:00",
+    "collected_at": "2026-12-07T08:11:07.188489+00:00",
     "origin": "rss"
+  },
+  {
+    "id": "fc24cea18a01bbdeeeb13f33",
+    "title": "Public tours of a former internment camp in Hawaii tells a long-forgotten WWII story - NPR",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX0RvREdwVll6c2JkZ190UUJVNGZaNkNXeEdLclVFeU5EbE9OLVd5cG0yd1VxSnFrQ2ZSM01uLV9YTHNTVEdfRi1PSnZpR2trS0RzamxoeVV6RzV2Tzlya3ZWMHZUV0s0R1VVMjh5dU1keXBXMXNLS0k2WHZjOWUxQXItTHF1MXZneTRJSGlYWTJBLWU4YmEtQzAzMkVGTFBGSUdLQk5ENGhTSnRlT3k5VlRYNThWS2JiOWpUVkJYRDFnRW1WSFBXRw?oc=5",
+    "summary": "Public tours of a former internment camp in Hawaii tells a long-forgotten WWII story NPR",
+    "source": "NPR",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-06T13:35:50+00:00",
+    "collected_at": "2026-12-07T08:11:16.289034+00:00",
+    "origin": "google_news"
   },
   {
     "id": "706a6b925ccecf4ca186bc48",
@@ -440,7 +932,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T13:24:41+00:00",
-    "collected_at": "2026-12-06T23:22:11.964532+00:00",
+    "collected_at": "2026-12-07T08:11:07.188287+00:00",
     "origin": "rss"
   },
   {
@@ -452,7 +944,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-06T13:23:47+00:00",
-    "collected_at": "2026-12-06T23:22:17.224223+00:00",
+    "collected_at": "2026-12-07T08:11:12.059769+00:00",
     "origin": "google_news"
   },
   {
@@ -464,7 +956,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-06T13:14:00+00:00",
-    "collected_at": "2026-12-06T23:22:21.345649+00:00",
+    "collected_at": "2026-12-07T08:11:16.284896+00:00",
     "origin": "google_news"
   },
   {
@@ -476,8 +968,20 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T13:04:25+00:00",
-    "collected_at": "2026-12-06T23:22:11.966593+00:00",
+    "collected_at": "2026-12-07T08:11:07.190668+00:00",
     "origin": "rss"
+  },
+  {
+    "id": "514e6788ea206e7f36345849",
+    "title": "One year on from Bondi Beach shooting, Australia remembers - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tZnU3aHpBN1pkLTh1VzBaSlZYOFc2allWSXdGb01qQ1JROUJmb1Q4bWp6ZlR0eG5VQUVUYkY1NlBZN2wxZUN4RXdHTHlDenp5bXJoS3ZneEU?oc=5",
+    "summary": "One year on from Bondi Beach shooting, Australia remembers BBC",
+    "source": "BBC",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-06T13:04:25+00:00",
+    "collected_at": "2026-12-07T08:11:16.291566+00:00",
+    "origin": "google_news"
   },
   {
     "id": "bd15edea8f798285cc7fd38f",
@@ -500,7 +1004,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T12:38:44+00:00",
-    "collected_at": "2026-12-06T23:22:11.837996+00:00",
+    "collected_at": "2026-12-07T08:11:07.126728+00:00",
     "origin": "rss"
   },
   {
@@ -512,7 +1016,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T12:25:35+00:00",
-    "collected_at": "2026-12-06T23:22:11.838161+00:00",
+    "collected_at": "2026-12-07T08:11:07.127040+00:00",
     "origin": "rss"
   },
   {
@@ -524,7 +1028,19 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-06T12:20:08+00:00",
-    "collected_at": "2026-12-06T23:22:21.343532+00:00",
+    "collected_at": "2026-12-07T08:11:16.282325+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "eb81ae8e2145991b12516df9",
+    "title": "Hamas military chief killed in overnight Gaza strike - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQWVZZ0oxb2FjYkxtUmdzcFR5UEtPZk1xdDlKa1kzZ3RfZlpqcVZVbWpCdno5SnVPMzN1bGtPN1hwRVp6VlFiWXR3UHV5cmROSnBvZkxXeFZIb3c?oc=5",
+    "summary": "Hamas military chief killed in overnight Gaza strike BBC",
+    "source": "BBC",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-06T12:17:02+00:00",
+    "collected_at": "2026-12-07T08:11:08.374179+00:00",
     "origin": "google_news"
   },
   {
@@ -540,40 +1056,16 @@
     "origin": "rss"
   },
   {
-    "id": "eb81ae8e2145991b12516df9",
-    "title": "Hamas military chief killed in overnight Gaza strike - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQWVZZ0oxb2FjYkxtUmdzcFR5UEtPZk1xdDlKa1kzZ3RfZlpqcVZVbWpCdno5SnVPMzN1bGtPN1hwRVp6VlFiWXR3UHV5cmROSnBvZkxXeFZIb3c?oc=5",
-    "summary": "Hamas military chief killed in overnight Gaza strike BBC",
-    "source": "BBC",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-06T12:17:02+00:00",
-    "collected_at": "2026-12-06T23:22:13.170959+00:00",
-    "origin": "google_news"
-  },
-  {
     "id": "131885b39a7f7a67b6a0a8c0",
     "title": "Chicago Med star Marlyne Barrett dies aged 48",
     "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
     "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
+    "source": "BBC Entertainment & Arts",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
     "published_at": "2026-12-06T12:09:52+00:00",
-    "collected_at": "2026-12-06T23:22:11.964206+00:00",
+    "collected_at": "2026-12-07T08:11:14.987532+00:00",
     "origin": "rss"
-  },
-  {
-    "id": "e720de04c2940beb37f95389",
-    "title": "Israel’s Eisenkot says he has formed a new government for parliament approval - AP News",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-    "summary": "Israel’s Eisenkot says he has formed a new government for parliament approval AP News",
-    "source": "AP News",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-06T12:08:10+00:00",
-    "collected_at": "2026-12-06T23:22:13.167211+00:00",
-    "origin": "google_news"
   },
   {
     "id": "ddd6793163b1ec41383258a1",
@@ -584,7 +1076,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T12:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:11.838517+00:00",
+    "collected_at": "2026-12-07T08:11:07.127550+00:00",
     "origin": "rss"
   },
   {
@@ -596,7 +1088,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-06T12:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.891218+00:00",
+    "collected_at": "2026-12-07T08:11:08.913684+00:00",
     "origin": "google_news"
   },
   {
@@ -620,7 +1112,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-06T11:30:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.885530+00:00",
+    "collected_at": "2026-12-07T08:11:08.904425+00:00",
     "origin": "google_news"
   },
   {
@@ -632,7 +1124,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-06T11:30:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.886012+00:00",
+    "collected_at": "2026-12-07T08:11:08.905493+00:00",
     "origin": "google_news"
   },
   {
@@ -644,7 +1136,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-06T11:18:51+00:00",
-    "collected_at": "2026-12-06T23:22:21.349443+00:00",
+    "collected_at": "2026-12-07T08:11:16.292624+00:00",
     "origin": "google_news"
   },
   {
@@ -656,7 +1148,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-06T11:15:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.886326+00:00",
+    "collected_at": "2026-12-07T08:11:08.905834+00:00",
     "origin": "google_news"
   },
   {
@@ -680,7 +1172,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-06T11:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.887000+00:00",
+    "collected_at": "2026-12-07T08:11:08.906839+00:00",
     "origin": "google_news"
   },
   {
@@ -716,7 +1208,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-06T10:59:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.887411+00:00",
+    "collected_at": "2026-12-07T08:11:08.908179+00:00",
     "origin": "google_news"
   },
   {
@@ -728,7 +1220,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T10:51:18+00:00",
-    "collected_at": "2026-12-06T23:22:11.963099+00:00",
+    "collected_at": "2026-12-07T08:11:07.188945+00:00",
     "origin": "rss"
   },
   {
@@ -740,7 +1232,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-06T10:51:18+00:00",
-    "collected_at": "2026-12-06T17:09:17.198463+00:00",
+    "collected_at": "2026-12-07T08:11:16.291894+00:00",
     "origin": "google_news"
   },
   {
@@ -752,7 +1244,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-06T10:45:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.886542+00:00",
+    "collected_at": "2026-12-07T08:11:08.906495+00:00",
     "origin": "google_news"
   },
   {
@@ -764,8 +1256,20 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-06T10:17:43+00:00",
-    "collected_at": "2026-12-06T23:22:20.183111+00:00",
+    "collected_at": "2026-12-07T08:11:14.987976+00:00",
     "origin": "rss"
+  },
+  {
+    "id": "719a668b4da56c0567cdb04f",
+    "title": "10 Times Celebrities Accidentally Broke Protocol While Meeting the Royals - People.com",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVkzZDNfSlotUkpCOVlwaFNfcXVTcHQzLWRJNnp2bnhQejVySXRDTlV1djBlVC14cllLRUxwZ3M0VFNobklpRjJJcXR4TmwtSVpnd1hvR2hmc2xwUTNvQnVYdTROdzUtVnhiQ2tRcnFaRFVnNHpBQzBPenVKaGl1dVVtVVlYY1BFVVpLSkVtZEtCakNPc1lueQ?oc=5",
+    "summary": "10 Times Celebrities Accidentally Broke Protocol While Meeting the Royals People.com",
+    "source": "People.com",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-06T10:15:00+00:00",
+    "collected_at": "2026-12-07T08:11:15.628339+00:00",
+    "origin": "google_news"
   },
   {
     "id": "2ef2f839a7d4819f6b368fa7",
@@ -776,7 +1280,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T10:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:11.838723+00:00",
+    "collected_at": "2026-12-07T08:11:07.127868+00:00",
     "origin": "rss"
   },
   {
@@ -788,7 +1292,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T10:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:11.838947+00:00",
+    "collected_at": "2026-12-07T08:11:07.128125+00:00",
     "origin": "rss"
   },
   {
@@ -812,7 +1316,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T09:32:50+00:00",
-    "collected_at": "2026-12-06T23:22:13.169834+00:00",
+    "collected_at": "2026-12-07T08:11:08.376395+00:00",
     "origin": "google_news"
   },
   {
@@ -824,7 +1328,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T09:20:25+00:00",
-    "collected_at": "2026-12-06T23:22:11.839104+00:00",
+    "collected_at": "2026-12-07T08:11:07.128352+00:00",
     "origin": "rss"
   },
   {
@@ -836,7 +1340,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T09:20:07+00:00",
-    "collected_at": "2026-12-06T17:09:08.228254+00:00",
+    "collected_at": "2026-12-07T08:11:08.371472+00:00",
     "origin": "google_news"
   },
   {
@@ -848,7 +1352,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T08:58:29+00:00",
-    "collected_at": "2026-12-06T23:22:11.964781+00:00",
+    "collected_at": "2026-12-07T08:11:07.189162+00:00",
     "origin": "rss"
   },
   {
@@ -884,7 +1388,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T08:16:02+00:00",
-    "collected_at": "2026-12-06T23:22:13.170561+00:00",
+    "collected_at": "2026-12-07T08:11:08.377148+00:00",
     "origin": "google_news"
   },
   {
@@ -908,7 +1412,19 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T07:33:49+00:00",
-    "collected_at": "2026-12-06T23:22:13.171924+00:00",
+    "collected_at": "2026-12-07T08:11:08.374485+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "383c48090bb78bedc4d89b06",
+    "title": "Rawtenstall widow in recovery from alcoholism sets up sober dating app - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PUG15Q3B1VWZkbl9QRWVra0Q1VTdwSm5GMG5KdmpvZmloaExnVkR6WVZ6bG4zTTVJWmk0NVF2dUg2ZU9hUVpYY2pJck80VHg1cVdVYmdER09wWkk?oc=5",
+    "summary": "Rawtenstall widow in recovery from alcoholism sets up sober dating app BBC",
+    "source": "BBC",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-06T07:26:10+00:00",
+    "collected_at": "2026-12-07T08:11:16.283606+00:00",
     "origin": "google_news"
   },
   {
@@ -920,7 +1436,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T07:25:50+00:00",
-    "collected_at": "2026-12-06T23:22:13.169020+00:00",
+    "collected_at": "2026-12-07T08:11:08.373866+00:00",
     "origin": "google_news"
   },
   {
@@ -932,7 +1448,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T07:25:38+00:00",
-    "collected_at": "2026-12-06T23:22:13.170361+00:00",
+    "collected_at": "2026-12-07T08:11:08.376076+00:00",
     "origin": "google_news"
   },
   {
@@ -944,7 +1460,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T07:24:08+00:00",
-    "collected_at": "2026-12-06T23:22:13.169635+00:00",
+    "collected_at": "2026-12-07T08:11:08.376830+00:00",
     "origin": "google_news"
   },
   {
@@ -956,7 +1472,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-06T07:24:03+00:00",
-    "collected_at": "2026-12-06T23:22:21.346643+00:00",
+    "collected_at": "2026-12-07T08:11:16.287512+00:00",
     "origin": "google_news"
   },
   {
@@ -968,7 +1484,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-06T07:05:44+00:00",
-    "collected_at": "2026-12-06T23:22:21.345849+00:00",
+    "collected_at": "2026-12-07T08:11:16.285623+00:00",
     "origin": "google_news"
   },
   {
@@ -980,7 +1496,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-06T06:58:00+00:00",
-    "collected_at": "2026-12-06T23:22:21.346075+00:00",
+    "collected_at": "2026-12-07T08:11:16.285946+00:00",
     "origin": "google_news"
   },
   {
@@ -992,7 +1508,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-06T06:30:46+00:00",
-    "collected_at": "2026-12-06T23:22:21.348109+00:00",
+    "collected_at": "2026-12-07T08:11:16.290284+00:00",
     "origin": "google_news"
   },
   {
@@ -1052,7 +1568,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T03:21:21+00:00",
-    "collected_at": "2026-12-06T23:22:11.964660+00:00",
+    "collected_at": "2026-12-07T08:11:07.188691+00:00",
     "origin": "rss"
   },
   {
@@ -1068,6 +1584,18 @@
     "origin": "google_news"
   },
   {
+    "id": "87ad99efde13ac84e7ba4e78",
+    "title": "U.S. Supreme Court Unanimous: No Access To California Wage-And-Hour Laws For OCS Platform Worker - Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZG5nRXViN3Q5dHVVNUxGd2hFWjkyaUZhc0NxLV9GbHVia2QzQ1lCamh4YmpMdXlHSjUwM1YtYzQ0V1dEYWJIZldnS1BiVF9XQUQ0dkZvaE1yT084c2R6dEdfdG1ZekY4c2lyZ3NVU0szeG1HMGpOLUpJeUxqWVJHejRhNC1NcVhVUTFfc1hlY25YT2k4blpjMm1PcGVuSHNvM3loeWVubnpXSWFGWUs3SEtDRHFoUTFXUHBfR2ROdU5TN1lacHROUVBtTkp0UmJKY2FMcGlGZl80QWVzbmUtT1FKRC1ZZ0ZOb0tRR2JTMzM1YlNoOFE?oc=5",
+    "summary": "U.S. Supreme Court Unanimous: No Access To California Wage-And-Hour Laws For OCS Platform Worker Legal 500",
+    "source": "Legal 500",
+    "category_hint": "California Law",
+    "priority": 10,
+    "published_at": "2026-12-06T03:03:49+00:00",
+    "collected_at": "2026-12-07T08:11:19.713985+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "6f9cebcc26b145be0d9bf8de",
     "title": "California Supreme Court Concludes PAGA Actions Cannot Be Dismissed As Unmanageable - Legal 500",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUE1fNmVPWWIxbWYzZ1pNUVM4Z0J4WE9hU3lCNlVLdDJfdEJiSHM3SWVKVXJmczJXSHpiRGx2czI1RzRpdVhmdG1JbmRjbmVKYjRHYjRyY0twUTRlZUFGRVZiTlZvaXBuX2xpNGlZenpHajUzTDFXOXcxZDRxWFY2LUxpdFBZU3NmOURremxlYmFMaW05WkZjektHYTJsSS04cWpkdDhqUHhVbVN2RWF4SHd2ZENGNnVYSV9sTVB2RkhRYmZ5YWk4WHZ1VUYzYjA0Y1c3MUx4aldxUUJDVTdoNGR6VGc4RDFI?oc=5",
@@ -1076,7 +1604,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-06T03:00:42+00:00",
-    "collected_at": "2026-12-06T23:22:24.174799+00:00",
+    "collected_at": "2026-12-07T08:11:19.709374+00:00",
     "origin": "google_news"
   },
   {
@@ -1088,7 +1616,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-06T02:39:16+00:00",
-    "collected_at": "2026-12-06T23:22:11.966715+00:00",
+    "collected_at": "2026-12-07T08:11:07.191209+00:00",
     "origin": "rss"
   },
   {
@@ -1112,7 +1640,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-06T02:36:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.168607+00:00",
+    "collected_at": "2026-12-07T08:11:08.373220+00:00",
     "origin": "google_news"
   },
   {
@@ -1123,20 +1651,8 @@
     "source": "Reuters",
     "category_hint": "Top News",
     "priority": 9,
-    "published_at": "2026-12-06T02:08:10+00:00",
-    "collected_at": "2026-12-06T23:22:13.168808+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "4e86488ba79ec937124890dd",
-    "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
-    "summary": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-12-06T01:32:05+00:00",
-    "collected_at": "2026-12-06T23:22:19.918278+00:00",
+    "published_at": "2026-12-06T02:07:00+00:00",
+    "collected_at": "2026-12-07T08:11:08.372738+00:00",
     "origin": "google_news"
   },
   {
@@ -1160,7 +1676,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-06T01:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:20.717971+00:00",
+    "collected_at": "2026-12-07T08:11:15.636262+00:00",
     "origin": "google_news"
   },
   {
@@ -1176,6 +1692,18 @@
     "origin": "rss"
   },
   {
+    "id": "1c48f4811ec99d5ab0fe30d8",
+    "title": "I let an AI agent organise my life and it became weirdly protective of me",
+    "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
+    "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-06T00:28:18+00:00",
+    "collected_at": "2026-12-07T08:11:07.191623+00:00",
+    "origin": "rss"
+  },
+  {
     "id": "b79a3ba2042b397cf911acb9",
     "title": "The Disney star who turned Eurovision setback into pop success",
     "url": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
@@ -1184,7 +1712,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-06T00:19:34+00:00",
-    "collected_at": "2026-12-06T23:22:20.182686+00:00",
+    "collected_at": "2026-12-07T08:11:14.987318+00:00",
     "origin": "rss"
   },
   {
@@ -1196,7 +1724,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-06T00:05:00+00:00",
-    "collected_at": "2026-12-06T23:22:21.349253+00:00",
+    "collected_at": "2026-12-07T08:11:16.292210+00:00",
     "origin": "google_news"
   },
   {
@@ -1208,7 +1736,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T23:56:32+00:00",
-    "collected_at": "2026-12-06T23:22:13.887814+00:00",
+    "collected_at": "2026-12-07T08:11:08.907159+00:00",
     "origin": "google_news"
   },
   {
@@ -1220,7 +1748,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-05T23:50:06+00:00",
-    "collected_at": "2026-12-06T23:22:20.713067+00:00",
+    "collected_at": "2026-12-07T08:11:15.629077+00:00",
     "origin": "google_news"
   },
   {
@@ -1240,11 +1768,11 @@
     "title": "The Pakistani dramas winning fans in India – despite the divide",
     "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
     "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
+    "source": "BBC Entertainment & Arts",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
     "published_at": "2026-12-05T23:02:49+00:00",
-    "collected_at": "2026-12-06T23:22:11.967467+00:00",
+    "collected_at": "2026-12-07T08:11:14.990907+00:00",
     "origin": "rss"
   },
   {
@@ -1268,7 +1796,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-05T22:59:01+00:00",
-    "collected_at": "2026-12-06T23:22:11.966839+00:00",
+    "collected_at": "2026-12-07T08:11:07.191416+00:00",
     "origin": "rss"
   },
   {
@@ -1280,7 +1808,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-05T22:59:01+00:00",
-    "collected_at": "2026-12-06T23:22:13.171530+00:00",
+    "collected_at": "2026-12-07T08:11:08.377457+00:00",
     "origin": "google_news"
   },
   {
@@ -1304,7 +1832,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-05T22:41:07+00:00",
-    "collected_at": "2026-12-06T23:22:20.716632+00:00",
+    "collected_at": "2026-12-07T08:11:15.634177+00:00",
     "origin": "google_news"
   },
   {
@@ -1316,7 +1844,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-05T22:27:26+00:00",
-    "collected_at": "2026-12-06T23:22:20.721123+00:00",
+    "collected_at": "2026-12-07T08:11:15.634614+00:00",
     "origin": "google_news"
   },
   {
@@ -1328,7 +1856,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T22:05:02+00:00",
-    "collected_at": "2026-12-06T23:22:13.888038+00:00",
+    "collected_at": "2026-12-07T08:11:08.908508+00:00",
     "origin": "google_news"
   },
   {
@@ -1364,7 +1892,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-05T21:48:29+00:00",
-    "collected_at": "2026-12-06T23:22:11.965155+00:00",
+    "collected_at": "2026-12-07T08:11:07.189791+00:00",
     "origin": "rss"
   },
   {
@@ -1388,7 +1916,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-05T21:18:19+00:00",
-    "collected_at": "2026-12-06T23:22:20.712792+00:00",
+    "collected_at": "2026-12-07T08:11:15.628709+00:00",
     "origin": "google_news"
   },
   {
@@ -1400,7 +1928,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-05T20:46:13+00:00",
-    "collected_at": "2026-12-06T23:22:11.965034+00:00",
+    "collected_at": "2026-12-07T08:11:07.189583+00:00",
     "origin": "rss"
   },
   {
@@ -1440,6 +1968,18 @@
     "origin": "google_news"
   },
   {
+    "id": "1e0010cde4a8e34dfe542ced",
+    "title": "Marlyne Barrett Dies: ‘Chicago Med’ Star Was 48 - Deadline",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNODR5bmVwdHJEX0xkMGNnSElGQW5ZUHNHd1lOTGk2clJHbkVOWHJuckxCQW9LOGJEbU1FTlZJMWhTZWxCX0dqZG1IRm9rY25MWXZQV2JJRDNtSFlZZTNjSmtJOEdPeTdzc0wzc0VQenIzd2xTbURMRDFjNnU0THlFcUVDQVFMQk0?oc=5",
+    "summary": "Marlyne Barrett Dies: ‘Chicago Med’ Star Was 48 Deadline",
+    "source": "Deadline",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-05T20:00:00+00:00",
+    "collected_at": "2026-12-07T08:11:15.641566+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "91a337274305a4df094bcd68",
     "title": "U.S. economy is losing workers due to immigration restrictions, retirements - The Washington Post",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX2ZtOERVWF9BZVFzZUcxUnJMX0FwczZ1MEJ0STYycHFvM2MyQkFMRlQtMHVvNWlOdkY2VjE1MnJrT0FwM25JNXhXVGdiVjNkcWszY01PdWZSTWZaWXBEVjBndEdNSVlGSkxJd1dxVkFrTjdFTGlkWTZhbVZaMTNYU3JidS1VLWlQSUQtOW9wbzBrRkFwek12STZTLTBfN3hPdFRBZzNXWS02QnZUSlNKTk9NcUdOZm1LZWh0Ni1HekdYbUNkRzRnS0k5ZWhQcWlCVnFCSTQ3WDlFLThkQXBCUVhsNEoycXVXR3c?oc=5",
@@ -1452,18 +1992,6 @@
     "origin": "google_news"
   },
   {
-    "id": "f97f66fac16769ec8f5fce22",
-    "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
-    "summary": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-12-05T19:58:12+00:00",
-    "collected_at": "2026-12-06T23:22:19.919059+00:00",
-    "origin": "google_news"
-  },
-  {
     "id": "57ce5284dad6aba8f1f27afc",
     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography - The Verge",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWxxVFFaYTUzRUdPSDBNZUdMZzFydllia3RpVDJhUEJCbmtHV251Y1o5WF9xUGQ0al9PLTBpVEdodFJrYzgxTy1UZmNZOXFKSDBQMXhjTU53NHJsS2dWdmJBQlRjT0IyY19ETWRhMUlLNHc4OUlPRzBWR3BfZUU1UWxTWk44bGhBSExJM3Q0ZWFJeDQxMGtFMnBUUUJWUlV5d05IeWRnbTdaY2oxQlE?oc=5",
@@ -1472,7 +2000,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-05T19:49:32+00:00",
-    "collected_at": "2026-12-06T23:22:19.914412+00:00",
+    "collected_at": "2026-12-07T08:11:14.935777+00:00",
     "origin": "google_news"
   },
   {
@@ -1520,7 +2048,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T19:29:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.889329+00:00",
+    "collected_at": "2026-12-07T08:11:08.912716+00:00",
     "origin": "google_news"
   },
   {
@@ -1544,7 +2072,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-05T19:22:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.171152+00:00",
+    "collected_at": "2026-12-07T08:11:08.377767+00:00",
     "origin": "google_news"
   },
   {
@@ -1556,7 +2084,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-05T19:04:15+00:00",
-    "collected_at": "2026-12-06T23:22:11.965407+00:00",
+    "collected_at": "2026-12-07T08:11:07.190246+00:00",
     "origin": "rss"
   },
   {
@@ -1580,7 +2108,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-05T19:00:11+00:00",
-    "collected_at": "2026-12-06T23:22:20.713979+00:00",
+    "collected_at": "2026-12-07T08:11:15.630922+00:00",
     "origin": "google_news"
   },
   {
@@ -1616,7 +2144,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-05T18:55:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.171343+00:00",
+    "collected_at": "2026-12-07T08:11:08.378730+00:00",
     "origin": "google_news"
   },
   {
@@ -1628,7 +2156,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-05T18:48:43+00:00",
-    "collected_at": "2026-12-06T23:22:20.715782+00:00",
+    "collected_at": "2026-12-07T08:11:15.632243+00:00",
     "origin": "google_news"
   },
   {
@@ -1641,6 +2169,18 @@
     "priority": 7,
     "published_at": "2026-12-05T18:48:04+00:00",
     "collected_at": "2026-12-06T00:04:26.186411+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "f97f66fac16769ec8f5fce22",
+    "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
+    "summary": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-05T18:44:00+00:00",
+    "collected_at": "2026-12-07T08:11:14.950541+00:00",
     "origin": "google_news"
   },
   {
@@ -1676,7 +2216,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-05T17:59:29+00:00",
-    "collected_at": "2026-12-06T23:22:19.913567+00:00",
+    "collected_at": "2026-12-07T08:11:14.936773+00:00",
     "origin": "google_news"
   },
   {
@@ -1688,7 +2228,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-05T17:44:00+00:00",
-    "collected_at": "2026-12-06T23:22:17.230600+00:00",
+    "collected_at": "2026-12-07T08:11:12.068869+00:00",
     "origin": "google_news"
   },
   {
@@ -1700,7 +2240,19 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-05T17:35:27+00:00",
-    "collected_at": "2026-12-06T07:32:34.877050+00:00",
+    "collected_at": "2026-12-07T08:11:15.640601+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "c02ff92c3ba91f696ca3c522",
+    "title": "‘Hunger Games’ Hits $500M Globally as ‘Violent Night 2’ Unwraps Third Place in Subdued Weekend - The Hollywood Reporter",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVDAwc3ZHV2JlSXZnSml0eUktLW1qZmtFZnpBbDRpYnQ5M2twcWdvc0h0MXMxUUhzY2JERmtnbXVvWHdfbVpfYUVjSWpkUUF5b0o3VUVGWjlXUHYxTFZfSUdkYU16NWphSVhicnNGYWpNQjhWa1BpanQxOXBGdXZTdXJBQ0pUbzF2V2JjNjZ1b0J6ZDlQTWV0QkxrS0tmbzIzNDJxVUwtM3BIcDZ3NVJORmhBS2tXd01kR0NkYlJqQXo?oc=5",
+    "summary": "‘Hunger Games’ Hits $500M Globally as ‘Violent Night 2’ Unwraps Third Place in Subdued Weekend The Hollywood Reporter",
+    "source": "The Hollywood Reporter",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-05T17:03:47+00:00",
+    "collected_at": "2026-12-07T08:11:15.639964+00:00",
     "origin": "google_news"
   },
   {
@@ -1708,11 +2260,11 @@
     "title": "Trump renames California forest after film star John Wayne",
     "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
     "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
+    "source": "BBC Entertainment & Arts",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
     "published_at": "2026-12-05T16:59:38+00:00",
-    "collected_at": "2026-12-06T23:22:11.965655+00:00",
+    "collected_at": "2026-12-07T08:11:14.989353+00:00",
     "origin": "rss"
   },
   {
@@ -1760,7 +2312,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-05T15:06:16+00:00",
-    "collected_at": "2026-12-06T23:22:21.346833+00:00",
+    "collected_at": "2026-12-07T08:11:16.287839+00:00",
     "origin": "google_news"
   },
   {
@@ -1772,7 +2324,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-05T15:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:19.919932+00:00",
+    "collected_at": "2026-12-07T08:11:14.952213+00:00",
     "origin": "google_news"
   },
   {
@@ -1824,18 +2376,6 @@
     "origin": "google_news"
   },
   {
-    "id": "32393808d12cbbecb297cee1",
-    "title": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms - AP News",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEw3bjZSdjRjdmlXT2lTSzlWNm1Vd0hqT2tGWllEcW1hWFphRXhjSWxvcHEyT2VIWlVicEZXTHZrUVpHNG9SV0RKVTNxWWNlN051Tm1GZ3lzOHQ0aWpxd3FCNHpHNmtWMDhQTExua1VPYzlnei00eldBemRmWmxacWJJNWhPXzRFeU5ycVByai1BNU45NnBmbmdrYXo0SEZPdXZwaUhqNkdhdUxRSlFBVw?oc=5",
-    "summary": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms AP News",
-    "source": "AP News",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-05T13:39:08+00:00",
-    "collected_at": "2026-12-06T23:22:13.170063+00:00",
-    "origin": "google_news"
-  },
-  {
     "id": "4adb0120b9536120e14f6947",
     "title": "After the Burnham bounce, is this week the government's first wobble? - BBC",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UVFBpa29nM0NRdHpnc2szLUhKYV9CUFhvSm1ZZzJpSXM4NFNiVDNMOF9Wdm1PVC1tYXBpRTIzbTNPTmlJRDhGVDV3dGxZRFNrSGtQRHcwSkhEN3c?oc=5",
@@ -1848,6 +2388,18 @@
     "origin": "google_news"
   },
   {
+    "id": "32393808d12cbbecb297cee1",
+    "title": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms - AP News",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEw3bjZSdjRjdmlXT2lTSzlWNm1Vd0hqT2tGWllEcW1hWFphRXhjSWxvcHEyT2VIWlVicEZXTHZrUVpHNG9SV0RKVTNxWWNlN051Tm1GZ3lzOHQ0aWpxd3FCNHpHNmtWMDhQTExua1VPYzlnei00eldBemRmWmxacWJJNWhPXzRFeU5ycVByai1BNU45NnBmbmdrYXo0SEZPdXZwaUhqNkdhdUxRSlFBVw?oc=5",
+    "summary": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms AP News",
+    "source": "AP News",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-05T13:11:00+00:00",
+    "collected_at": "2026-12-07T08:11:08.379087+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "fbbf40c343d28db19292493c",
     "title": "As changes come to Minnesota library users, readers worry about access, rural residents - MPR News",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWnpUWHNzUF9rRmlNTGNWN0syNGhMOTVSSi1kM2VDcUY5QlM0VjVZbTVRM2h6MVNRc21hSThZVmtfREstaWhINENKQnIxUUV3dDBrcG9kV0lBbkVtdTEwVHIwRkpMMXlFVWNfWlFaVllsU25XaVUzTmt4WHRIdXU2cFg4SGVpc0dTUnN0YzZ2WDBaeTNoei1FOGdmQm9UMWVVejFjS3RMWjl0Q3N1OHdpNTJ1QlVLZmlLbjVrRlZtU2dZQQ?oc=5",
@@ -1856,7 +2408,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T13:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.885764+00:00",
+    "collected_at": "2026-12-07T08:11:08.904082+00:00",
     "origin": "google_news"
   },
   {
@@ -1868,7 +2420,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T13:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.890514+00:00",
+    "collected_at": "2026-12-07T08:11:08.914336+00:00",
     "origin": "google_news"
   },
   {
@@ -1884,18 +2436,6 @@
     "origin": "google_news"
   },
   {
-    "id": "1a8642035e897a8201b2aae3",
-    "title": "Nepal flood survivors seethe as aid lags 100 days after thousands killed - AP News",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbm1zTEpDd0ZzZDlreUxvREljOTVhZUh0S214Z0V5d3NpWTVBd1ZIS3NUMmZ6X2g5clhIcmFJLTJXdnJUclRoYV83cU50SlZwaDR4bTRDMjVaSk9NMUxXdUdNN3FUWTBIc3hDUnlTQXdtR0RUSGVHUWV4TlhESTZGZFd5Rlp6U25kWGdSbTRuZldvWDhn?oc=5",
-    "summary": "Nepal flood survivors seethe as aid lags 100 days after thousands killed AP News",
-    "source": "AP News",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-12-05T12:57:00+00:00",
-    "collected_at": "2026-12-06T17:09:17.199149+00:00",
-    "origin": "google_news"
-  },
-  {
     "id": "f8208efc02087f45a6679374",
     "title": "Letchworth Christmas event marks 10 years amid high demand - BBC",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1a2doNGdyNXMzTlJlcThhZEdxSkszVEFfc2J5SVFQeGk3RjJ5ZjVOVlpndmRZTEVlSEltM0laZFItVGVJZFRnc2RjakRYcDUzVmpLZWZaeHJPUDg?oc=5",
@@ -1904,7 +2444,19 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-05T12:47:44+00:00",
-    "collected_at": "2026-12-06T23:22:21.346266+00:00",
+    "collected_at": "2026-12-07T08:11:16.286253+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "d1da007474632fbed136d3dc",
+    "title": "Strait of Hormuz: US rescue fighter jet pilot from crash wit emergency ejection - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwOHNVX2hQXzVPa2p2UEZJRzZ0bXF2REExOFp2VXcwZmpLOTI2Y1BNNXB3SDRUbkZPeFZPVkdJZ1ViZ1EyMHlfbGFwOTNqLW1URVFjU3RicGVOM2U2Y0HSAWNBVV95cUxQZUdJMHBBcXRwejZ4M3JxaDFfSEQ2NGs2RU16ZWM0NVdkUjlhT3VtNEhEdFJvZF9FZzNuZ2RJXzkwY1ZBVWZwTVphckNNd3NKM2hGVVg0X1JsZ2FyY1lJVVFWS28?oc=5",
+    "summary": "Strait of Hormuz: US rescue fighter jet pilot from crash wit emergency ejection BBC",
+    "source": "BBC",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-05T12:41:52+00:00",
+    "collected_at": "2026-12-07T08:11:16.283936+00:00",
     "origin": "google_news"
   },
   {
@@ -1952,7 +2504,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T12:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.888452+00:00",
+    "collected_at": "2026-12-07T08:11:08.911643+00:00",
     "origin": "google_news"
   },
   {
@@ -1964,7 +2516,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T12:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.890322+00:00",
+    "collected_at": "2026-12-07T08:11:08.916403+00:00",
     "origin": "google_news"
   },
   {
@@ -1976,7 +2528,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T12:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.891619+00:00",
+    "collected_at": "2026-12-07T08:11:08.916728+00:00",
     "origin": "google_news"
   },
   {
@@ -2012,7 +2564,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T11:30:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.888742+00:00",
+    "collected_at": "2026-12-07T08:11:08.910980+00:00",
     "origin": "google_news"
   },
   {
@@ -2024,7 +2576,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T11:30:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.888954+00:00",
+    "collected_at": "2026-12-07T08:11:08.911978+00:00",
     "origin": "google_news"
   },
   {
@@ -2036,7 +2588,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T11:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.888242+00:00",
+    "collected_at": "2026-12-07T08:11:08.908968+00:00",
     "origin": "google_news"
   },
   {
@@ -2048,7 +2600,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T11:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.889924+00:00",
+    "collected_at": "2026-12-07T08:11:08.915310+00:00",
     "origin": "google_news"
   },
   {
@@ -2060,7 +2612,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T11:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.890131+00:00",
+    "collected_at": "2026-12-07T08:11:08.915633+00:00",
     "origin": "google_news"
   },
   {
@@ -2108,7 +2660,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-05T10:25:42+00:00",
-    "collected_at": "2026-12-06T23:22:21.345238+00:00",
+    "collected_at": "2026-12-07T08:11:16.284550+00:00",
     "origin": "google_news"
   },
   {
@@ -2120,7 +2672,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-05T10:22:35+00:00",
-    "collected_at": "2026-12-06T23:22:21.342610+00:00",
+    "collected_at": "2026-12-07T08:11:16.281225+00:00",
     "origin": "google_news"
   },
   {
@@ -2156,7 +2708,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-05T10:04:08+00:00",
-    "collected_at": "2026-12-06T23:22:11.965282+00:00",
+    "collected_at": "2026-12-07T08:11:07.190035+00:00",
     "origin": "rss"
   },
   {
@@ -2244,6 +2796,18 @@
     "origin": "rss"
   },
   {
+    "id": "c21808764725b630ba3d9388",
+    "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLTdwcDJiNUNpYTk4VTMyLURob2pDS1BhT0RlUkFiRENvNFNpQU5mN2RXQTUtbk9vN2x1YVJWZ1dqTEd5NkhPUW9LUzNCMVpfanZJQlNjd3FlbmhOMGhVc2F2dmhuUDVlVUdWd3pIRndDNkFRR2FEeTJ4WEdHT1FJOW9DV09MWUVhYzFGQ1hVbGZ5Qy1XVXo2RVBFbnZYOTFMMm44T3hFOHBTdWhJeEZPTWpOcUxmc2o4Q3FIS1RWdWdYaTE4WUNfUA?oc=5",
+    "summary": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-05T09:35:43+00:00",
+    "collected_at": "2026-12-07T08:11:14.953764+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "80c40c1e3b9496d8cbd67350",
     "title": "Italy urges firms to map encryption systems as AI, quantum threats grow - Reuters",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcXlBSjJLYVI0MWtYMmhFQXQ3dGs0aWxHNG94a2t1VmxLQmxtcjVWc3FlOGhtV1ZrTTVYeFR5UGtvZGRlaHNNSmUxVmlXQlIwUkdQMWJLRHZqTlRJMmNWU2pvUzBoNVdBNENWTEI1QTR2NjJWQTByb2w3YXVSelYyNWZiVkRDc3E0ZWQ3WTRZSzM3cGlkZUIzUnM3VUtZa1VFc29BU0s3LTRrYVFzRXp3UXJ0WjZHSmkw?oc=5",
@@ -2252,7 +2816,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-05T08:58:37+00:00",
-    "collected_at": "2026-12-06T23:22:19.916526+00:00",
+    "collected_at": "2026-12-07T08:11:14.940842+00:00",
     "origin": "google_news"
   },
   {
@@ -2264,7 +2828,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-05T08:54:40+00:00",
-    "collected_at": "2026-12-06T23:22:11.967219+00:00",
+    "collected_at": "2026-12-07T08:11:07.192471+00:00",
     "origin": "rss"
   },
   {
@@ -2273,10 +2837,10 @@
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
     "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
     "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
+    "category_hint": "Tech & AI",
+    "priority": 8,
     "published_at": "2026-12-05T08:51:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.174346+00:00",
+    "collected_at": "2026-12-07T08:11:14.941164+00:00",
     "origin": "google_news"
   },
   {
@@ -2312,7 +2876,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-05T07:25:23+00:00",
-    "collected_at": "2026-12-06T23:22:21.347523+00:00",
+    "collected_at": "2026-12-07T08:11:16.292950+00:00",
     "origin": "google_news"
   },
   {
@@ -2429,10 +2993,10 @@
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDJOeGFCNHBmZWpNWmF5dFZfZ1pWYTN5Vm84TGpBS1RNclBZTTU0Ulp4dzc1NzBQX2h3QkVraFNQNm1GZVdMdUZtOVZrWWI4eTJjMmIzdWR6OHVyVkJZOTV0b3hmbVVtODBmVG5NRlhvN0tQcU5LdzZycXpxandpOEJvNS04NDAySURrU1pLVHA3R2NRaEtBaFJ5WUFXMnIwcnY4b2ZtV2pwNXdEWUhJUzFhYmFkZnJITHc4?oc=5",
     "summary": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him AP News",
     "source": "AP News",
-    "category_hint": "Top News",
-    "priority": 9,
+    "category_hint": "Good News",
+    "priority": 7,
     "published_at": "2026-12-05T05:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.172312+00:00",
+    "collected_at": "2026-12-07T08:11:16.286573+00:00",
     "origin": "google_news"
   },
   {
@@ -2444,7 +3008,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T04:53:36+00:00",
-    "collected_at": "2026-12-06T23:22:13.887210+00:00",
+    "collected_at": "2026-12-07T08:11:08.907845+00:00",
     "origin": "google_news"
   },
   {
@@ -2672,7 +3236,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-05T02:06:05+00:00",
-    "collected_at": "2026-12-06T23:22:17.229471+00:00",
+    "collected_at": "2026-12-07T08:11:12.066297+00:00",
     "origin": "google_news"
   },
   {
@@ -2720,7 +3284,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T01:11:24+00:00",
-    "collected_at": "2026-12-06T07:32:28.490909+00:00",
+    "collected_at": "2026-12-07T08:11:08.909299+00:00",
     "origin": "google_news"
   },
   {
@@ -2732,7 +3296,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-05T01:03:00+00:00",
-    "collected_at": "2026-12-06T23:22:21.347715+00:00",
+    "collected_at": "2026-12-07T08:11:16.289652+00:00",
     "origin": "google_news"
   },
   {
@@ -2744,7 +3308,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-05T01:00:02+00:00",
-    "collected_at": "2026-12-06T23:22:20.183244+00:00",
+    "collected_at": "2026-12-07T08:11:14.988187+00:00",
     "origin": "rss"
   },
   {
@@ -2780,7 +3344,19 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-05T00:05:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.889718+00:00",
+    "collected_at": "2026-12-07T08:11:08.912298+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "4e86488ba79ec937124890dd",
+    "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
+    "summary": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-05T00:02:00+00:00",
+    "collected_at": "2026-12-07T08:11:14.949271+00:00",
     "origin": "google_news"
   },
   {
@@ -2804,7 +3380,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-04T23:32:35+00:00",
-    "collected_at": "2026-12-06T23:22:19.918472+00:00",
+    "collected_at": "2026-12-07T08:11:14.949926+00:00",
     "origin": "google_news"
   },
   {
@@ -2844,6 +3420,18 @@
     "origin": "google_news"
   },
   {
+    "id": "54d6efef2165b08ba29debdb",
+    "title": "Texas Supreme Court says state law allows AI-generated deposition transcripts - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1FyV1JDUDRzaTEzaGx0SzJqcEJka2ltLW5DRFpTczM1QWgzTTdHVG1lbU1WMXV1b2lkNTJfSjFVc3Yxcjdxd1VNbVBJUDNFUEUzVVZlLWJlc3JOMUlDcmxvQ2p1ekMyaEJ6VnpwbzVDVC0tZWVRQ1c5enV1U09KVVpURDdGNGVOeEEwVkpKeE9UNEhhRzFrUjd6bkNEWkR2c0tiazJwNVNzcjlINDJncjF6RkZELUF1SERpa0YzQWx3Nm52clU1d0tB?oc=5",
+    "summary": "Texas Supreme Court says state law allows AI-generated deposition transcripts Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-04T23:06:08+00:00",
+    "collected_at": "2026-12-07T08:11:14.954097+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "fc4099b6d62fc9d35293ef31",
     "title": "Chief Craig Bell remembered by colleagues as dedicated public servant - Star Tribune",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mUlpTRDM3UWNjLXBodFdKT2h4cFR6TEtEOExGOHpJLTFNcmZzVG9PNWdwYWRrS2ZmVEZvZ0Q2ckVTMDN1dk1mWFFaZzI4R3dJckNTSEZVbi0tRjUxaGVKenBTaXpqYjVyWUFFMXNnY3F1UQ?oc=5",
@@ -2864,7 +3452,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-04T23:01:00+00:00",
-    "collected_at": "2026-12-06T23:22:17.229275+00:00",
+    "collected_at": "2026-12-07T08:11:12.065855+00:00",
     "origin": "google_news"
   },
   {
@@ -2888,7 +3476,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T22:53:02+00:00",
-    "collected_at": "2026-12-06T23:22:20.717300+00:00",
+    "collected_at": "2026-12-07T08:11:15.635593+00:00",
     "origin": "google_news"
   },
   {
@@ -2900,7 +3488,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-04T22:50:12+00:00",
-    "collected_at": "2026-12-06T23:22:13.892025+00:00",
+    "collected_at": "2026-12-07T08:11:08.915980+00:00",
     "origin": "google_news"
   },
   {
@@ -2940,6 +3528,18 @@
     "origin": "google_news"
   },
   {
+    "id": "77d5755f1d07cc439464ebd3",
+    "title": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0ZVRUQwMHl4Y0xKZjZoS2txTmdIaXhITnRaX1ZvWk9uTXhYQ3phOU0xN2FxMEE1Yk9nSjJoMGFNN0VPUFRROEpTeGNwMnp3MTFJLUJ3SC1PS21lZksxRVZkNXJYRk9yekpSZklNQ3pEc0xZcy04bVRxX3NlQmZsN04xR3h4MEgxeTlrRjVFaUsxMmIxdmZCRDFvenhHV0s1UlJDdXRMZGFrWkZVTUdGY29IWVROYUNfdWc?oc=5",
+    "summary": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-04T22:08:51+00:00",
+    "collected_at": "2026-12-07T08:11:14.954840+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "0ca9ea0386613a7314d0f222",
     "title": "China Cracks Down on 500,000 “Harmful, Vulgar” Microdramas in Thriving Sector - The Hollywood Reporter",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSkMtaXktNkRRbjJwaHhlTl82dDE3S1FGRkx0eW5pN0RZaFJZRXNnS3FyOWt0M2lrdXBWVl9YMVIwa0Q5Wk53TnYxcTJIVHhPaWZxLXV3WXNZQUVaa0lYdDhOMW1HU1VlSDEzV2FKVUUzdEQtZE5DV19VTkN0bktjWEs4YzYxRDNpc2g3b0tScw?oc=5",
@@ -2948,7 +3548,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T22:00:20+00:00",
-    "collected_at": "2026-12-06T23:22:20.714413+00:00",
+    "collected_at": "2026-12-07T08:11:15.631916+00:00",
     "origin": "google_news"
   },
   {
@@ -2960,7 +3560,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T21:55:57+00:00",
-    "collected_at": "2026-12-06T23:22:20.183628+00:00",
+    "collected_at": "2026-12-07T08:11:14.988596+00:00",
     "origin": "rss"
   },
   {
@@ -2972,7 +3572,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-04T21:33:24+00:00",
-    "collected_at": "2026-12-06T23:22:19.918844+00:00",
+    "collected_at": "2026-12-07T08:11:14.950235+00:00",
     "origin": "google_news"
   },
   {
@@ -2984,7 +3584,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-04T21:33:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.890705+00:00",
+    "collected_at": "2026-12-07T08:11:08.914645+00:00",
     "origin": "google_news"
   },
   {
@@ -2996,7 +3596,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T21:32:30+00:00",
-    "collected_at": "2026-12-06T23:22:20.184477+00:00",
+    "collected_at": "2026-12-07T08:11:14.990067+00:00",
     "origin": "rss"
   },
   {
@@ -3044,7 +3644,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T21:07:19+00:00",
-    "collected_at": "2026-12-06T23:22:20.716425+00:00",
+    "collected_at": "2026-12-07T08:11:15.633526+00:00",
     "origin": "google_news"
   },
   {
@@ -3068,7 +3668,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-04T20:59:02+00:00",
-    "collected_at": "2026-12-06T07:32:31.602815+00:00",
+    "collected_at": "2026-12-07T08:11:12.071890+00:00",
     "origin": "google_news"
   },
   {
@@ -3152,7 +3752,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-04T20:45:00+00:00",
-    "collected_at": "2026-12-06T23:22:17.228254+00:00",
+    "collected_at": "2026-12-07T08:11:12.064256+00:00",
     "origin": "google_news"
   },
   {
@@ -3188,7 +3788,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-04T20:30:10+00:00",
-    "collected_at": "2026-12-06T23:22:19.913762+00:00",
+    "collected_at": "2026-12-07T08:11:14.937733+00:00",
     "origin": "google_news"
   },
   {
@@ -3200,7 +3800,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T20:29:51+00:00",
-    "collected_at": "2026-12-06T23:22:20.714202+00:00",
+    "collected_at": "2026-12-07T08:11:15.631578+00:00",
     "origin": "google_news"
   },
   {
@@ -3212,7 +3812,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-04T20:23:12+00:00",
-    "collected_at": "2026-12-06T23:22:17.226086+00:00",
+    "collected_at": "2026-12-07T08:11:12.061795+00:00",
     "origin": "google_news"
   },
   {
@@ -3272,7 +3872,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-04T19:48:00+00:00",
-    "collected_at": "2026-12-06T23:22:17.225344+00:00",
+    "collected_at": "2026-12-07T08:11:12.061139+00:00",
     "origin": "google_news"
   },
   {
@@ -3320,7 +3920,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T19:35:01+00:00",
-    "collected_at": "2026-12-06T23:22:20.718176+00:00",
+    "collected_at": "2026-12-07T08:11:15.636576+00:00",
     "origin": "google_news"
   },
   {
@@ -3392,7 +3992,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-04T19:18:58+00:00",
-    "collected_at": "2026-12-06T23:22:17.224666+00:00",
+    "collected_at": "2026-12-07T08:11:12.060138+00:00",
     "origin": "google_news"
   },
   {
@@ -3464,7 +4064,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-04T18:50:39+00:00",
-    "collected_at": "2026-12-06T23:22:21.849340+00:00",
+    "collected_at": "2026-12-07T08:11:16.936165+00:00",
     "origin": "google_news"
   },
   {
@@ -3476,7 +4076,19 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-04T18:43:28+00:00",
-    "collected_at": "2026-12-06T23:22:19.919732+00:00",
+    "collected_at": "2026-12-07T08:11:14.951904+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "118d2731240328f06f208d56",
+    "title": "Inside Ralph Lauren’s Holiday Wonderland With Kacey Musgraves, Kate Hudson and Mindy Kaling - The Hollywood Reporter",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3dXeUczdi1xdHJhZUFka3lKUTdDWjlGZTNWOE9LT0QtN1hiOUY1cHBfaE4tQ2o0WFl6MkNHdHBzbklMb3k5Q1FlZFNFNV9pa1BPdnFiVVNVQk8yYU1wZnpjejZxd0syc0JPU2FQdjR2NjZ4djZpVXIyMWhWeXBMZlZaZmd5d0NxLXl6eWJqbkZWLVVRRzdWNzRVVWdsQ3BpRElCNjJZZmNJQUduT3E1M0plaEYtRklPQzk5TmZrUQ?oc=5",
+    "summary": "Inside Ralph Lauren’s Holiday Wonderland With Kacey Musgraves, Kate Hudson and Mindy Kaling The Hollywood Reporter",
+    "source": "The Hollywood Reporter",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-04T18:35:27+00:00",
+    "collected_at": "2026-12-07T08:11:15.640284+00:00",
     "origin": "google_news"
   },
   {
@@ -3548,7 +4160,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-04T18:11:45+00:00",
-    "collected_at": "2026-12-06T23:22:17.226681+00:00",
+    "collected_at": "2026-12-07T08:11:12.062919+00:00",
     "origin": "google_news"
   },
   {
@@ -3584,7 +4196,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T18:01:13+00:00",
-    "collected_at": "2026-12-06T23:22:20.720689+00:00",
+    "collected_at": "2026-12-07T08:11:15.638633+00:00",
     "origin": "google_news"
   },
   {
@@ -3620,7 +4232,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-04T17:52:33+00:00",
-    "collected_at": "2026-12-06T23:22:17.223740+00:00",
+    "collected_at": "2026-12-07T08:11:12.059071+00:00",
     "origin": "google_news"
   },
   {
@@ -3656,7 +4268,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-04T17:36:00+00:00",
-    "collected_at": "2026-12-06T23:22:17.226485+00:00",
+    "collected_at": "2026-12-07T08:11:12.062586+00:00",
     "origin": "google_news"
   },
   {
@@ -3668,7 +4280,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-04T17:33:55+00:00",
-    "collected_at": "2026-12-06T23:22:21.349062+00:00",
+    "collected_at": "2026-12-07T08:11:16.291260+00:00",
     "origin": "google_news"
   },
   {
@@ -3680,7 +4292,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T17:33:13+00:00",
-    "collected_at": "2026-12-06T23:22:20.716846+00:00",
+    "collected_at": "2026-12-07T08:11:15.635937+00:00",
     "origin": "google_news"
   },
   {
@@ -3720,6 +4332,18 @@
     "origin": "google_news"
   },
   {
+    "id": "1a0e913134351404bdeb1cb9",
+    "title": "DIRECTV Now Lets You Bundle Netflix, HBO Max and Apple TV for Less - The Hollywood Reporter",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZkNpRXpGZXVlUlRteWJyTGdYQmw4eTM0WUFmNkNRT2FoeHFudkdIUXNkajFCbXJQMmh2V1c5dVJheTJpRXA2N0k2a2xOR2dPc1JER256SzRnLXdQdDJBcHBWeG84d2txcFZoR19vRVUxYVRKV3E2dGUyaG9DTVFyOTQ3dXZqTjRqZ3FOTWVGcjc1NUhsXzZNS2JnakVtZ1Q3TWkyRS00akJLS01UazdqdThzVQ?oc=5",
+    "summary": "DIRECTV Now Lets You Bundle Netflix, HBO Max and Apple TV for Less The Hollywood Reporter",
+    "source": "The Hollywood Reporter",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-04T17:26:43+00:00",
+    "collected_at": "2026-12-07T08:11:15.638963+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "392dfc7bc315b5f3b36e642b",
     "title": "U.S. Hiring Stalls - The New York Times",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QdS02a01Uamk4bGs0dUxPSGxlQUNCd2Y0a0JrVVlwQU5ZWDk1dWJWN1ZZZ1J5NEl1NlVsV082dHdYN25VdlJIazNCNUNYT2hPTnJDclBjRzRDYnozZUpkemVsYjQ0Nnhxcl92a1d3MVNockEzbmc4?oc=5",
@@ -3740,7 +4364,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-04T17:23:16+00:00",
-    "collected_at": "2026-12-06T23:22:19.912704+00:00",
+    "collected_at": "2026-12-07T08:11:14.936127+00:00",
     "origin": "google_news"
   },
   {
@@ -3776,7 +4400,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T17:17:58+00:00",
-    "collected_at": "2026-12-06T23:22:20.183965+00:00",
+    "collected_at": "2026-12-07T08:11:14.988796+00:00",
     "origin": "rss"
   },
   {
@@ -3824,7 +4448,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T16:48:06+00:00",
-    "collected_at": "2026-12-06T23:22:20.184230+00:00",
+    "collected_at": "2026-12-07T08:11:14.989564+00:00",
     "origin": "rss"
   },
   {
@@ -3907,8 +4531,8 @@
     "source": "Truthout",
     "category_hint": "Employment Law",
     "priority": 10,
-    "published_at": "2026-12-04T16:15:53+00:00",
-    "collected_at": "2026-12-06T23:22:17.229884+00:00",
+    "published_at": "2026-12-04T16:12:20+00:00",
+    "collected_at": "2026-12-07T08:11:12.067252+00:00",
     "origin": "google_news"
   },
   {
@@ -3934,6 +4558,18 @@
     "published_at": "2026-12-04T16:00:32+00:00",
     "collected_at": "2026-12-05T17:59:02.488569+00:00",
     "origin": "rss"
+  },
+  {
+    "id": "213b714d83dd758d3fe956bb",
+    "title": "Gia Coppola to Direct Lily Collins as Audrey Hepburn in ‘Breakfast at Tiffany’s’ Making-of Movie ‘Golightly’ - Variety",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGdYUEhmZ3YtVEJ2TGppZy1tMFR4WG1WVWp4R2JfSjZsRlJrM2FNWEVCTDYwcVFYdWx2OFRMWnZoVFNsVDhiMHhicUl5Y3VJRkYzTEFHejNNcjhmQ05DWUxTakRtdi1WLXpzMm1uMDJjOFp6M2xWaFd2UTVISlhqQ1lBR0o2SGx0VmZtVGxPRFVqbW8wNXdOSnNFRFdOZWEwLXRwX3B3?oc=5",
+    "summary": "Gia Coppola to Direct Lily Collins as Audrey Hepburn in ‘Breakfast at Tiffany’s’ Making-of Movie ‘Golightly’ Variety",
+    "source": "Variety",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-04T16:00:27+00:00",
+    "collected_at": "2026-12-07T08:11:15.640946+00:00",
+    "origin": "google_news"
   },
   {
     "id": "8ffca4ac16454550fe722feb",
@@ -3980,7 +4616,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-04T15:37:53+00:00",
-    "collected_at": "2026-12-06T23:22:13.891003+00:00",
+    "collected_at": "2026-12-07T08:11:08.913363+00:00",
     "origin": "google_news"
   },
   {
@@ -3994,18 +4630,6 @@
     "published_at": "2026-12-04T15:33:28+00:00",
     "collected_at": "2026-12-05T09:03:54.084526+00:00",
     "origin": "rss"
-  },
-  {
-    "id": "457c3f7789e427da2ddc0169",
-    "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
-    "summary": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-12-04T15:15:47+00:00",
-    "collected_at": "2026-12-06T00:04:24.754949+00:00",
-    "origin": "google_news"
   },
   {
     "id": "18c88bfebe409ffde23acd8d",
@@ -4148,7 +4772,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T14:20:00+00:00",
-    "collected_at": "2026-12-06T23:22:20.715377+00:00",
+    "collected_at": "2026-12-07T08:11:15.632893+00:00",
     "origin": "google_news"
   },
   {
@@ -4196,7 +4820,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-04T14:03:18+00:00",
-    "collected_at": "2026-12-06T23:22:24.176183+00:00",
+    "collected_at": "2026-12-07T08:11:19.710917+00:00",
     "origin": "google_news"
   },
   {
@@ -4208,7 +4832,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T14:01:39+00:00",
-    "collected_at": "2026-12-06T23:22:20.713521+00:00",
+    "collected_at": "2026-12-07T08:11:15.630129+00:00",
     "origin": "google_news"
   },
   {
@@ -4308,6 +4932,18 @@
     "origin": "google_news"
   },
   {
+    "id": "c8dd1e639a623ace8e81a099",
+    "title": "‘Rivals’ Cast Reimagines Wham!’s “Last Christmas” Music Video - The Hollywood Reporter",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWpHeTc3Qm5hZmw4NUYyUE1sWW1FSE5NOXdkLU9ndF91N0V1NUVwT3RoTHpvQnBxRnpDdDFhZFRrTllxVnBUWE40VmlGd3FQbXotdE5hWmlJY1E3SGNIRFJ1NUZPX0dJMFJHYmxQTV9uWExwZDc3OGpQNGdVLWlRRnlaWVdETjlnZmFOSjRiYllZdmFyemwwcDlVenp3QmRPMEh1UDFlMDdaeE1UUF9vQWQ4VlgxNHc?oc=5",
+    "summary": "‘Rivals’ Cast Reimagines Wham!’s “Last Christmas” Music Video The Hollywood Reporter",
+    "source": "The Hollywood Reporter",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-04T13:06:12+00:00",
+    "collected_at": "2026-12-07T08:11:15.641260+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "3c503ef3f4aa6764affad3a9",
     "title": "Ex-BBC presenter and 'utter gentleman' Keith Skues dies at 87",
     "url": "https://www.bbc.co.uk/news/articles/c6d71zggz55po?at_medium=RSS&at_campaign=rss",
@@ -4316,7 +4952,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T12:52:58+00:00",
-    "collected_at": "2026-12-06T23:22:20.184724+00:00",
+    "collected_at": "2026-12-07T08:11:14.990477+00:00",
     "origin": "rss"
   },
   {
@@ -4340,7 +4976,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T12:37:44+00:00",
-    "collected_at": "2026-12-06T23:22:20.184846+00:00",
+    "collected_at": "2026-12-07T08:11:14.990677+00:00",
     "origin": "rss"
   },
   {
@@ -4364,7 +5000,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T12:01:14+00:00",
-    "collected_at": "2026-12-06T23:22:20.183500+00:00",
+    "collected_at": "2026-12-07T08:11:14.988392+00:00",
     "origin": "rss"
   },
   {
@@ -4424,7 +5060,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T11:44:26+00:00",
-    "collected_at": "2026-12-06T23:22:20.184355+00:00",
+    "collected_at": "2026-12-07T08:11:14.989806+00:00",
     "origin": "rss"
   },
   {
@@ -4472,7 +5108,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-04T11:38:16+00:00",
-    "collected_at": "2026-12-06T23:22:21.343946+00:00",
+    "collected_at": "2026-12-07T08:11:16.282988+00:00",
     "origin": "google_news"
   },
   {
@@ -4556,7 +5192,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-04T10:14:41+00:00",
-    "collected_at": "2026-12-06T23:22:19.914730+00:00",
+    "collected_at": "2026-12-07T08:11:14.937105+00:00",
     "origin": "google_news"
   },
   {
@@ -4580,7 +5216,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-04T10:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:21.347915+00:00",
+    "collected_at": "2026-12-07T08:11:16.289978+00:00",
     "origin": "google_news"
   },
   {
@@ -4680,6 +5316,18 @@
     "origin": "google_news"
   },
   {
+    "id": "457c3f7789e427da2ddc0169",
+    "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+    "summary": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-04T08:51:59+00:00",
+    "collected_at": "2026-12-07T08:11:14.953152+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "6196550884d386e54cb71932",
     "title": "Nearly 90% of residents in local survey against Abingdon reservoir - BBC",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vMjVheEJGRkNnTjZJcFQwRXhRaFlFRHN6ZUZQeEZDOWZaNWUzOWZGc3lVbWd6SlZXRUpBU0lza3V5UnFiaHprV3cxNXZlVmdvOVNvdXBNaVlFTEE?oc=5",
@@ -4688,7 +5336,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-04T08:36:58+00:00",
-    "collected_at": "2026-12-06T23:22:21.347243+00:00",
+    "collected_at": "2026-12-07T08:11:16.288472+00:00",
     "origin": "google_news"
   },
   {
@@ -4712,7 +5360,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-04T08:25:53+00:00",
-    "collected_at": "2026-12-06T23:22:21.344528+00:00",
+    "collected_at": "2026-12-07T08:11:16.283299+00:00",
     "origin": "google_news"
   },
   {
@@ -4748,7 +5396,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-04T08:01:43+00:00",
-    "collected_at": "2026-12-06T23:22:21.347050+00:00",
+    "collected_at": "2026-12-07T08:11:16.288167+00:00",
     "origin": "google_news"
   },
   {
@@ -4856,7 +5504,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-04T07:08:02+00:00",
-    "collected_at": "2026-12-06T23:22:24.178211+00:00",
+    "collected_at": "2026-12-07T08:11:19.713641+00:00",
     "origin": "google_news"
   },
   {
@@ -4952,7 +5600,19 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-04T05:50:07+00:00",
-    "collected_at": "2026-12-06T23:22:21.343142+00:00",
+    "collected_at": "2026-12-07T08:11:16.281658+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "2dc5f5206a6fb68ffc5f56ad",
+    "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
+    "summary": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-04T05:39:00+00:00",
+    "collected_at": "2026-12-07T08:11:14.951578+00:00",
     "origin": "google_news"
   },
   {
@@ -5084,7 +5744,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-04T03:05:00+00:00",
-    "collected_at": "2026-12-06T23:22:19.912939+00:00",
+    "collected_at": "2026-12-07T08:11:14.936446+00:00",
     "origin": "google_news"
   },
   {
@@ -5096,7 +5756,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T02:55:02+00:00",
-    "collected_at": "2026-12-06T23:22:20.716004+00:00",
+    "collected_at": "2026-12-07T08:11:15.633853+00:00",
     "origin": "google_news"
   },
   {
@@ -5120,7 +5780,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-04T02:21:01+00:00",
-    "collected_at": "2026-12-06T23:22:25.453062+00:00",
+    "collected_at": "2026-12-07T08:11:21.325059+00:00",
     "origin": "google_news"
   },
   {
@@ -5228,7 +5888,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T01:30:00+00:00",
-    "collected_at": "2026-12-06T23:22:20.715571+00:00",
+    "collected_at": "2026-12-07T08:11:15.633206+00:00",
     "origin": "google_news"
   },
   {
@@ -5252,7 +5912,19 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-04T01:01:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.886753+00:00",
+    "collected_at": "2026-12-07T08:11:08.905151+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "3082863cab13ea831872b8eb",
+    "title": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event - The Hollywood Reporter",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMUZMZGhvbGYxeHBKWUMzZTNTVXJYeFlUVWUxSFNZLVFkeWIyalVFaUZjVGZ3UW93MncwT3EtMzlORG9leTVVeTI2Mksxck1KM0VQbE96bDJaUlhrcnk5aFIxQ0hneXJHVHNrQ3hrRVhRY2stS2h0ZTVNV0NrcmFicFhoNXlkeUFSenc2b2NycmVrVzJiR0RLdlBLeGhFcUlXUVA1LXJBNHdNTllmZTVEWllEUkdjLU9DOXR4dHU4TQ?oc=5",
+    "summary": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event The Hollywood Reporter",
+    "source": "The Hollywood Reporter",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-04T00:55:49+00:00",
+    "collected_at": "2026-12-07T08:11:15.639620+00:00",
     "origin": "google_news"
   },
   {
@@ -5276,7 +5948,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-04T00:51:56+00:00",
-    "collected_at": "2026-12-06T23:22:20.184103+00:00",
+    "collected_at": "2026-12-07T08:11:14.989143+00:00",
     "origin": "rss"
   },
   {
@@ -5336,7 +6008,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-04T00:12:00+00:00",
-    "collected_at": "2026-12-06T23:22:22.950775+00:00",
+    "collected_at": "2026-12-07T08:11:17.780458+00:00",
     "origin": "google_news"
   },
   {
@@ -5432,7 +6104,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T23:15:00+00:00",
-    "collected_at": "2026-12-06T23:22:19.913364+00:00",
+    "collected_at": "2026-12-07T08:11:14.941465+00:00",
     "origin": "google_news"
   },
   {
@@ -5468,7 +6140,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T22:59:14+00:00",
-    "collected_at": "2026-12-06T23:22:19.919543+00:00",
+    "collected_at": "2026-12-07T08:11:14.952839+00:00",
     "origin": "google_news"
   },
   {
@@ -5516,7 +6188,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-03T22:50:54+00:00",
-    "collected_at": "2026-12-06T23:22:13.887620+00:00",
+    "collected_at": "2026-12-07T08:11:08.907486+00:00",
     "origin": "google_news"
   },
   {
@@ -5600,7 +6272,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-03T22:10:56+00:00",
-    "collected_at": "2026-12-06T23:22:20.184599+00:00",
+    "collected_at": "2026-12-07T08:11:14.990274+00:00",
     "origin": "rss"
   },
   {
@@ -5612,7 +6284,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-03T21:59:42+00:00",
-    "collected_at": "2026-12-06T23:22:17.231023+00:00",
+    "collected_at": "2026-12-07T08:11:12.069921+00:00",
     "origin": "google_news"
   },
   {
@@ -5624,7 +6296,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-03T21:57:33+00:00",
-    "collected_at": "2026-12-06T23:22:17.230096+00:00",
+    "collected_at": "2026-12-07T08:11:12.068006+00:00",
     "origin": "google_news"
   },
   {
@@ -5684,7 +6356,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T21:44:11+00:00",
-    "collected_at": "2026-12-06T23:22:19.915532+00:00",
+    "collected_at": "2026-12-07T08:11:14.939587+00:00",
     "origin": "google_news"
   },
   {
@@ -5720,7 +6392,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T21:38:30+00:00",
-    "collected_at": "2026-12-06T23:22:19.920514+00:00",
+    "collected_at": "2026-12-07T08:11:14.952521+00:00",
     "origin": "google_news"
   },
   {
@@ -5768,7 +6440,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-03T21:30:22+00:00",
-    "collected_at": "2026-12-06T23:22:17.225671+00:00",
+    "collected_at": "2026-12-07T08:11:12.061464+00:00",
     "origin": "google_news"
   },
   {
@@ -5792,7 +6464,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-03T21:19:00+00:00",
-    "collected_at": "2026-12-06T23:22:20.716211+00:00",
+    "collected_at": "2026-12-07T08:11:15.632561+00:00",
     "origin": "google_news"
   },
   {
@@ -5816,7 +6488,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-03T21:10:35+00:00",
-    "collected_at": "2026-12-06T23:22:17.228652+00:00",
+    "collected_at": "2026-12-07T08:11:12.065521+00:00",
     "origin": "google_news"
   },
   {
@@ -5972,7 +6644,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T20:22:46+00:00",
-    "collected_at": "2026-12-06T23:22:19.919350+00:00",
+    "collected_at": "2026-12-07T08:11:14.951267+00:00",
     "origin": "google_news"
   },
   {
@@ -6020,7 +6692,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T20:13:43+00:00",
-    "collected_at": "2026-12-06T23:22:19.914189+00:00",
+    "collected_at": "2026-12-07T08:11:14.938301+00:00",
     "origin": "google_news"
   },
   {
@@ -6080,7 +6752,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-03T19:55:49+00:00",
-    "collected_at": "2026-12-06T23:22:24.175285+00:00",
+    "collected_at": "2026-12-07T08:11:19.708651+00:00",
     "origin": "google_news"
   },
   {
@@ -6092,7 +6764,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-03T19:46:53+00:00",
-    "collected_at": "2026-12-06T17:09:13.005649+00:00",
+    "collected_at": "2026-12-07T08:11:12.072537+00:00",
     "origin": "google_news"
   },
   {
@@ -6320,7 +6992,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-03T18:23:00+00:00",
-    "collected_at": "2026-12-06T07:32:28.496992+00:00",
+    "collected_at": "2026-12-07T08:11:08.913049+00:00",
     "origin": "google_news"
   },
   {
@@ -6344,7 +7016,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-03T18:14:07+00:00",
-    "collected_at": "2026-12-06T23:22:17.227302+00:00",
+    "collected_at": "2026-12-07T08:11:12.063572+00:00",
     "origin": "google_news"
   },
   {
@@ -6380,7 +7052,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T18:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:19.917274+00:00",
+    "collected_at": "2026-12-07T08:11:14.948242+00:00",
     "origin": "google_news"
   },
   {
@@ -6524,7 +7196,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T17:30:05+00:00",
-    "collected_at": "2026-12-06T23:22:19.915340+00:00",
+    "collected_at": "2026-12-07T08:11:14.940216+00:00",
     "origin": "google_news"
   },
   {
@@ -6620,7 +7292,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T17:06:06+00:00",
-    "collected_at": "2026-12-06T23:22:19.917880+00:00",
+    "collected_at": "2026-12-07T08:11:14.948944+00:00",
     "origin": "google_news"
   },
   {
@@ -6632,7 +7304,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T17:02:00+00:00",
-    "collected_at": "2026-12-06T23:22:19.913150+00:00",
+    "collected_at": "2026-12-07T08:11:14.937423+00:00",
     "origin": "google_news"
   },
   {
@@ -6644,7 +7316,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-03T17:01:00+00:00",
-    "collected_at": "2026-12-06T23:22:20.718780+00:00",
+    "collected_at": "2026-12-07T08:11:15.637228+00:00",
     "origin": "google_news"
   },
   {
@@ -6776,7 +7448,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-03T16:26:51+00:00",
-    "collected_at": "2026-12-06T23:22:17.232044+00:00",
+    "collected_at": "2026-12-07T08:11:12.071536+00:00",
     "origin": "google_news"
   },
   {
@@ -6848,7 +7520,19 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-03T15:59:15+00:00",
-    "collected_at": "2026-12-06T17:09:13.005808+00:00",
+    "collected_at": "2026-12-07T08:11:12.072209+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "17208848d814f483510863a8",
+    "title": "Woman killed in hit-and-run 'left a mark forever' - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwaGl5eG9EOE9CZjlzYW9DbjY2TGFrb3RCN24yUG5mbEt4RWhVQTZ2X2xiY081Z0ljSnBDN2gwb3B1YzJQVXU1ZG9jZkszbnc1SXB1Y04tVW15b00?oc=5",
+    "summary": "Woman killed in hit-and-run 'left a mark forever' BBC",
+    "source": "BBC",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-03T15:55:27+00:00",
+    "collected_at": "2026-12-07T08:11:16.287206+00:00",
     "origin": "google_news"
   },
   {
@@ -6860,7 +7544,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-03T15:44:21+00:00",
-    "collected_at": "2026-12-06T23:22:17.228454+00:00",
+    "collected_at": "2026-12-07T08:11:12.065210+00:00",
     "origin": "google_news"
   },
   {
@@ -6896,7 +7580,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T15:24:11+00:00",
-    "collected_at": "2026-12-06T23:22:19.915947+00:00",
+    "collected_at": "2026-12-07T08:11:14.940521+00:00",
     "origin": "google_news"
   },
   {
@@ -6944,7 +7628,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-03T15:03:18+00:00",
-    "collected_at": "2026-12-06T23:22:17.231216+00:00",
+    "collected_at": "2026-12-07T08:11:12.070353+00:00",
     "origin": "google_news"
   },
   {
@@ -7148,7 +7832,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-03T14:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:20.717739+00:00",
+    "collected_at": "2026-12-07T08:11:15.637548+00:00",
     "origin": "google_news"
   },
   {
@@ -7544,7 +8228,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T10:28:30+00:00",
-    "collected_at": "2026-12-06T23:22:19.913986+00:00",
+    "collected_at": "2026-12-07T08:11:14.938624+00:00",
     "origin": "google_news"
   },
   {
@@ -7760,7 +8444,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-03T08:24:49+00:00",
-    "collected_at": "2026-12-06T23:22:17.230389+00:00",
+    "collected_at": "2026-12-07T08:11:12.069390+00:00",
     "origin": "google_news"
   },
   {
@@ -7772,7 +8456,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-03T08:02:45+00:00",
-    "collected_at": "2026-12-06T23:22:21.849090+00:00",
+    "collected_at": "2026-12-07T08:11:16.935794+00:00",
     "origin": "google_news"
   },
   {
@@ -7808,7 +8492,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-03T07:38:19+00:00",
-    "collected_at": "2026-12-06T23:22:24.177400+00:00",
+    "collected_at": "2026-12-07T08:11:19.712636+00:00",
     "origin": "google_news"
   },
   {
@@ -7952,7 +8636,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-03T06:06:07+00:00",
-    "collected_at": "2026-12-06T23:22:21.344933+00:00",
+    "collected_at": "2026-12-07T08:11:16.284243+00:00",
     "origin": "google_news"
   },
   {
@@ -7964,7 +8648,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-03T06:05:44+00:00",
-    "collected_at": "2026-12-06T23:22:21.345427+00:00",
+    "collected_at": "2026-12-07T08:11:16.285318+00:00",
     "origin": "google_news"
   },
   {
@@ -8192,7 +8876,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-03T02:49:43+00:00",
-    "collected_at": "2026-12-06T23:22:24.178409+00:00",
+    "collected_at": "2026-12-07T08:11:19.714408+00:00",
     "origin": "google_news"
   },
   {
@@ -8372,7 +9056,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-03T00:04:00+00:00",
-    "collected_at": "2026-12-04T08:37:17.207289+00:00",
+    "collected_at": "2026-12-07T08:11:14.953460+00:00",
     "origin": "google_news"
   },
   {
@@ -8384,7 +9068,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-03T00:01:33+00:00",
-    "collected_at": "2026-12-06T23:22:20.185351+00:00",
+    "collected_at": "2026-12-07T08:11:14.991537+00:00",
     "origin": "rss"
   },
   {
@@ -8732,7 +9416,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-02T21:19:04+00:00",
-    "collected_at": "2026-12-06T23:22:17.228022+00:00",
+    "collected_at": "2026-12-07T08:11:12.064569+00:00",
     "origin": "google_news"
   },
   {
@@ -8780,7 +9464,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-02T21:03:00+00:00",
-    "collected_at": "2026-12-06T23:22:21.348669+00:00",
+    "collected_at": "2026-12-07T08:11:16.289343+00:00",
     "origin": "google_news"
   },
   {
@@ -8924,7 +9608,7 @@
     "category_hint": "California Law",
     "priority": 9,
     "published_at": "2026-12-02T20:27:29+00:00",
-    "collected_at": "2026-12-06T23:22:26.048979+00:00",
+    "collected_at": "2026-12-07T08:11:22.062396+00:00",
     "origin": "google_news"
   },
   {
@@ -8984,7 +9668,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-02T19:36:08+00:00",
-    "collected_at": "2026-12-06T23:22:20.713303+00:00",
+    "collected_at": "2026-12-07T08:11:15.629780+00:00",
     "origin": "google_news"
   },
   {
@@ -9068,7 +9752,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-02T19:01:16+00:00",
-    "collected_at": "2026-12-06T23:22:24.175731+00:00",
+    "collected_at": "2026-12-07T08:11:19.710092+00:00",
     "origin": "google_news"
   },
   {
@@ -9092,7 +9776,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-02T18:49:14+00:00",
-    "collected_at": "2026-12-06T23:22:17.231405+00:00",
+    "collected_at": "2026-12-07T08:11:12.070797+00:00",
     "origin": "google_news"
   },
   {
@@ -9116,7 +9800,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-02T18:43:06+00:00",
-    "collected_at": "2026-12-06T23:22:20.713755+00:00",
+    "collected_at": "2026-12-07T08:11:15.630468+00:00",
     "origin": "google_news"
   },
   {
@@ -9176,7 +9860,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-02T18:19:41+00:00",
-    "collected_at": "2026-12-06T23:22:19.914956+00:00",
+    "collected_at": "2026-12-07T08:11:14.939280+00:00",
     "origin": "google_news"
   },
   {
@@ -9248,7 +9932,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-02T17:59:37+00:00",
-    "collected_at": "2026-12-06T23:22:20.185112+00:00",
+    "collected_at": "2026-12-07T08:11:14.991127+00:00",
     "origin": "rss"
   },
   {
@@ -9272,7 +9956,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-02T17:50:19+00:00",
-    "collected_at": "2026-12-06T23:22:17.228856+00:00",
+    "collected_at": "2026-12-07T08:11:12.066613+00:00",
     "origin": "google_news"
   },
   {
@@ -9284,7 +9968,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-02T17:50:19+00:00",
-    "collected_at": "2026-12-06T23:22:17.229677+00:00",
+    "collected_at": "2026-12-07T08:11:12.066939+00:00",
     "origin": "google_news"
   },
   {
@@ -9308,7 +9992,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-02T17:42:04+00:00",
-    "collected_at": "2026-12-06T23:22:17.224902+00:00",
+    "collected_at": "2026-12-07T08:11:12.060474+00:00",
     "origin": "google_news"
   },
   {
@@ -9380,7 +10064,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-02T17:11:16+00:00",
-    "collected_at": "2026-12-06T23:22:17.227704+00:00",
+    "collected_at": "2026-12-07T08:11:12.063901+00:00",
     "origin": "google_news"
   },
   {
@@ -9572,7 +10256,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-02T15:43:41+00:00",
-    "collected_at": "2026-12-06T23:22:17.231617+00:00",
+    "collected_at": "2026-12-07T08:11:12.071186+00:00",
     "origin": "google_news"
   },
   {
@@ -9680,7 +10364,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-02T14:30:00+00:00",
-    "collected_at": "2026-12-06T23:22:19.916331+00:00",
+    "collected_at": "2026-12-07T08:11:14.948592+00:00",
     "origin": "google_news"
   },
   {
@@ -9692,7 +10376,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-02T14:25:21+00:00",
-    "collected_at": "2026-12-06T23:22:24.175957+00:00",
+    "collected_at": "2026-12-07T08:11:19.710545+00:00",
     "origin": "google_news"
   },
   {
@@ -9752,7 +10436,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-02T14:00:57+00:00",
-    "collected_at": "2026-12-06T23:22:20.717521+00:00",
+    "collected_at": "2026-12-07T08:11:15.629426+00:00",
     "origin": "google_news"
   },
   {
@@ -9848,7 +10532,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-02T13:32:22+00:00",
-    "collected_at": "2026-12-05T09:04:02.732430+00:00",
+    "collected_at": "2026-12-07T08:11:16.286896+00:00",
     "origin": "google_news"
   },
   {
@@ -9920,7 +10604,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-02T12:59:18+00:00",
-    "collected_at": "2026-12-06T23:22:20.185233+00:00",
+    "collected_at": "2026-12-07T08:11:14.991334+00:00",
     "origin": "rss"
   },
   {
@@ -9992,7 +10676,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-02T12:00:00+00:00",
-    "collected_at": "2026-12-06T07:32:28.491873+00:00",
+    "collected_at": "2026-12-07T08:11:08.909995+00:00",
     "origin": "google_news"
   },
   {
@@ -10220,7 +10904,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-02T10:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.889144+00:00",
+    "collected_at": "2026-12-07T08:11:08.910636+00:00",
     "origin": "google_news"
   },
   {
@@ -10796,7 +11480,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-02T03:24:20+00:00",
-    "collected_at": "2026-12-06T23:22:20.185472+00:00",
+    "collected_at": "2026-12-07T08:11:14.991739+00:00",
     "origin": "rss"
   },
   {
@@ -10952,7 +11636,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-02T00:46:00+00:00",
-    "collected_at": "2026-12-06T17:09:15.955127+00:00",
+    "collected_at": "2026-12-07T08:11:14.949587+00:00",
     "origin": "google_news"
   },
   {
@@ -11516,7 +12200,7 @@
     "category_hint": "Federal Courts",
     "priority": 10,
     "published_at": "2026-12-01T20:58:21+00:00",
-    "collected_at": "2026-12-06T23:22:15.558032+00:00",
+    "collected_at": "2026-12-07T08:11:10.502461+00:00",
     "origin": "google_news"
   },
   {
@@ -11672,7 +12356,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-01T19:50:23+00:00",
-    "collected_at": "2026-12-06T17:09:08.757690+00:00",
+    "collected_at": "2026-12-07T08:11:08.909631+00:00",
     "origin": "google_news"
   },
   {
@@ -11828,7 +12512,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-01T19:13:27+00:00",
-    "collected_at": "2026-12-06T23:22:21.342409+00:00",
+    "collected_at": "2026-12-07T08:11:16.280885+00:00",
     "origin": "google_news"
   },
   {
@@ -11852,7 +12536,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-01T19:10:06+00:00",
-    "collected_at": "2026-12-06T23:22:17.223998+00:00",
+    "collected_at": "2026-12-07T08:11:12.059431+00:00",
     "origin": "google_news"
   },
   {
@@ -11972,7 +12656,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-01T18:52:41+00:00",
-    "collected_at": "2026-12-06T23:22:21.343335+00:00",
+    "collected_at": "2026-12-07T08:11:16.282003+00:00",
     "origin": "google_news"
   },
   {
@@ -12104,7 +12788,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-01T18:32:36+00:00",
-    "collected_at": "2026-12-06T23:22:20.185588+00:00",
+    "collected_at": "2026-12-07T08:11:14.991961+00:00",
     "origin": "rss"
   },
   {
@@ -12128,7 +12812,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-01T18:26:01+00:00",
-    "collected_at": "2026-12-06T23:22:21.343736+00:00",
+    "collected_at": "2026-12-07T08:11:16.282653+00:00",
     "origin": "google_news"
   },
   {
@@ -12332,7 +13016,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-01T17:22:04+00:00",
-    "collected_at": "2026-12-06T23:22:17.226889+00:00",
+    "collected_at": "2026-12-07T08:11:12.063246+00:00",
     "origin": "google_news"
   },
   {
@@ -12560,7 +13244,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-01T15:51:24+00:00",
-    "collected_at": "2026-12-06T23:22:17.226284+00:00",
+    "collected_at": "2026-12-07T08:11:12.062137+00:00",
     "origin": "google_news"
   },
   {
@@ -12920,7 +13604,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-01T11:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:13.889526+00:00",
+    "collected_at": "2026-12-07T08:11:08.911303+00:00",
     "origin": "google_news"
   },
   {
@@ -14480,7 +15164,7 @@
     "category_hint": "California Law",
     "priority": 9,
     "published_at": "2026-11-30T21:56:56+00:00",
-    "collected_at": "2026-12-06T23:22:26.049914+00:00",
+    "collected_at": "2026-12-07T08:11:22.063902+00:00",
     "origin": "google_news"
   },
   {
@@ -15272,7 +15956,7 @@
     "category_hint": "Federal Courts",
     "priority": 10,
     "published_at": "2026-11-30T17:53:30+00:00",
-    "collected_at": "2026-12-06T23:22:15.557745+00:00",
+    "collected_at": "2026-12-07T08:11:10.502100+00:00",
     "origin": "google_news"
   },
   {
@@ -15716,7 +16400,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-11-30T15:32:32+00:00",
-    "collected_at": "2026-12-06T23:22:24.175060+00:00",
+    "collected_at": "2026-12-07T08:11:19.709037+00:00",
     "origin": "google_news"
   },
   {
@@ -15980,7 +16664,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-11-30T14:14:15+00:00",
-    "collected_at": "2026-12-06T23:22:17.232240+00:00",
+    "collected_at": "2026-12-07T08:11:12.072869+00:00",
     "origin": "google_news"
   },
   {
@@ -16604,7 +17288,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-11-30T10:59:17+00:00",
-    "collected_at": "2026-12-06T23:22:20.714729+00:00",
+    "collected_at": "2026-12-07T08:11:15.631250+00:00",
     "origin": "google_news"
   },
   {
@@ -16916,7 +17600,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-11-30T08:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:21.849585+00:00",
+    "collected_at": "2026-12-07T08:11:16.936531+00:00",
     "origin": "google_news"
   },
   {
@@ -23026,665 +23710,5 @@
     "published_at": "2026-11-27T08:13:43+00:00",
     "collected_at": "2026-11-29T00:39:15.502226+00:00",
     "origin": "rss"
-  },
-  {
-    "id": "3067011901b228108d411b13",
-    "title": "Ireland vs Australia: Andy Farrell using last Nations Championship match as World Cup preparation - BBC",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91MDZOR1loUjk2UEtueWdoa1FwYms0Nm5WN1VOdTJhYm4yRjZSVjlpNTVEM3QtdFVDQ201NlVZS2ZmeGJSa2t4cTJKRUhTNUFDMUlaS29JeWZ6UUJMeFpETjJIZ213aEZVX3MweQ?oc=5",
-    "summary": "Ireland vs Australia: Andy Farrell using last Nations Championship match as World Cup preparation BBC",
-    "source": "BBC",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T08:08:21+00:00",
-    "collected_at": "2026-11-28T18:57:20.589558+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "4921c16b36ceaccd30e0a3f5",
-    "title": "Five Steps to Prepare for California’s January 1, 2027 Minimum Wage Increases - California Employment Law Report",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWWRmeDh0LWNWOUhxT2xiMGJzOFIxVExnQ1pnNHBmSlRmQlZwTWNJa0NkR2EzRWRLYUhYM3BJZVpDUGhWN05kTF9ITW9MVFkwZzI0WUN1OUNWSDIwcjJadjl3QUEwYXUwdmFPTjhWYlhfaFNxXzc5blJJVnlhN25pdzg4U0dfT3loeVpESkEzaHZFNENUbjNYbU5mTTVtcDFCT19GZXgzS2JIYlNldk82ZldmdUduZUt3TFV5dExscEplY0JfbnFrdTVn?oc=5",
-    "summary": "Five Steps to Prepare for California’s January 1, 2027 Minimum Wage Increases California Employment Law Report",
-    "source": "California Employment Law Report",
-    "category_hint": "California Law",
-    "priority": 10,
-    "published_at": "2026-11-27T08:00:00+00:00",
-    "collected_at": "2026-12-06T23:22:22.401883+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "495d0e94555107981f8cfedc",
-    "title": "How Serbia’s students devised a winning strategy to bring down strongman Vucic - AP News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeDc3UnV4eGxuckd6Rm9pclFHZ0E2NnFyMTYwOXJhX0xHRTZmbXdPcFJkYUZVZEVkUlhPSHVGdFpOSEZ4LVF0ejlMMFQyMlVmUWs1TmloOXNuRDR1Y01QUXJZVGtabU9yUUhLRUR5ZGtLT1UzU0ljVUN4U1ZDVVJ0Z2w5V2xvMHJ1Mkk1RkZZOFRZcDk2Nlo2am82ZnJaNFdu?oc=5",
-    "summary": "How Serbia’s students devised a winning strategy to bring down strongman Vucic AP News",
-    "source": "AP News",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T07:44:00+00:00",
-    "collected_at": "2026-11-29T08:46:44.587399+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "054ef2469ccf4a709e7338fa",
-    "title": "Italy's former police chief rejected mafia inquiry allegations before death",
-    "url": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss",
-    "summary": "The contents of an eight-page letter by Gianni De Gennaro have been revealed days after his body was found at his Tuscany home.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-11-27T07:28:10+00:00",
-    "collected_at": "2026-11-28T10:27:09.863334+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "e0a0974a767e742625477f19",
-    "title": "Serbia's student movement yet to name prime minister as deadlines loom - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVRuLTVDWmRKRHdsd0pJdUluRHBTM2xGbndJdXR4SnBVUkE4Y1JsWHlVWXBJeTd5T09IUGxTZVVweFEtakFHYmFWOEp1Y1Y1YmRKY1ZNRWhUUnR4eFJ2QzlPbzRmSXBoLWprOWgwRFpUckppR3JQX0s5UzcwX3g1WWtzLTRldjBSSUd1OGQybUl0bFNHb1lma1psVUpIOVJpWnJIaVJBTU4?oc=5",
-    "summary": "Serbia's student movement yet to name prime minister as deadlines loom Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T07:04:00+00:00",
-    "collected_at": "2026-11-28T10:27:10.903170+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "c89105120d3b8365c278281d",
-    "title": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOW1ZT25rWmU5YkRYRnRfWWsycFpOU0xXcnFMYUtJeGFxOHJPRElLTmx3VERYNUNOT0dRVXAzN3J4VkVEVFRwQXVfUHRCZ3Q0bWc3a2ZJWkZCcWlKSUJLRzZWWVBPT01VSmxmakNNaFN3eHNwVzgteWM4UlJBclg3YzF6cVItQzR3bThEbTJCTUNFcTAweG1RbnZRbnM1SE9HYVhDdWtGSmEtYjE4b0FkT3Y5RlNqaW5PSnVB?oc=5",
-    "summary": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-11-27T07:03:00+00:00",
-    "collected_at": "2026-11-30T08:34:13.586756+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "5691fc3addd6fad5d66171e2",
-    "title": "EXCLUSIVE: India's election body website flaw exposing voter data fixed after Reuters findings - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQmxHYlRsZWJBc0E5YmI5dWJMMlZueVZHY2Z2VnVvRHlFTDdZbnpTVDNHcVBPeG1sczJuMWQ4R3BHU3dBWmVqVlRKOTQ4RzRscm9JdWxkVVZlQU5KMlQ2WThVcTl3dEhGN2s1VDl6ZF9vWGpMNjY5cWUyWG8zWVYyazdXSXhaRVNQUGYzMVJxUXk1bkpfRkNCZkhWZXlkN0VvOHBCaUg5d1YyX3lsMWhveTNYYUlJQQ?oc=5",
-    "summary": "EXCLUSIVE: India's election body website flaw exposing voter data fixed after Reuters findings Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-11-27T07:02:44+00:00",
-    "collected_at": "2026-11-30T08:34:13.594606+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "e835ffec2e04bb1352e71395",
-    "title": "SAP flags security incident, says no evidence of unauthorized access to customer data - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN095Q1ozZFFLS1labVpzakhmSEJWeWljRVN2RmxUWlBPOUVvNU5kQVB0NVpOTmhDRjZndEw4RFJwMDd4cWVOWTR1djR1R1BfOEtyVUU3cUQ0a0ZqdTNlZUNJV1V1bXBNSkF2WUNLOUR2ejFqcTJXdlRYd0c3cHlsOUh2cndMWHNOczJjdG0xam9ULUhfU0hPaDJrbUFOWGp1SFJyaWxyNURyaHd1Q2kweGJ2N0trMHRPWVFlM0E1UEJBZWc?oc=5",
-    "summary": "SAP flags security incident, says no evidence of unauthorized access to customer data Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-11-27T06:30:00+00:00",
-    "collected_at": "2026-11-30T08:34:13.594890+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "5fcda97508493943ffe22754",
-    "title": "Cleobury Mortimer residents' campaign to save listed Manor House - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SOUdWYnV2eHRNVkxhNW40NUVpcThIejVUa0VOQklDM2Q4Z1Zibzl2Y0xyRlN3d2NEWjFib3pNc2phNFI1U1pFSFpVZ0taVXZYUzhmVWJwbzRYVkk?oc=5",
-    "summary": "Cleobury Mortimer residents' campaign to save listed Manor House BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-11-27T06:29:27+00:00",
-    "collected_at": "2026-12-01T11:50:39.785521+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "dcb5120f9275781652ccf0d6",
-    "title": "Victorian hospital wins best building award after university restoration - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBENlNsWWF0MXV5ZEk2M2pTRFhuUTNZQnBlSHY3T1BSNmZPaFdqU2JkVnFNbFpfUzBYMjZoanpTRU9vbHhsX3dwT3RCLWFBanp6NGpZNmg0d3kxLTQ?oc=5",
-    "summary": "Victorian hospital wins best building award after university restoration BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-11-27T06:27:55+00:00",
-    "collected_at": "2026-11-28T01:59:42.833770+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "817f387394f72c6a9a2c2aa8",
-    "title": "AirAsia delays staff salary payments to end of month - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYWJvTUVxNWJ3aVdMOXFNOGFxT0hEQkdFRC1fb0FCZW9kOGNyWmFqdm9MY3pOM3ZIR2k4WWJPNGxkeFMxRFBOYkxIc3BxR2k3TUVta2RmeFAyNDZyWVpzbDVrOEVWV183YzJxaFJYT1pIVm9zREVMdkw2ejlrRnhtUEFIUl9ld1UtMThDY09nbGk0akxZZ0lZWldScm1ZMUJjczY4Qld2czRuVmRWQkE?oc=5",
-    "summary": "AirAsia delays staff salary payments to end of month Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T06:24:00+00:00",
-    "collected_at": "2026-11-28T18:57:20.587841+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "79a6c78469ecf918fd42b6a9",
-    "title": "The derelict bowling club at the heart of Scotland's urban green space debate - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKbGhGX05KdmJIMjBjRFQ5Rjl6OXhMUi0zQm1fQ2ZjU1AyNGV4UXIxR1Y3dHoydm54WTZVUmk4cS13YTdROFotN0xtdDZRUzFVZkhHQUxWUmhvMHM?oc=5",
-    "summary": "The derelict bowling club at the heart of Scotland's urban green space debate BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-11-27T06:18:22+00:00",
-    "collected_at": "2026-11-29T17:51:42.771260+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "2fda551de3ab5712485e40aa",
-    "title": "Wetwang speed camera catches 400 speeding vehicles in six weeks - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aOGUtSzBnTUV4d21rdHQzaUVPVWN3Y3RDZUxpcHVIbjh6aE40cHBoNEVLaDVuVWZSNTVRT1MtS3YydnVHdGVqT081SzNUQkV4Q2VINlktX1FYdlk?oc=5",
-    "summary": "Wetwang speed camera catches 400 speeding vehicles in six weeks BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-11-27T06:12:54+00:00",
-    "collected_at": "2026-11-28T01:59:42.836108+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "a1c86620c2f2e69d167465f3",
-    "title": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
-    "url": "https://www.npr.org/2026/11/27/g-s1-155990/strobe-talbott-obit",
-    "summary": "Strobe Talbott, a former Time magazine reporter who later served as deputy secretary of state under President Bill Clinton and then headed the Brookings Institution, died Thursday. He was 80.",
-    "source": "NPR Top Stories",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T06:12:45+00:00",
-    "collected_at": "2026-11-27T08:33:09.715120+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "b6e3a0540a4fdf2e05604fc0",
-    "title": "EU leaders fail to bridge budget splits as talks stall",
-    "url": "https://www.bbc.co.uk/news/articles/cw4gnm3m9deno?at_medium=RSS&at_campaign=rss",
-    "summary": "Aid for Ukraine was among the disputes as EU members hope to conclude talks by the end of the year.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-11-27T06:11:55+00:00",
-    "collected_at": "2026-11-27T18:59:04.807243+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "0b09b3e8de623eebce844481",
-    "title": "Centenarian sisters reunited in Buxton after five years apart - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sNnJwc3lqOGluSWlBMEVQUUdiR3lvcXBJbHFqdkgxUjBIVDBjUm9WN2thRTU1eDlQWXVzT3BoMUEwY0lrdGRQa0xGR1pSVzBPZFh2S3h2bHQtYjA?oc=5",
-    "summary": "Centenarian sisters reunited in Buxton after five years apart BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-11-27T06:10:44+00:00",
-    "collected_at": "2026-12-01T11:50:39.782767+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "a37f85836d005d940c7efba0",
-    "title": "Centenarian sisters reunited after five years apart - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13LWxzZ25iUHR1OVFzV2E2ZXhYMHpZYWZSMVU5TUp3Wklma3o4ZFB0LVpXWkJJUEFLeDZzQ1UxbjQ0N2gtUTZZaVZ5eUtRYy1OcHl6TXZEajNpT2V4NEE?oc=5",
-    "summary": "Centenarian sisters reunited after five years apart BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-11-27T06:10:44+00:00",
-    "collected_at": "2026-11-30T00:15:20.152777+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "081be494b734e2a453df204f",
-    "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
-    "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
-    "summary": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-11-27T06:09:31+00:00",
-    "collected_at": "2026-11-29T08:46:43.454786+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "531e8097d498afbb2c27b9f5",
-    "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GYjJZeUFtUHRoVTBZWGU5T1BtX1JtdGhHNTBiNG9FcXFBSEFuUzNiZGZwNGxyay1zZ1VQMnN4U3NlcXBseVhRTHFIXzBubFJaX0pzSGszOVQ?oc=5",
-    "summary": "'It's impossible': Spain's young people on housing ahead of Sunday's election BBC",
-    "source": "BBC",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T06:09:31+00:00",
-    "collected_at": "2026-11-28T18:57:20.586573+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "d24bbe9e563fb871461d7078",
-    "title": "Search and rescue dog given animal OBE after death - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yanVQUDBlMjJRdnVDb0d0THdHbUMxNjRwaHlDdGhMc1VkWVF5VENKREJSVXFnMWlmY2NMSEVYMFhvY3ZKLWJIYWtjZ1FzNzNLMVVrSXhRdFBJVUU?oc=5",
-    "summary": "Search and rescue dog given animal OBE after death BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-11-27T06:05:07+00:00",
-    "collected_at": "2026-11-30T22:35:25.587155+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "6c6990b9c218c0efb92c3e7d",
-    "title": "Search and rescue dog given animal OBE after death - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBc0ZSaXl6TDl4X0ozRHdZeXB1eDBuM2t1b2pneklNWjBYRWlTLVgzMXZoRzBVWW1DX3BhTm4zTThXa1RXcUlSY0hoSkdNaUIzU1ZTQkdaNGp2NGRDWnc?oc=5",
-    "summary": "Search and rescue dog given animal OBE after death BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-11-27T06:05:07+00:00",
-    "collected_at": "2026-11-29T17:51:42.766209+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "f8c3505d297bdbcdc77ffd52",
-    "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kbWxTd24wdUFwYTdDYURxbEFHVGVaLUhiNW9CeV80ak00SFhjTUpsT2pXcExVQmhVc1JjUDlmc0c4Tm9ZV3prSUlRaFRTRTRhQ3cyVUpnblNHT2c?oc=5",
-    "summary": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security BBC",
-    "source": "BBC",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T06:04:51+00:00",
-    "collected_at": "2026-11-29T08:46:44.588377+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "49cbe6b913d9e3e721f9e879",
-    "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-    "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
-    "summary": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-11-27T06:04:51+00:00",
-    "collected_at": "2026-11-28T01:59:33.790742+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "78bd1f71349d058cbe9de669",
-    "title": "DOL Proposes Updates to ERISA Fiduciary Rules - Construction Owners",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUs2bTZ0bnZUaElwd0RuOVNydzVqZTNsOHVWRmpkR3dBRjZ0YzJHY3h0QzBKS29QaHFuQ20wMW9NQVJVa2RPMUxKZmFJNFRRUHNIb1U5N3NSLW9TNHpkdGNTdjMxYnAxNmZSVmlPenYyb2RTOTd4UGNsX2dFRGVtQVVmcThxYU5tQmxKazVlaUJsWHBqelRzaGJ1Y1EwdVdDV0wyb0w0ei1oRENVaThwZno1d3o?oc=5",
-    "summary": "DOL Proposes Updates to ERISA Fiduciary Rules Construction Owners",
-    "source": "Construction Owners",
-    "category_hint": "Employment Law",
-    "priority": 10,
-    "published_at": "2026-11-27T06:04:24+00:00",
-    "collected_at": "2026-11-30T22:35:21.767904+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "579eae61f9ac8a96c37eb59f",
-    "title": "Spanish election: Leaders clash in final debate as housing dominates run-in - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JSkp6Q1VsNUxiV1ctRERoRkVwb3dMRDRZYi0tMXdYQllkSFppVTYwdmlvcW5oZWJmT2JZQzFVcjBfSk9QTVJEbE03ODNIUWo1TFVTWVJpNmNpcjQ?oc=5",
-    "summary": "Spanish election: Leaders clash in final debate as housing dominates run-in BBC",
-    "source": "BBC",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T06:03:39+00:00",
-    "collected_at": "2026-11-29T08:46:44.588672+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "09bb3d48eed3a6754d1cc18f",
-    "title": "Leaders clash in final Spain election debate as housing dominates run-in",
-    "url": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss",
-    "summary": "The struggle many face in buying a home has been the biggest issue of a bitter campaign.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-11-27T06:03:39+00:00",
-    "collected_at": "2026-11-27T18:59:04.804653+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "fceebfad317902bde81ce883",
-    "title": "Opinion | Why Is the Trump Administration So Focused on the Threat of Far-Left Terror? - The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHl0Q0xUWFNJU2ZVbjgyZXhNd2hRWlFTMlFpX05BdDhyQlpxZE4wT1FMbWo2Z0VVRnMwZklkR3I5d01EYVd2dm1GZjV4YmxsZV9MZm1MQTJxOU54bzc0VVZjMmVKTUFiaHd3b2N6UVVsZVNXS3VoTHNYc29uS0Vqcm42bnAtNjd0cDlCYjBIYlRuTEVDWkJoRHVlLWhBWDREQTJz?oc=5",
-    "summary": "Opinion | Why Is the Trump Administration So Focused on the Threat of Far-Left Terror? The New York Times",
-    "source": "The New York Times",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T06:00:05+00:00",
-    "collected_at": "2026-12-01T11:50:31.655035+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "c5f5305a9dce510b70859cdf",
-    "title": "Plan for Japanese hub in Norwich announced by city council - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DVEhDdGdjT0IxYU9fWHNzeUx2YUJNa2VRT1VHeE9wSFRKMVJsYTFlc3ltQUo0a2NSVlBvSGFXWEhqN2VVWUgtemFWQktHSFdzejlMVzluYVQydzg?oc=5",
-    "summary": "Plan for Japanese hub in Norwich announced by city council BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-11-27T05:55:10+00:00",
-    "collected_at": "2026-12-01T11:50:39.786969+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "409aafae63d6dfa1b38af773",
-    "title": "Mushroom murderer Erin Patterson launches last-ditch High Court appeal",
-    "url": "https://www.bbc.co.uk/news/articles/ck053e1d3ly1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Erin Patterson is serving life in prison for poisoning her relatives with a toxic mushroom lunch in 2023.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-11-27T05:54:38+00:00",
-    "collected_at": "2026-11-27T18:59:04.806798+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "0f8c45bad0e7757d4e1daef1",
-    "title": "Venezuela to scrap law that bars opposition from public office",
-    "url": "https://www.bbc.co.uk/news/articles/c58j4pw9xjrlo?at_medium=RSS&at_campaign=rss",
-    "summary": "The legislation has been criticised for enabling political persecution since it was introduced two years ago.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-11-27T05:35:10+00:00",
-    "collected_at": "2026-11-27T18:59:04.807026+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "a6c9b0e1de1a83bac1f249f1",
-    "title": "Erdogan completes Turkey's ratification of Mecca defence pact - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmJEdmR5Wl9uZTZKS1R2ckJXekhkX1AwSVZpSHhkODcweDNmTVRva2JDdjRWcjNvYk4yeXNkQWw3ZTVnMUpWUTBjYXNWOTVCY2Y1emVTdGFjazhoR1ltaXF6WTNvMEVqSUdaNTI3VzU4U3dMNkROYVlDMTR5NHhpdGhuZjl4VnZGTzFTNHRXMDdnSXVmdXhpODl6YjVabXVoa0NlMVFsOW94OUw1clJ2UUpR?oc=5",
-    "summary": "Erdogan completes Turkey's ratification of Mecca defence pact Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T05:22:00+00:00",
-    "collected_at": "2026-11-28T01:59:34.954119+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "80cbdf13b793225f98f5a084",
-    "title": "Major Thanksgiving storm brings flooding, flight delays across US",
-    "url": "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&at_campaign=rss",
-    "summary": "Almost one million customers in the US had no power on Thursday evening as storms descended on both US coasts, bringing wind gusts, heavy rain and flooding.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-11-27T05:15:26+00:00",
-    "collected_at": "2026-11-27T08:33:09.895828+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "d4b77bc48aed954af8865f7e",
-    "title": "Candace Cameron Bure Says She Gets “Substantial” Residuals From ‘Full House’ - The Hollywood Reporter",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUkxNnA0bGtsaXUyUXk0SmFHTXdPd2RfWXdiaUxuNEVaek9Nd0ZiTWFjZlJJbXlReFV4VlUyUkRJVVA4NGFtVEVMSUJ5UkpaWVZ6eVNYa09DT1kzRVpTc0h3a2FpQ0JkWEFVWVpFRzhSUVhXeFFMUmlZaXBNNzBVREU5YXQtUlU0RkN3ZTNqU1VOVzNLamZmejJKTG1tdTliaXpJc3IzTzRNOHhiTVZr?oc=5",
-    "summary": "Candace Cameron Bure Says She Gets “Substantial” Residuals From ‘Full House’ The Hollywood Reporter",
-    "source": "The Hollywood Reporter",
-    "category_hint": "Entertainment & Culture",
-    "priority": 7,
-    "published_at": "2026-11-27T05:14:05+00:00",
-    "collected_at": "2026-11-30T08:34:14.423695+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "41a8f78cf0b9ffda17073e0d",
-    "title": "Iran warns on Gulf military presence as South Korea readies expanded naval role - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjgyMVEwOUJRYll3NXdiU29vVVlmcGMxc3VhTGdEZ3BaZzZ0bUFtemt1c01oMXhjcHlJMEoxVWppTFV2YU12Qk4xRjlzVTNZaEVyR0dBZGtRNEdvaGhCTHhPY2VEVTUtZUw3a3dGekV4VTZkYmp3ZzFjVmxMRnliRmhwZmJOdkZhS3dBNWVfVkU4SjdObjF4WFY4Mmo4ZDlGWFcxYTZnMmVDUXN3NTVPY2lObHZlRFd0aXhjbTR0NXkwWkFkSHVr?oc=5",
-    "summary": "Iran warns on Gulf military presence as South Korea readies expanded naval role Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T05:12:00+00:00",
-    "collected_at": "2026-11-28T01:59:34.950549+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "dc6836d8f68366e4a483efea",
-    "title": "Explainer: Parties to negotiate after no one wins majority in New Zealand election - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUWJBaUxjVk96cHhaMmw1MGNNZlR3OWNObmJCdVd3b2haTmlNY0F1ejBsaERXQnVXSGdVbTNSbTlvRG0yZnk5SF9hNUEwQl9ULXJ5U1kxSE9PUEQxZTZvYUJKajNacndrcnkzSEdaSW5OTWJaV1BWQjNVT2d5MF80NDZYeVZVQkc0NE1VUVZ6OVAzNzFtaG9sRzF1alUxTjMxYmhQVHB0UmRaeXZ3T3FuNS1KMVN0UGRWZFJLeA?oc=5",
-    "summary": "Explainer: Parties to negotiate after no one wins majority in New Zealand election Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T04:52:00+00:00",
-    "collected_at": "2026-11-29T00:39:16.702469+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "4bc2ea834d53f841aae416ac",
-    "title": "Conservatives would win election in Australia's second state, says poll - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNHQxbDdtbl85elpYcUp3MERqcUQ2am1id0JiaDByWVpPajQwVDhRNkR2NGh6eTR6cDFwQnJoMWdua1p2NnhNbkVHb2RFYm5pcWlob3VMUFBtQkdIVGd2WVBUZVEwOG5oVXNhRzZudkpzUXVHdG9aVWNrMlpseUI5M0Nvemd4QjFhUWZxOWplOXpIWVFVN1ZmakV0Z0N3MnNpR2pkVFJ1YnJoZGxBTFI1dGc4LTVpcS1wX1ZHMUFn?oc=5",
-    "summary": "Conservatives would win election in Australia's second state, says poll Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T04:41:00+00:00",
-    "collected_at": "2026-11-29T00:39:16.697432+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "6a7a7317e6d03beb4f45bbd3",
-    "title": "Chinese military tests new Taiwan landing tactics in coastal drills - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHU2ODhzTFRNUi1YM1VpRVZEZlg4MXFpaGxIZU5SZ2xxNVZFTWlFWHlITkJLNXhSendCb3RYckhpQkhqcDRVeDdRdVJWRl9WWnJWYlZvV2tMM1VaalU2SlRQQTRYNVZzc0Y2SVp0WmJKai1kN3NtSEU1MkxLSkhGN0M2TW9JOHFianYwZEtrNTE2NW81aGlLTWRpc18xd2hwUmI1XzdQVGxON0dJREhldE5R?oc=5",
-    "summary": "Chinese military tests new Taiwan landing tactics in coastal drills Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T04:36:00+00:00",
-    "collected_at": "2026-11-28T01:59:34.955033+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "8ead420ee49c112beda62b6c",
-    "title": "Fed faces fresh rate hike as inflation and US growth defy expectations - AzerNews",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZQms1Ri1tNEd6TVJiSVd1ZTdtQ2xIejNYMl9CNV9EXzA0aldiVFRiSkcwb2lsbUMyZ3NlXzZ3b0tEN1NCVkVQVjRqdGM5c1JlSk1Jblhqaw?oc=5",
-    "summary": "Fed faces fresh rate hike as inflation and US growth defy expectations AzerNews",
-    "source": "AzerNews",
-    "category_hint": "Business & Economy",
-    "priority": 7,
-    "published_at": "2026-11-27T04:30:00+00:00",
-    "collected_at": "2026-11-29T00:39:20.882707+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "1c1bfb3a9ef730f96e23a6a3",
-    "title": "Christopher Luxon favoured for second term as New Zealand Prime Minister - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmNCNlRJNEl1MXNtUFJYX3NBQjhqdFdYTnlwX0t1OUtaV051cF9BM0J3akdyN2ZBWENOQnFGWk9CTGxPcjlGYnEyWGxFem9lQkQteVNUOXRwaW45NHF5YVpDZmpPZWR0ZDVnTDlwT1NQbzZzbzdaRVVGVEU2aUZST05KNTZIRnlqM3o1ZzF4Z1ZWT19hSkRGc2JUdWwycTZrSDhjVFhPdHZ3aTlXR2w2LU1jRWtqTzluaklBMg?oc=5",
-    "summary": "Christopher Luxon favoured for second term as New Zealand Prime Minister Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T04:12:00+00:00",
-    "collected_at": "2026-11-28T01:59:34.949281+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "ca4a534966b25ecd790b93b3",
-    "title": "New Zealand election results: Ruling coalition loses parliamentary majority - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CeGZDb1k0LU9ZTm13YjRiUjhET2xxU3FqaVdkaVN5Y2F1NkR2WVJRVVgyODBSaTFRZW9MNXdNYVJ6U0pUOUx2dlluRy0yOFMyRVFOR3U0VHpiVE0?oc=5",
-    "summary": "New Zealand election results: Ruling coalition loses parliamentary majority BBC",
-    "source": "BBC",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T03:28:15+00:00",
-    "collected_at": "2026-11-29T00:39:16.696419+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "af96e3a0286547e57456a7e8",
-    "title": "New Zealand's ruling coalition falls short of parliamentary majority by one seat",
-    "url": "https://www.bbc.co.uk/news/articles/c670278qk879o?at_medium=RSS&at_campaign=rss",
-    "summary": "The right-leaning ruling bloc led by the National Party has fallen short of the majority needed to govern.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-11-27T03:28:15+00:00",
-    "collected_at": "2026-11-27T08:33:09.896106+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "5aed26a2e0093f1612fc9a92",
-    "title": "Gold rebounds from one-year low as AI jitters ease - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW55b1BZTkM4emFaZmljMEIzZlBhd2duLWJnRlpMaVA1UnBMaXpEQTdYU0JQUF93QWRkMEV0ZHlaUFhJM3JwTkVLSFNQcDhJSW43VEJ3ME9uQmVvaXpaVkV6eG1CWnBISXFncTVTQjI0NElBcUZDTXlNZEw0S0RCSGxFa25EX29sYzJVZHJmREFnckNW?oc=5",
-    "summary": "Gold rebounds from one-year low as AI jitters ease Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-11-27T03:28:00+00:00",
-    "collected_at": "2026-11-27T08:33:15.795387+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "8b5389e91ef9fdf8f925af27",
-    "title": "New Zealand’s ruling coalition falls just short of majority, needs centrist party's support to govern - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLUJJR2tmTGJxc05wVjE5MXN0ZUpZVHhod21ac21oRE1LbENWaGY1ODZCa0stM0lDMU9pRERZUFMzcnl6b1RwLWEyWEhsSFpFaGd1TDloS2VuWEZpa2VPbU9sMkRHbDNLSXhfYVFOVTg1OXNfM3hSQk9xWkJsVVI5clA3ZlNvNURvMENuaEpHaG90ZXZwbWlqalJVZDdRbXVzWVBtNXdiZGoyamkxRGRjMGtjbUFtZ0F5MHFkVU0tckpyOFQ0UWEyeVNhbw?oc=5",
-    "summary": "New Zealand’s ruling coalition falls just short of majority, needs centrist party's support to govern Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T01:59:00+00:00",
-    "collected_at": "2026-11-29T00:39:16.702063+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "4df4c697325ac0ce44b2d001",
-    "title": "BOJ calls for safeguards against digital money, AI risks - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUkwSF9SZW9Zb0hBVG5IekxCYWhKRTk3al8ydkszblJYQThwVVFqVjNzSlF3b1VZLU9qdmVOa1dEc19PcmtLYl9XdEgwd0p6RURKNk9ILTMxYnhTa2ExcXBlazRNMWYyUlJvN2Q0NzRpSEt0c0YyYzVxemZ4ZjY3bUV3dU1RTDRFTElUZ0VUcVpWdS15allYVmVSR0FNNG8?oc=5",
-    "summary": "BOJ calls for safeguards against digital money, AI risks Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-11-27T01:57:47+00:00",
-    "collected_at": "2026-11-30T08:34:13.588666+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "9093dc37760e3d399ca094c9",
-    "title": "Melissa Gilbert Expresses “Undying Gratitude” After Timothy Busfield’s Child Sex Abuse Case Dismissed - The Hollywood Reporter",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2lXcHRiUjBWdWE4NnBjTzk2S2dCTkFmejByY0xqZGtjUV91SWdvQ2hkMno1SXJJaUpvVmt5X0MyN0JBTFc4R18yd0VJeEdaZXFEMnJZUGV1U0NiVkZSMXd3R2xqTUpvM2FXaVFybUYyRUd5eHI5RFV1RzBWb192bUFKVmNITUx3MXhLNGxiMW4tQkgwY2JqVHZJNzNCZVFoU3I2dlBFOUtKZXVXclN6N2tUZTJWQ1M4emluVi1n?oc=5",
-    "summary": "Melissa Gilbert Expresses “Undying Gratitude” After Timothy Busfield’s Child Sex Abuse Case Dismissed The Hollywood Reporter",
-    "source": "The Hollywood Reporter",
-    "category_hint": "Entertainment & Culture",
-    "priority": 7,
-    "published_at": "2026-11-27T01:57:40+00:00",
-    "collected_at": "2026-11-28T10:27:18.349887+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "5a52ffff99761bbcacf3d508",
-    "title": "Trump demands probe of GDP data released before midterms - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjAtVm85ZE55RGw0MXhaM3NVV1NlaHdlazNjODRQQjRPOGh2eDQ5aWYzcmxNSHpVWHNacEhhMDFaRDZ3YWIxalJzY3JCTXdjLVE4RXpmbktlZXNZTUc3RlE0LVhtTlo5Rl8xMm9nOXVPZmZ1eEd2XzJjcXQxX2otajdiUHN6djBScGpldmJvUXBIaG9UeUJxeW5kSWtnTTQ?oc=5",
-    "summary": "Trump demands probe of GDP data released before midterms Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T01:42:04+00:00",
-    "collected_at": "2026-11-30T08:34:07.556139+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "d32f05dab6196da553bb85d7",
-    "title": "Thanksgiving house explosion rocks Owatonna neighborhood - Star Tribune",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTBkQmQ3c2ZwbllTdWlnU3lKaWpuWnhFZTUwQ1dGbWZ5UFQ0cG5IMDlHbHhQS1ByM0dhdjdZOUROejhTZWM1R2hTUFhWMzhYRWhnZDJ0enJQWjZRV3VsOFFYd1ZZcF9XdlJMdGFKSzVpaEwyMnZZYjhwTE1Ra1pkSHdwM1U3LTEwRXNRX1ZaTnZaajJHU2pSUU13?oc=5",
-    "summary": "Thanksgiving house explosion rocks Owatonna neighborhood Star Tribune",
-    "source": "Star Tribune",
-    "category_hint": "Minnesota",
-    "priority": 9,
-    "published_at": "2026-11-27T01:39:51+00:00",
-    "collected_at": "2026-11-30T00:15:14.565606+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "bb94b68500f09e48e6ffa3aa",
-    "title": "Bitcoin Recovery at Risk as Strong GDP Fuels Fed Rate Hike Bets - Cryptonews.net",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BaDZJVFBJNEZ0WThncVpKbnkyQjlqTTlUYTA3MFI5WHExUkJZY09SMlNFMTBWTHBqbFE1Q0tsUTVtN040ZjBzVmRlZkNmeXdpeUNGY21LWDI?oc=5",
-    "summary": "Bitcoin Recovery at Risk as Strong GDP Fuels Fed Rate Hike Bets Cryptonews.net",
-    "source": "Cryptonews.net",
-    "category_hint": "Business & Economy",
-    "priority": 7,
-    "published_at": "2026-11-27T01:06:43+00:00",
-    "collected_at": "2026-11-27T18:59:10.590134+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "c296ad094f7ad5bbb1476056",
-    "title": "Met Police ruined my life, says Kenyan man wrongly convicted over attack on UK couple",
-    "url": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Evidence from a British police officer helped convict Ali Kololo over a 2011 attack in the Kenyan resort of Lamu.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-11-27T00:48:11+00:00",
-    "collected_at": "2026-11-27T18:59:04.810272+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "3aedb94716e2fcc399557e39",
-    "title": "Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
-    "url": "https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss",
-    "summary": "The ousted prime minister's December homecoming plan deepens Dhaka-Delhi tensions and risks fresh unrest.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-11-27T00:47:43+00:00",
-    "collected_at": "2026-11-27T18:59:04.810057+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "1c32565422e9b22d18d25058",
-    "title": "Huw Edwards gives first interviews since child abuse image conviction",
-    "url": "https://www.bbc.co.uk/news/articles/c38x05jrjnx7o?at_medium=RSS&at_campaign=rss",
-    "summary": "Minister Anna Turley said she was \"deeply uncomfortable\" with the interviews, while Channel 4 has insisted it \"holds Edwards to account\".",
-    "source": "BBC Entertainment & Arts",
-    "category_hint": "Entertainment & Culture",
-    "priority": 7,
-    "published_at": "2026-11-27T00:38:03+00:00",
-    "collected_at": "2026-11-27T08:33:15.874803+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "65a1fe01e075535e52ae0d97",
-    "title": "Argentina bans its central bank from printing money for the government - AP News",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTkVQY1JFc2tERmJpZi1UX1ByaEtYMGp2MGlJeDJocHpPLVd2SkhhakxJLXEtek0tSFk3ZHp0N2tBLW9JYng1TW1vN1ZCazkwYVFxMjVuLTVlbm9hQm1PbEMybFZLVC1yNmI1X3V5dTcxbGdWX0tRWmdicjE1elFZdjB3eDBaLXlGdUN2YTRDcXA2a1ROaFB5X2FJeld3SmFObnZibzcwYVZPS3dPeEdiLTVjckZjR1NOVVNLMV9Gbzk?oc=5",
-    "summary": "Argentina bans its central bank from printing money for the government AP News",
-    "source": "AP News",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T00:35:00+00:00",
-    "collected_at": "2026-11-28T18:57:20.584190+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "cec0cb8e910137c41af9cdb9",
-    "title": "Trump says Putin can come to G20 if he wants - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUjY3Sm9MUkZXUEQyNDc3MFdwRlFBaWcyWkpxbDRYT21RVFYySkgtUm9WeFNFb1lZUU9lM1BqbDBWLW5VLW9PR1ZvMjFxVHZNX2Q2b01rNXdVQUJIYmZ5ZHd4eEI1RkI3dlctelgwODgwczQta2ZWZEpDU2Jwa29MT21ZMlJ1clVNMkM0?oc=5",
-    "summary": "Trump says Putin can come to G20 if he wants Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-11-27T00:35:00+00:00",
-    "collected_at": "2026-11-27T08:33:10.823539+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "6df206ad0939bd9f7e9204f3",
-    "title": "Charges: Former school employee in rural district accused of stealing more than $42,000 - Star Tribune",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZVZqVHFDdE93Q1RRc3lUX1lmSFdpanpob3EzODFYR3JQaEF1WXFRSUF4cUFqcG9wRm9XQkJoTEVpdzZEYjZWTGFpeFhibGRUbldCc3JYV3YyamNZcHNlbHhGM1phdVRnam1Zb01rT3E0YnJJUFpIeWdKc2ZGS2VRT0pvbkZ6ZkpKSHlWNW8tZ0pVTmtZOTlMUHRaUHVaZUxaaG9mVDJEWWRiVjN6bFYtck5rUGlyeHpkdHRURw?oc=5",
-    "summary": "Charges: Former school employee in rural district accused of stealing more than $42,000 Star Tribune",
-    "source": "Star Tribune",
-    "category_hint": "Minnesota",
-    "priority": 9,
-    "published_at": "2026-11-27T00:12:32+00:00",
-    "collected_at": "2026-11-29T17:51:34.999503+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "f607172dc3d18c150b90504b",
-    "title": "iVueit $635,000 Settlement — Paid Automatically - openclassactions.com",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV1oxOFFMU3ktOWlXbzZhR2lUU09jRTMtbUhhODNjeXNDWEhfNVRBa1hPMTRYbWs0RVJvU1Q5eXpqcnNBRDVjT3daVWNhc2FVeEhPNEd1UWZCSlRld2xkUmc0bkJUdUZ0M3hNSjlTMmo2Ymw3aWpNeV80QXpCdEJhRzVwb3E1a3lITDFDTXZWQzVqdzVyNUVJNTdoa2w3WlcyZTloQXc5NjA4aEtkR3NrTmN3LXAyVWJ5dGpr?oc=5",
-    "summary": "iVueit $635,000 Settlement — Paid Automatically openclassactions.com",
-    "source": "openclassactions.com",
-    "category_hint": "California Law",
-    "priority": 10,
-    "published_at": "2026-11-27T00:00:00+00:00",
-    "collected_at": "2026-11-28T01:59:37.874545+00:00",
-    "origin": "google_news"
   }
 ]
