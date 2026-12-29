@@ -1,5 +1,485 @@
 [
   {
+    "id": "0244ce0d3141dc4387240dcf",
+    "title": "DOL Establishes New, National Four-Factor Test For Joint Employer Status - JD Supra",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUp4QnVFLUVaN1RQSEhuOWtQTV9ySWl5a0JraGVRWlA5TWZwbE5mcVFDZW5rZ1kzTUJpS2E2QU9yclU3bkg3OGQ5dDZfcGRucVZRT2ZkOVptdEY2QmRoLXM3SWhwdUFxSkx2TlZqcEZhVmVaYXNaODVzcXdwM09razNR?oc=5",
+    "summary": "DOL Establishes New, National Four-Factor Test For Joint Employer Status JD Supra",
+    "source": "JD Supra",
+    "category_hint": "Employment Law",
+    "priority": 10,
+    "published_at": "2026-12-29T23:03:28+00:00",
+    "collected_at": "2026-12-29T23:38:20.030109+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "f45d8be515ab6bb049ff0368",
+    "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+    "summary": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-29T22:50:13+00:00",
+    "collected_at": "2026-12-29T23:38:22.896465+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "9455355829a04a67e24a5fdc",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work - The Verge",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWh4aVB4MDljUWhzdlhmVTNtSWlZMVAwemgyeVg0Si1KVTcyeGVBS1M3N3hGR3FKOW5NbXlvblFRS2V6dVV0N2YtU1ZhbVk2NHRGTDR1TEM4NGhaT1ZJQ0Q5a0RvU2ZKZEZ3eHNianJrY094WWxIWEUtWGNpQWpDN1dJZjgzd05JbGsxNTU0Y3puSFlTaVE?oc=5",
+    "summary": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work The Verge",
+    "source": "The Verge",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-29T22:44:41+00:00",
+    "collected_at": "2026-12-29T23:38:22.897889+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "e49cf2e31d97d5fcc92ab327",
+    "title": "People.com | Celebrity News, Exclusives, Photos and Videos - People.com",
+    "url": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE5zbk9VRkI2Q1lnSmFTU3NOUHFXZmZTdFhLZEdJaW1makVmSEJFZUtSWGVsSldKUQ?oc=5",
+    "summary": "People.com | Celebrity News, Exclusives, Photos and Videos People.com",
+    "source": "People.com",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-29T22:16:31+00:00",
+    "collected_at": "2026-12-29T23:38:23.797953+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "e0e3ff73a984ae93c46e3b67",
+    "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+    "summary": "Google says hacker stole code of two Gemini AI models in data breach Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-29T22:13:28+00:00",
+    "collected_at": "2026-12-29T23:38:22.894095+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "aceff56ae73dd6b8935f3161",
+    "title": "Judge says paid access to Trump's social media posts likely unconstitutional - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5",
+    "summary": "Judge says paid access to Trump's social media posts likely unconstitutional Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T22:11:48+00:00",
+    "collected_at": "2026-12-29T23:38:16.062039+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "466e1b1028321d81397e1685",
+    "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+    "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+    "source": "NPR Top Stories",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T22:08:49+00:00",
+    "collected_at": "2026-12-29T23:38:15.128148+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "6ae81723fd13e0862578bc89",
+    "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-29T22:06:58+00:00",
+    "collected_at": "2026-12-29T23:38:15.301458+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "d9809d59e3fa1b787a613f48",
+    "title": "Moderna avoids $1.3 billion payout in COVID vaccine patent case - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5",
+    "summary": "Moderna avoids $1.3 billion payout in COVID vaccine patent case Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T21:51:27+00:00",
+    "collected_at": "2026-12-29T23:38:16.066971+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "dd6e4b6674a93c251c912d99",
+    "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+    "summary": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T21:43:43+00:00",
+    "collected_at": "2026-12-29T23:38:16.064194+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "528c86dad2fd1bdfa6f4638b",
+    "title": "Life goes on in Havana the day after",
+    "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+    "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+    "source": "NPR Top Stories",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T21:41:24+00:00",
+    "collected_at": "2026-12-29T23:38:15.128384+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "9b1433daf488215c40e63ed7",
+    "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+    "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+    "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-29T21:34:32+00:00",
+    "collected_at": "2026-12-29T23:38:15.300759+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "8e0ff705a1ca078b2f1fe986",
+    "title": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
+    "summary": "Trump faces mounting questions over Cuba strikes as US considers next moves Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T21:25:42+00:00",
+    "collected_at": "2026-12-29T23:38:16.060105+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "65f8266e91302854105cde9c",
+    "title": "Equities end lower as AI worries, rising yields stir caution - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+    "summary": "Equities end lower as AI worries, rising yields stir caution Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-29T21:23:59+00:00",
+    "collected_at": "2026-12-29T23:38:22.897677+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "c453aaec194a1d9323ce5315",
+    "title": "Hennepin County Attorney seeks to vacate conviction in killing of 11-year-old - Star Tribune",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVERmY2tzMXp0QkFjOXhCUU8wbmRhbWFkeEZvbVlCamZ3OURGai02aGF6RTBwUXZfalI0Uk9SNkVXak9uS01TSHMzMHFZaHZCdGNIS1NnMHhRNlJ3TG5feFQxWENTNHZRQmw5cUFwOEpRakFCcW9mVk5QNXB2b21hZFp1NWNVSjJQUV8yN2R4azRNSVRGMHBsNnJFRkR0ODl2V2wxNWJiV1hiWkJxSEsybVljc3VMb0JpQVR3NS1HUQ?oc=5",
+    "summary": "Hennepin County Attorney seeks to vacate conviction in killing of 11-year-old Star Tribune",
+    "source": "Star Tribune",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-29T21:22:21+00:00",
+    "collected_at": "2026-12-29T23:38:17.085921+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "5f47170abd239773db5a3de5",
+    "title": "DOL Defends Fiduciary Discretion in GE PRT Appeal - planadviser",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVHlfTlpWcHMta0JnUkM0T1lvR0VZYmhYNGZzdkRuZkI3bk1zdkg2UzdQejB2aDVqSDRzZVpxdi1WUmV6Q3UyUVVReElvOVdvUURrOTc0OHpFWEJYSmloNFphb1ByN1ZfNmlkOFFYaUdrZUpVU0Uya25FQno1YzNYSzNuV1Y?oc=5",
+    "summary": "DOL Defends Fiduciary Discretion in GE PRT Appeal planadviser",
+    "source": "planadviser",
+    "category_hint": "Employment Law",
+    "priority": 10,
+    "published_at": "2026-12-29T21:00:48+00:00",
+    "collected_at": "2026-12-29T23:38:20.031460+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "02fd101191a87edc24d457bc",
+    "title": "In 1975, Mary Tyler Moore Ditched Her Signature Demure Attire for a Jaw-Dropping Risqué Dress. The Footage Is Going Viral on Her 90th Birthday - People.com",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcDUxRzBhSU9aQzdwWFFfYWxKLUp6QmRmcDdJc0lTQVh3TnFpQzdXbTRZWTV1YU1XdzR2Q3lzekoyaElyX09xR0hjXzhsM0NpbFNIN2NKM0JuMTFQeFo0bXR1Vm1neXQyX0pwMWRiMXRRTlI2RmhSczFiVjdwVjNBdERzUllPMFlJU196bEhVRXFTM0t0OHg3c0w1dVU?oc=5",
+    "summary": "In 1975, Mary Tyler Moore Ditched Her Signature Demure Attire for a Jaw-Dropping Risqué Dress. The Footage Is Going Viral on Her 90th Birthday People.com",
+    "source": "People.com",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-29T20:41:22+00:00",
+    "collected_at": "2026-12-29T23:38:23.792092+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "bade25c490e448087c803d62",
+    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-29T20:40:58+00:00",
+    "collected_at": "2026-12-29T23:38:15.300588+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "022e6874fd64248ec6a8b245",
+    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5",
+    "summary": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting BBC",
+    "source": "BBC",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T20:40:58+00:00",
+    "collected_at": "2026-12-29T23:38:16.589972+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "a778929da9c1ef9718eac0e5",
+    "title": "Spacewalk to replace faulty pump on ISS successful",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+    "summary": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
+    "source": "NPR Top Stories",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T20:40:14+00:00",
+    "collected_at": "2026-12-29T23:38:15.128609+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "ce54c29436d88e3a35658959",
+    "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
+    "summary": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T20:38:45+00:00",
+    "collected_at": "2026-12-29T23:38:16.591312+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "2a22b2d794fdb406a1bb750f",
+    "title": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
+    "summary": "China condemns US strike on Cuba but hails steady ties with Washington Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T20:31:34+00:00",
+    "collected_at": "2026-12-29T23:38:16.588940+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "0a2ccc98fa9dea52e24d32f4",
+    "title": "Kansas lists two numbers for new unemployment claims - KMBC",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNS1wZTBhX080OFVRM3ZPMVZpSFBjOUFIcE5xeE9vbWZ0bU5KODFDLXdjVjhYNmd6cVJnbmNIVnJlVXl2bnUwczhqRUNqZWFKLVRRSXpoTjRTb1FMZmdhSXlKSmhtX3ZNTmdwb1J0czFXa2VkblNBd0ZUSjA1dDh4VGlZOA?oc=5",
+    "summary": "Kansas lists two numbers for new unemployment claims KMBC",
+    "source": "KMBC",
+    "category_hint": "Employment Law",
+    "priority": 10,
+    "published_at": "2026-12-29T20:29:00+00:00",
+    "collected_at": "2026-12-29T23:38:20.032961+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "a7b07671d371074b0e0852e7",
+    "title": "Department of Labor Issues Final Rule Clarifying Joint Employment Restrictions - Advertising Specialty Institute",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY1M5TURxbmRaeTBVR1Q4NW90a2dhTWZ3SFREMHlzV29vM2hscmsyOG1NQkRGWmZUVDFJRmtveU9QXzV3NFBPb1VQQ01iVFdkN0Fpb3ZLNEdiWVdHU0ZwYXo5UEZ6dTBvSlFHRWRjT2doTUtOYkh2OWNQQzV1RG95bUpjUDhsc3ctbk5tb2FJVTc2d1plTTFGampUQy1JZlZNdXQxQXQwUnl4WXpzemlXNjdDV2hEZGNocXlnSXZob1RuUk1uaVNpbVBDelZZS2ltdmcwSEpyclQySm8?oc=5",
+    "summary": "Department of Labor Issues Final Rule Clarifying Joint Employment Restrictions Advertising Specialty Institute",
+    "source": "Advertising Specialty Institute",
+    "category_hint": "Employment Law",
+    "priority": 10,
+    "published_at": "2026-12-29T20:26:48+00:00",
+    "collected_at": "2026-12-29T23:38:20.030360+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "68103919184d445bd6745370",
+    "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+    "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+    "source": "NPR Top Stories",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T20:01:21+00:00",
+    "collected_at": "2026-12-29T23:38:15.128781+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "cc60739bdd7e40bbf322b96c",
+    "title": "Clint Eastwood's Daughter Francesca Reveals Last Photo She Took of Him - The Hollywood Reporter",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTWR6R3RWLUlMLVg4WDB2OHpGR1E5VUVvc0dvbDBoU0xkT0ZzQ2plckRDS0xfeERHdUsxV3l6S3JYakJDbjFvc1JseDhpU3l1ek00N0VZdmdwS2dDOXdIT1FHMXU5bHJHRmpUTUpTbHh1aVFsRUx6ejBldXF6dk10NDVXZGZtdDNtNHRpQk9nUjZEc3dPdlIxYU9lVE1JVTNMZ1RJUjBiaWFYb1hJVFZGalBxUXhEQlhY?oc=5",
+    "summary": "Clint Eastwood's Daughter Francesca Reveals Last Photo She Took of Him The Hollywood Reporter",
+    "source": "The Hollywood Reporter",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-29T19:53:15+00:00",
+    "collected_at": "2026-12-29T23:38:23.800300+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "3b52a7fef321d0de9196baff",
+    "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+    "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-29T19:41:19+00:00",
+    "collected_at": "2026-12-29T23:38:22.893792+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "b82756455cf6548e8cb85b88",
+    "title": "Baltimore nursing home to pay $85K to settle federal lawsuit - The Business Journals",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFpsTktNOHVwNTdDNk9Qb3pQQ2FNOUo4dWNhUzJaWjJVRjVJOERzWi1OQkNOMUhQT2pBaTBGZDBRQWpuWUx3THBILUlZRV9iSUc3VEo1dzB3VHdTQTN3bW9RWG5hdlo1RnFDMWh0d1J0eUZrekdpR3I5TFMxUnZjTlBoUjJNNWJsMzJCZzVlUExSb01ralBURnFkNDBzcm4zRzJzVERLeDQ?oc=5",
+    "summary": "Baltimore nursing home to pay $85K to settle federal lawsuit The Business Journals",
+    "source": "The Business Journals",
+    "category_hint": "Employment Law",
+    "priority": 10,
+    "published_at": "2026-12-29T19:41:00+00:00",
+    "collected_at": "2026-12-29T23:38:20.033783+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "0b66c8c7ca7c9e43d01b535f",
+    "title": "UK watchdog tells consumers not to share bank details with AI agents - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+    "summary": "UK watchdog tells consumers not to share bank details with AI agents Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-29T19:27:43+00:00",
+    "collected_at": "2026-12-29T23:38:22.895559+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "dbefc39ac492d0111d065e3a",
+    "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
+    "summary": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-29T19:27:18+00:00",
+    "collected_at": "2026-12-29T23:38:22.900620+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "78657a9515133c21142debc9",
+    "title": "Why has the US struck Cuba and what do we know so far?",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "source": "BBC World",
+    "category_hint": "Top News",
+    "priority": 8,
+    "published_at": "2026-12-29T19:26:38+00:00",
+    "collected_at": "2026-12-29T23:38:15.303992+00:00",
+    "origin": "rss"
+  },
+  {
+    "id": "2894c605590fe87bf4b4ae5e",
+    "title": "Field Report: Fishing is hot, but ice remains thin up north - Star Tribune",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBxeThsSlZiUjFWelo0Z08yTERxSzRUWHBocU8zczNRb3d4MHBRd2ZpS1FnZUxYUk1QVzBhZXl6V1dtYWNMU3kxN3o1RmpWVS1uNzExZ2pLeFpJWkdLeGFNSFpMYjdlajB6aHNoUEVVdmdVREZqeUs3ak9HcFBWUjNUN2dtY09ueUE?oc=5",
+    "summary": "Field Report: Fishing is hot, but ice remains thin up north Star Tribune",
+    "source": "Star Tribune",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-29T19:24:43+00:00",
+    "collected_at": "2026-12-29T23:38:17.087323+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "40e3badcecb90f62beb72edf",
+    "title": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) - The Hollywood Reporter",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlMzTzRCcVpoclFjbk9GRDVvLVlIaEI3Mk1OcE1sckplcWZtSlFnc09hSTJGTHlFdjhfQnBmcW1NZ3ZhSzV4SGUwZ3BRZG50LWdGY3l0U1hsZm11c1ozMWJHVWNDejJrMWRnUk9LY3BkY1VTcHZBVDZWRVdFeFJVRDVXQkR3MHJMR19qdUFfTTI2bFphYXR4ZGVfMkUyZ2NVNEJ4aQ?oc=5",
+    "summary": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) The Hollywood Reporter",
+    "source": "The Hollywood Reporter",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-29T19:00:44+00:00",
+    "collected_at": "2026-12-29T23:38:23.797755+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "254754e54c76a6886262c78c",
+    "title": "Man dies in west Belfast house fire - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qSTV0ejdoQ01JMDJscUIwY0NLTlVfc3htSUg5SGNBLWxPUGdIeEpobjFiVVJLdlpJUS1ub1RSY0k2ckhKdHJNM1c2NXRpUFloRFB4bjk0UVZ4emM?oc=5",
+    "summary": "Man dies in west Belfast house fire BBC",
+    "source": "BBC",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-29T18:49:51+00:00",
+    "collected_at": "2026-12-29T23:38:24.298467+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "aeaaa138cb65c5561a1809b9",
+    "title": "Jessica Biel ‘Really Pushed’ Justin Timberlake to Stop Drinking: Source (Exclusive) - People.com",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOODhQTDNfa3dMRVJGdm8xUTVzcVl0TzVoa214eEk4U285MGVONmthcUw0VnVLUmZrOTJnZWctNjVZZnpQX1IxMmRPR2tFZ2szdGN5c1N5akVMTkNBRDVKWTRMcVZYOTFaMTNqWGFqcVpvSjQwSHN6RVp2WDRTbjdKS2NRX09YZEN3VjZhUnU5WHNxakVZekZ0YVZfZm41X0lZbnRfYW1mTklwUQ?oc=5",
+    "summary": "Jessica Biel ‘Really Pushed’ Justin Timberlake to Stop Drinking: Source (Exclusive) People.com",
+    "source": "People.com",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-29T18:49:05+00:00",
+    "collected_at": "2026-12-29T23:38:23.791830+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "6c5a61a0a5f0416619842dd5",
+    "title": "Trump's claim that Cuba directed money to Minnesota prompts quick pushback - MPR News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbnpaYTdrR2NpWW1YQThyMjU4eTU5bEZXbDIxWDBtR0lCRThHcmUwUTUtTE5DRmgzbUdHRmtfVVhYYW1zdWRmOGVPTHNNejJtOVh0RmRCd1QxdnZxZ09uY242X0FKZU9SNmZ3eGJVZGw5LU0zWFZUanRrTnMya2IwYnRBNUw2X25hR1NHamhFdWowamtpbW5EdUdnZWRkYlNvdzctOHpyTjQ?oc=5",
+    "summary": "Trump's claim that Cuba directed money to Minnesota prompts quick pushback MPR News",
+    "source": "MPR News",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-29T18:48:00+00:00",
+    "collected_at": "2026-12-29T23:38:17.082982+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "9913f437293f1a57be035807",
+    "title": "Plane crash in Owerri: XEJet Ukrainian pilot and four oda victims die as authorities recova black box for Imo State, sole survivor in ICU - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lNWE3NUZBVDMxaXdVZi00WXBKSk5qOXFEOUxiekdsM08zUHBkNEktNWNMVDRZYkNaNThvUVllTjBGZUlGa2c0RDRVZnZfdEs1SDJGTWpnM1JLMGwtdWfSAWNBVV95cUxPeU04ZGlQWHFCUnphNTkyZ09XUGQxVHJEWDhqcWlDa2xwZHZ2X2tZeDZ6bXlGM0VFY2dEX3ZsTm5NeUFvZm41RGdXVDhhSy1GSXNNX0dNY3ozb3Q5c3pXRmFuM2c?oc=5",
+    "summary": "Plane crash in Owerri: XEJet Ukrainian pilot and four oda victims die as authorities recova black box for Imo State, sole survivor in ICU BBC",
+    "source": "BBC",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-29T18:12:12+00:00",
+    "collected_at": "2026-12-29T23:38:24.296572+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "ce159b38a95a3cd57cb150d3",
+    "title": "Maine DOL resumes issuing unemployment benefit payments following cybersecurity incident - WMTW",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTE5GZDhsZFZEVnRvVm0tVUFsb29qTTlWc2RQb3c5eWZjYWRiZEU5MGxyMFpWaTlHTDB6QnBvZjRVa1V4TEZ6Z1dNcnBTWEtjcXZtbmx0cUlrN2RiN2dhYU9wWG16RTZZMUQ2bEQtb0M2ZUpmbU4yN3FiaEJQYjYwekY4eGxRWVlJS3k2NWpkenp2c25NMkNIVll5bnVWdVpibTdzMjBXZ3ozaWNaWENYVFVjV3dlWXZUakdJaXNnSVZqbXVYcGRIMW5BNmozZGc5SEE?oc=5",
+    "summary": "Maine DOL resumes issuing unemployment benefit payments following cybersecurity incident WMTW",
+    "source": "WMTW",
+    "category_hint": "Employment Law",
+    "priority": 10,
+    "published_at": "2026-12-29T18:05:00+00:00",
+    "collected_at": "2026-12-29T23:38:20.031774+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "ede19221428c0c0496c470c8",
+    "title": "DOL Rule Finalizes New Joint Employer Standard - SHRM",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlNhWXU5YmhCM2lJSkJDckszbmlfV0NyTDY5Njc1V3Q0cGVSSmE3blc3ajBwbnQ2Y09YTWNSU2kxVWF2UU5McGlMcFZjSFFTZnF0NU1DMExDdy1tU1RUQkpJNWsydWpQM2JLOWpfTURfYTRYbWhhcS1lcUxhdHNyZkZKaG1vbnEwOGpLcXdCc0xYNG9kVVN3NUYtcTVzUFdqamtsS2JHLVdqZw?oc=5",
+    "summary": "DOL Rule Finalizes New Joint Employer Standard SHRM",
+    "source": "SHRM",
+    "category_hint": "Employment Law",
+    "priority": 10,
+    "published_at": "2026-12-29T18:02:20+00:00",
+    "collected_at": "2026-12-29T23:38:20.030579+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "22d714e2b5815ab6a654ff8d",
+    "title": "Speed, secrecy and subterfuge: How Trump upended Washington to get his ballroom - The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXZJQk5xaWFQVS0zY0tMNnF3ZDV0bjA1TzhYa3VZN0N3TXlWSmtJTk1SX05sTmpKMm5RUlAtXy1DdkhwTHJYYzljV1BEMGxQTHFsRHVKdllXRG5fckxxb1dzYmJkZmRJN25FZHd1R2dhQk9iLUhIRDRwTnZWSnB0Nzl5TUJPcjA0c1hEeFVjUmZ4dFlTZVY3MktTTWVZdjV2cXBtYUQyeGp1VVJkRWZsdEJqVnZaODBiVngzRHlnbnE2UUs2TDFj?oc=5",
+    "summary": "Speed, secrecy and subterfuge: How Trump upended Washington to get his ballroom The Washington Post",
+    "source": "The Washington Post",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T18:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:16.065518+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "f362916bc16c3c14e4f6f646",
     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
@@ -8,7 +488,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T17:54:00+00:00",
-    "collected_at": "2026-12-29T18:00:23.912355+00:00",
+    "collected_at": "2026-12-29T23:38:15.301167+00:00",
     "origin": "rss"
   },
   {
@@ -19,8 +499,8 @@
     "source": "Spencer Fane",
     "category_hint": "Employment Law",
     "priority": 10,
-    "published_at": "2026-12-29T17:53:31+00:00",
-    "collected_at": "2026-12-29T18:00:29.088112+00:00",
+    "published_at": "2026-12-29T17:53:11+00:00",
+    "collected_at": "2026-12-29T23:38:20.031031+00:00",
     "origin": "google_news"
   },
   {
@@ -32,7 +512,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T17:48:33+00:00",
-    "collected_at": "2026-12-29T18:00:23.915830+00:00",
+    "collected_at": "2026-12-29T23:38:15.303234+00:00",
     "origin": "rss"
   },
   {
@@ -44,79 +524,91 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T17:36:55+00:00",
-    "collected_at": "2026-12-29T18:00:23.815459+00:00",
+    "collected_at": "2026-12-29T23:38:15.128933+00:00",
     "origin": "rss"
   },
   {
-    "id": "e49cf2e31d97d5fcc92ab327",
-    "title": "People.com | Celebrity News, Exclusives, Photos and Videos - People.com",
-    "url": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE5zbk9VRkI2Q1lnSmFTU3NOUHFXZmZTdFhLZEdJaW1makVmSEJFZUtSWGVsSldKUQ?oc=5",
-    "summary": "People.com | Celebrity News, Exclusives, Photos and Videos People.com",
+    "id": "f7c4f0f12e90b81917f5757e",
+    "title": "Water supplies restored to thousands of homes after water main burst - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxT01aR2dfZWxOUUpxOHNELVl1eGpFMVM0SDRSa2NGMWFZQmk1RnRhdzNRX3cyUUJiZXRoMTAyYmRLRHA2YXFZT2JzcHo3S3hsNmRidGo5eUloeXM?oc=5",
+    "summary": "Water supplies restored to thousands of homes after water main burst BBC",
+    "source": "BBC",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-29T17:21:11+00:00",
+    "collected_at": "2026-12-29T23:38:24.294038+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "6eabf94868e4c60562739cc7",
+    "title": "Who Is Julián Quiñones’ Wife? All About Late Influencer and Model Ana Gabriela Amato - People.com",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQclRMMGFpX09xY2NFSzZDSWk5dElGNXRmUmF3MkNoSXFVWUVZNVFPQzhTX1hjZlR3YTdUOUVHSHBONzU0Q0tsNkNESG02YzlhWVUyR0JBRUV4X1Q5UG1EVzlGNGtpUk55T2ZQazZVclg4Q0NwRUpWT0lwOTRHN1B3Zg?oc=5",
+    "summary": "Who Is Julián Quiñones’ Wife? All About Late Influencer and Model Ana Gabriela Amato People.com",
     "source": "People.com",
     "category_hint": "Entertainment & Culture",
     "priority": 7,
-    "published_at": "2026-12-29T17:35:55+00:00",
-    "collected_at": "2026-12-29T18:00:32.966237+00:00",
+    "published_at": "2026-12-29T17:16:42+00:00",
+    "collected_at": "2026-12-29T23:38:23.794871+00:00",
     "origin": "google_news"
   },
   {
-    "id": "722cdedaeb8710dc20905441",
-    "title": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
-    "summary": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny Reuters",
+    "id": "1ee9bc92394e81eeac4cb76a",
+    "title": "Roland Park clinic to pay $85,000 in pregnancy discrimination settlement - Baltimore Sun",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkRpUk5UQ2xPTVVRT0ZKRVRhMVNSeEVOS1BJcXBWd3hWd2Z5LVpDMlV1eWlGYVlWRzVNckdFZU5kSFhMR0ZCWmFLcEFTa05rTTRqemFLYTYxMWZ1ZjFNOTNUWktzVzQ4TUNJaHQyVmRsMTN2M1JVU3NHMk5fYW9fUFRrUTJuTEhBa1JNeHNiNUV4a0x2TElsU0hVeENYX3MtaC1YYjk4b0stY05ZMUItag?oc=5",
+    "summary": "Roland Park clinic to pay $85,000 in pregnancy discrimination settlement Baltimore Sun",
+    "source": "Baltimore Sun",
+    "category_hint": "Employment Law",
+    "priority": 10,
+    "published_at": "2026-12-29T17:06:55+00:00",
+    "collected_at": "2026-12-29T23:38:20.036011+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "06ff45ada4d231df0b8dbff9",
+    "title": "Ex-Vikings teammates among 15 finalists for Pro Football Hall of Fame’s 2027 class - Star Tribune",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMnEyX2JrcUhFdk9kVGtwb05vMm9VeFBmU1FZVGF1ZFJXTUZsdlVQdElCLUpuOEZjcmt2MnJlb2R3YnAzYkRSTnF2R1g1TFpUWm9HWjBUbmpWZWlhaEdPTlJpNFZhOEVPYWljaWNRc2FhMnpWTThfOWV1eFBqeFdJUHp5SEpjcGxHdi13SG9XaUpwNGRJUDhmRnF4OE54bDYzZHJGM2RSMEt1X3JxRnFCMWlIbERYYWJnY0I4ODJ4RzRKX0cyc2stdm5nSDRJbVE?oc=5",
+    "summary": "Ex-Vikings teammates among 15 finalists for Pro Football Hall of Fame’s 2027 class Star Tribune",
+    "source": "Star Tribune",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-29T17:05:28+00:00",
+    "collected_at": "2026-12-29T23:38:17.085716+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "fc73d2ebb21b56d7c640977f",
+    "title": "Commission Confirms Darrell Steinberg to the California Supreme Court - California Courts Newsroom (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2FtVXBhX2FrTVp6ZDhoRVdHYnU1dTV4VGNUOThMQTVtbzRrMlZVNTNKb01XZnRYaU8zYldodTJ2S0hya056N1dBdm53QlVMX3RQZDd3N2ZVVWJwNWJnMTlwcVNBNko1bXBDUk8xZ1AwOV9BQ3Vidmg2bXZ5bGV1UmpGaWpPZklaVnZNTUh3V2oxQ0R2VTd2bHdzQXlxQVFaZHc?oc=5",
+    "summary": "Commission Confirms Darrell Steinberg to the California Supreme Court California Courts Newsroom (.gov)",
+    "source": "California Courts Newsroom (.gov)",
+    "category_hint": "California Law",
+    "priority": 10,
+    "published_at": "2026-12-29T17:02:15+00:00",
+    "collected_at": "2026-12-29T23:38:26.867446+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "dd2a8237661934541be95d79",
+    "title": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31 - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnUzYkRneHduRm40RmFmbUNFazBqSjJUUUI5LVVBLUxqbEZNU0E2eU1tZHNlSmNmR2VZY2J0TU1KWTZTYkpFeFAxSDF6bU1OSmdoUmxHU3RDM2lYSVdtQzNOWndEai1vWU5ySXZjVjBNU3hfVHZUV042RWR6SVBDWDhDa0RONDVZa0U2T0VxdkVyT1FjR01uY291WkhHT0pfcGtndnRCUFZvdw?oc=5",
+    "summary": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31 Reuters",
     "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-12-29T17:22:41+00:00",
-    "collected_at": "2026-12-29T18:00:32.329761+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "3b52a7fef321d0de9196baff",
-    "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-    "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-12-29T17:14:07+00:00",
-    "collected_at": "2026-12-29T18:00:32.323519+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "3d89e2befd10f31712a1d293",
-    "title": "Wall St slips as AI jitters, rising yields curb risk appetite - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
-    "summary": "Wall St slips as AI jitters, rising yields curb risk appetite Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-12-29T17:10:01+00:00",
-    "collected_at": "2026-12-29T18:00:32.330415+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "4c4322d5d125ca62a9eba493",
-    "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-    "source": "BBC World",
     "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-12-29T17:09:57+00:00",
-    "collected_at": "2026-12-29T18:00:23.912828+00:00",
-    "origin": "rss"
+    "priority": 9,
+    "published_at": "2026-12-29T17:02:07+00:00",
+    "collected_at": "2026-12-29T23:38:16.587750+00:00",
+    "origin": "google_news"
   },
   {
-    "id": "e0e3ff73a984ae93c46e3b67",
-    "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-    "summary": "Google says hacker stole code of two Gemini AI models in data breach Reuters",
-    "source": "Reuters",
+    "id": "026a631d8f7c814517ecab55",
+    "title": "AI execs will testify in front of Congress on February 9th. - The Verge",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOFU2ZUkxcTVRV1BSNjkzVG5QVlhzd2hLbTRMR2RyUzJveVV4YjVpX0JfOTVFR1ZGUld4bHBoSmFFT0QwTTRKbnNYeGgyTnlwb0tSMW1vNkx2emptSUJYbTF4c0g2T2o0bmxOUENrYUxsNGZZWk5NbnpNQThDRDFGNDRRT29UaVVDSTNuTFFuTTVQUkJoOE44OWRlRW02SEsxYnJEVXdVem14MTZnS0FQYnB3QnQ1Z0dGb0E?oc=5",
+    "summary": "AI execs will testify in front of Congress on February 9th. The Verge",
+    "source": "The Verge",
     "category_hint": "Tech & AI",
     "priority": 8,
-    "published_at": "2026-12-29T17:09:15+00:00",
-    "collected_at": "2026-12-29T18:00:32.324328+00:00",
+    "published_at": "2026-12-29T16:58:21+00:00",
+    "collected_at": "2026-12-29T23:38:22.898083+00:00",
     "origin": "google_news"
   },
   {
@@ -128,7 +620,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-29T16:45:00+00:00",
-    "collected_at": "2026-12-29T18:00:29.093555+00:00",
+    "collected_at": "2026-12-29T23:38:20.033581+00:00",
     "origin": "google_news"
   },
   {
@@ -140,7 +632,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-29T16:45:00+00:00",
-    "collected_at": "2026-12-29T18:00:29.095015+00:00",
+    "collected_at": "2026-12-29T23:38:20.035806+00:00",
     "origin": "google_news"
   },
   {
@@ -152,20 +644,8 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T16:44:33+00:00",
-    "collected_at": "2026-12-29T18:00:23.916060+00:00",
+    "collected_at": "2026-12-29T23:38:15.303370+00:00",
     "origin": "rss"
-  },
-  {
-    "id": "254754e54c76a6886262c78c",
-    "title": "Man dies in west Belfast house fire - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qSTV0ejdoQ01JMDJscUIwY0NLTlVfc3htSUg5SGNBLWxPUGdIeEpobjFiVVJLdlpJUS1ub1RSY0k2ckhKdHJNM1c2NXRpUFloRFB4bjk0UVZ4emM?oc=5",
-    "summary": "Man dies in west Belfast house fire BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-12-29T16:43:13+00:00",
-    "collected_at": "2026-12-29T18:00:33.625948+00:00",
-    "origin": "google_news"
   },
   {
     "id": "05b77782a488512da6075d48",
@@ -176,7 +656,31 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T16:35:46+00:00",
-    "collected_at": "2026-12-29T18:00:25.208635+00:00",
+    "collected_at": "2026-12-29T23:38:16.589556+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "32e6026e10a0c658315f1a26",
+    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
+    "summary": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T16:33:22+00:00",
+    "collected_at": "2026-12-29T23:38:16.066557+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "1709744922a25ad3fe406f50",
+    "title": "Nicole ‘Snooki’ Polizzi Reveals New Diagnosis Months After Cervical Cancer Journey: ‘Why Is This Happening?’ - People.com",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3p5cjkwMUVmXzdkYjRjUGtTYk5BVzlHanFxZlZxbDhqOVdrSUlKVHpjZURabm1NczNjaXdmanNPNWxKZjE3MGVnczZFX0FRdzJ0Zk8tUE5QQkF6dV8yRXQ1Q3AwNE9DbXQxbjczeWt1U1ZNNVg3d21vNDZJUzJVUW9VWEd0STZkUmlYOGotbEFVZkZZSkJseUhoV20?oc=5",
+    "summary": "Nicole ‘Snooki’ Polizzi Reveals New Diagnosis Months After Cervical Cancer Journey: ‘Why Is This Happening?’ People.com",
+    "source": "People.com",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-29T16:32:04+00:00",
+    "collected_at": "2026-12-29T23:38:23.792345+00:00",
     "origin": "google_news"
   },
   {
@@ -188,7 +692,19 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-29T16:31:45+00:00",
-    "collected_at": "2026-12-29T18:00:32.329439+00:00",
+    "collected_at": "2026-12-29T23:38:22.895360+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "e77f30a0475250e46ba1221c",
+    "title": "Lox Pratt Puts His Own Spin on Draco Malfoy: “He’s Not Who He Wants to Be” - The Hollywood Reporter",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY2JiU19MclFoNnVCNlFHYW9mNkpkbHUxNmtPTndJQW12c3VlRll4SXpLbERySmlfWDlqY3VGVXV4bjdueDFqMTRuRE9GOWl5Q1VORmVXbGRidnJiX20ySjduS0lSbjYwYnQtQkhJZURYbVljVVhMSnJITzVBc0VOUklmWi1oczZoY2RtQlNDM3VxZmI2ZTdpak12ZDBTU3M4RjJUZk5rRzd0azdmM2FIaU9jSDYwNjF2bWhINg?oc=5",
+    "summary": "Lox Pratt Puts His Own Spin on Draco Malfoy: “He’s Not Who He Wants to Be” The Hollywood Reporter",
+    "source": "The Hollywood Reporter",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-29T16:23:16+00:00",
+    "collected_at": "2026-12-29T23:38:23.800088+00:00",
     "origin": "google_news"
   },
   {
@@ -199,20 +715,8 @@
     "source": "Capital Press",
     "category_hint": "Employment Law",
     "priority": 10,
-    "published_at": "2026-12-29T16:18:58+00:00",
-    "collected_at": "2026-12-29T18:00:29.090244+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "dbefc39ac492d0111d065e3a",
-    "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
-    "summary": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-12-29T16:04:37+00:00",
-    "collected_at": "2026-12-29T18:00:32.334492+00:00",
+    "published_at": "2026-12-29T16:18:31+00:00",
+    "collected_at": "2026-12-29T23:38:20.032576+00:00",
     "origin": "google_news"
   },
   {
@@ -224,7 +728,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-29T16:03:54+00:00",
-    "collected_at": "2026-12-29T18:00:32.324658+00:00",
+    "collected_at": "2026-12-29T23:38:22.894726+00:00",
     "origin": "google_news"
   },
   {
@@ -236,7 +740,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-29T16:02:38+00:00",
-    "collected_at": "2026-12-29T18:00:32.332847+00:00",
+    "collected_at": "2026-12-29T23:38:22.899008+00:00",
     "origin": "google_news"
   },
   {
@@ -248,7 +752,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-29T15:57:47+00:00",
-    "collected_at": "2026-12-29T18:00:35.433540+00:00",
+    "collected_at": "2026-12-29T23:38:25.806377+00:00",
     "origin": "google_news"
   },
   {
@@ -260,7 +764,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T15:53:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.207264+00:00",
+    "collected_at": "2026-12-29T23:38:16.589142+00:00",
     "origin": "google_news"
   },
   {
@@ -272,7 +776,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T15:52:49+00:00",
-    "collected_at": "2026-12-29T18:00:23.815830+00:00",
+    "collected_at": "2026-12-29T23:38:15.129136+00:00",
     "origin": "rss"
   },
   {
@@ -284,7 +788,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T15:52:49+00:00",
-    "collected_at": "2026-12-29T18:00:25.205184+00:00",
+    "collected_at": "2026-12-29T23:38:16.587261+00:00",
     "origin": "google_news"
   },
   {
@@ -296,19 +800,19 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T15:51:58+00:00",
-    "collected_at": "2026-12-29T18:00:25.213752+00:00",
+    "collected_at": "2026-12-29T23:38:16.593759+00:00",
     "origin": "google_news"
   },
   {
-    "id": "5591c9db7ec4dfbba209c854",
-    "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
-    "summary": "Trump faces mounting questions over Cuba strikes as US weighs next steps Reuters",
-    "source": "Reuters",
+    "id": "18a6c97c4c00edbb7f9a7915",
+    "title": "Shiffrin claims 111th World Cup victory in Austria while Haaser wins men’s super-G in Italy - AP News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLTFJY1NnRzl2QnEyRmxFMmJWaXBDQ3B0UjB3dGhnd20xdXhXOEJHOXIwWWg2UEZ3V3ZSWGJaNEMwVDZtYVhPeWwxSktpWkJJUkRHeU9TcnY5SzE2MGppTVB3R2ZJRzI2NkpRYmZpSmF0ZHZEVlJuRG1qc3FSaUZVeGZ6X0wzbEJ1ejE3NDc4OVlpSWhQYXRpUzN1NGRoeldqZDIwSy01ajI1Zw?oc=5",
+    "summary": "Shiffrin claims 111th World Cup victory in Austria while Haaser wins men’s super-G in Italy AP News",
+    "source": "AP News",
     "category_hint": "Top News",
     "priority": 9,
-    "published_at": "2026-12-29T15:47:27+00:00",
-    "collected_at": "2026-12-29T18:00:24.557106+00:00",
+    "published_at": "2026-12-29T15:31:00+00:00",
+    "collected_at": "2026-12-29T23:38:16.593375+00:00",
     "origin": "google_news"
   },
   {
@@ -320,7 +824,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T15:20:06+00:00",
-    "collected_at": "2026-12-29T18:00:25.211458+00:00",
+    "collected_at": "2026-12-29T23:38:16.590801+00:00",
     "origin": "google_news"
   },
   {
@@ -332,19 +836,19 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-29T15:17:00+00:00",
-    "collected_at": "2026-12-29T18:00:29.091235+00:00",
+    "collected_at": "2026-12-29T23:38:20.033155+00:00",
     "origin": "google_news"
   },
   {
-    "id": "1ee9bc92394e81eeac4cb76a",
-    "title": "Roland Park clinic to pay $85,000 in pregnancy discrimination settlement - Baltimore Sun",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkRpUk5UQ2xPTVVRT0ZKRVRhMVNSeEVOS1BJcXBWd3hWd2Z5LVpDMlV1eWlGYVlWRzVNckdFZU5kSFhMR0ZCWmFLcEFTa05rTTRqemFLYTYxMWZ1ZjFNOTNUWktzVzQ4TUNJaHQyVmRsMTN2M1JVU3NHMk5fYW9fUFRrUTJuTEhBa1JNeHNiNUV4a0x2TElsU0hVeENYX3MtaC1YYjk4b0stY05ZMUItag?oc=5",
-    "summary": "Roland Park clinic to pay $85,000 in pregnancy discrimination settlement Baltimore Sun",
-    "source": "Baltimore Sun",
-    "category_hint": "Employment Law",
-    "priority": 10,
-    "published_at": "2026-12-29T15:16:36+00:00",
-    "collected_at": "2026-12-29T18:00:29.094650+00:00",
+    "id": "5bd65b207329457aaa1bca2b",
+    "title": "Pine martens spotted in Glasgow as species recovers from near extinction - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OTHo5VmR2N3VfSzhjb21PbTYzcTZ4MWwyUTJZdzV6Y0tNWjJSeEpiS1JaeFhQeGtnZ2MzTC11Qi11OE1VY0pHekJsWnJESHNzN0tWU2lfem1oX2c?oc=5",
+    "summary": "Pine martens spotted in Glasgow as species recovers from near extinction BBC",
+    "source": "BBC",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-29T15:15:38+00:00",
+    "collected_at": "2026-12-29T23:38:24.297883+00:00",
     "origin": "google_news"
   },
   {
@@ -356,7 +860,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T15:10:03+00:00",
-    "collected_at": "2026-12-29T18:00:32.967029+00:00",
+    "collected_at": "2026-12-29T23:38:23.799676+00:00",
     "origin": "google_news"
   },
   {
@@ -368,7 +872,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T15:06:31+00:00",
-    "collected_at": "2026-12-29T18:00:25.205541+00:00",
+    "collected_at": "2026-12-29T23:38:16.587532+00:00",
     "origin": "google_news"
   },
   {
@@ -380,19 +884,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T15:03:20+00:00",
-    "collected_at": "2026-12-29T18:00:25.217753+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "2a22b2d794fdb406a1bb750f",
-    "title": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
-    "summary": "China condemns US strike on Cuba but hails steady ties with Washington Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-29T15:02:53+00:00",
-    "collected_at": "2026-12-29T18:00:25.207608+00:00",
+    "collected_at": "2026-12-29T23:38:16.593573+00:00",
     "origin": "google_news"
   },
   {
@@ -404,8 +896,20 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T15:02:48+00:00",
-    "collected_at": "2026-12-29T18:00:23.917162+00:00",
+    "collected_at": "2026-12-29T23:38:15.304116+00:00",
     "origin": "rss"
+  },
+  {
+    "id": "31bbf6db5551247451194d0b",
+    "title": "How the rivalry between the US and Cuba began - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XWTY2ZUtzazVKT3NNTFU0VE93WFNnbXZCbVBZSDU1QnNtNjYwVW9GRFhwNy01dWZ1REJOaFNodjNLTm9rTGRWRlplWklRNV94VlRoSHJ5NXpQVGM?oc=5",
+    "summary": "How the rivalry between the US and Cuba began BBC",
+    "source": "BBC",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T15:02:48+00:00",
+    "collected_at": "2026-12-29T23:38:16.591517+00:00",
+    "origin": "google_news"
   },
   {
     "id": "fa4bb407a9160f3339712b32",
@@ -428,7 +932,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-29T14:34:30+00:00",
-    "collected_at": "2026-12-29T18:00:29.094337+00:00",
+    "collected_at": "2026-12-29T23:38:20.035593+00:00",
     "origin": "google_news"
   },
   {
@@ -440,7 +944,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T14:27:41+00:00",
-    "collected_at": "2026-12-29T18:00:23.912140+00:00",
+    "collected_at": "2026-12-29T23:38:15.301038+00:00",
     "origin": "rss"
   },
   {
@@ -452,7 +956,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T14:27:41+00:00",
-    "collected_at": "2026-12-29T18:00:33.627625+00:00",
+    "collected_at": "2026-12-29T23:38:24.298861+00:00",
     "origin": "google_news"
   },
   {
@@ -464,7 +968,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T14:00:33+00:00",
-    "collected_at": "2026-12-29T18:00:25.210670+00:00",
+    "collected_at": "2026-12-29T23:38:16.592092+00:00",
     "origin": "google_news"
   },
   {
@@ -476,7 +980,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T14:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.965558+00:00",
+    "collected_at": "2026-12-29T23:38:23.796589+00:00",
     "origin": "google_news"
   },
   {
@@ -488,7 +992,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-29T13:57:14+00:00",
-    "collected_at": "2026-12-29T18:00:32.326019+00:00",
+    "collected_at": "2026-12-29T23:38:22.894325+00:00",
     "origin": "google_news"
   },
   {
@@ -512,7 +1016,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T13:52:30+00:00",
-    "collected_at": "2026-12-29T18:00:23.913105+00:00",
+    "collected_at": "2026-12-29T23:38:15.301585+00:00",
     "origin": "rss"
   },
   {
@@ -524,7 +1028,19 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-29T13:45:00+00:00",
-    "collected_at": "2026-12-29T18:00:29.089130+00:00",
+    "collected_at": "2026-12-29T23:38:20.032180+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "83cae0fa002adc1b02a3e59d",
+    "title": "Record number of Lake District 999 rescue calls - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91enN1NFFRRjFkZ1loX1lackN2SXhSZWZGcS1MQXFCcXQ0ZXRLX09LeHNLX1NmQXlwaVBPTGN6QXF1VUN4NVBNNjlRa1h5cjZPeFA1Ym5pc2dXNUE?oc=5",
+    "summary": "Record number of Lake District 999 rescue calls BBC",
+    "source": "BBC",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-29T13:44:15+00:00",
+    "collected_at": "2026-12-29T23:38:24.291964+00:00",
     "origin": "google_news"
   },
   {
@@ -536,8 +1052,32 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T13:34:52+00:00",
-    "collected_at": "2026-12-29T18:00:23.911651+00:00",
+    "collected_at": "2026-12-29T23:38:15.303742+00:00",
     "origin": "rss"
+  },
+  {
+    "id": "557299561324e67c21f6b366",
+    "title": "Explosions heard near Ethiopian military camp close to Sudanese border, witnesses say - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMkIwWkZRUXBRN0VDdzB4TjBSMUs3NUQ4NEQ2M3dacmhDWV9iSDF3TGQyd0RQaXlZWUxZX01UbXd3OWNycXlqRmV0d1BlV1ZVRmc5NVNRU2dyNXFXSXo1ZDF5UFhLWVNuWkNhSXEyd2JIZzlLZ0NhZUd1RHhSTXNkWWluX2lVQkJjTUJhYU82VUlkeF8tdGpVdTlkdmtvbU5aRDdPUmpma1hsYXd4SzB2X2lDUHA5cURPcy1nUGQ2WHJhTEdB?oc=5",
+    "summary": "Explosions heard near Ethiopian military camp close to Sudanese border, witnesses say Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T13:32:12+00:00",
+    "collected_at": "2026-12-29T23:38:16.593059+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "8cbe544f0716783ece8b2387",
+    "title": "Acclaimed Cuba Documentarian: “It’s a Dystopia Down There Right Now” - The Hollywood Reporter",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3U0ZHdqZnBCaWFpV3R0c3owNVZ6Y1NSLXE1Wk9oUk1rdEVuREI3ZTRSam01ek8tVjF0dTdjbUt1d0VLNkIxSWNpWEZubzdfQzZQWE5wRW5jZmgzTWZlOWhBRlU0VHg1ZmRNa0ZfRHB6RVdTZEI4bVVfUmRhNVJ3V0thVEFPMkhkVGs1UUc5UDVFaVB2bHo3SEJTYk9BMF9kOVQ5Q0ZxOFA4M192MFpOT19VR2VHdw?oc=5",
+    "summary": "Acclaimed Cuba Documentarian: “It’s a Dystopia Down There Right Now” The Hollywood Reporter",
+    "source": "The Hollywood Reporter",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-29T13:31:24+00:00",
+    "collected_at": "2026-12-29T23:38:23.798371+00:00",
+    "origin": "google_news"
   },
   {
     "id": "89e28ccbd932f5cbb2097808",
@@ -560,7 +1100,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-29T13:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.331547+00:00",
+    "collected_at": "2026-12-29T23:38:22.898803+00:00",
     "origin": "google_news"
   },
   {
@@ -572,7 +1112,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-29T13:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.333199+00:00",
+    "collected_at": "2026-12-29T23:38:22.899433+00:00",
     "origin": "google_news"
   },
   {
@@ -596,7 +1136,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T12:28:58+00:00",
-    "collected_at": "2026-12-29T18:00:23.816168+00:00",
+    "collected_at": "2026-12-29T23:38:15.129306+00:00",
     "origin": "rss"
   },
   {
@@ -608,7 +1148,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T12:07:58+00:00",
-    "collected_at": "2026-12-29T18:00:33.625630+00:00",
+    "collected_at": "2026-12-29T23:38:24.298667+00:00",
     "origin": "google_news"
   },
   {
@@ -620,19 +1160,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T12:06:24+00:00",
-    "collected_at": "2026-12-29T18:00:32.956201+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "32e6026e10a0c658315f1a26",
-    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
-    "summary": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-29T12:04:05+00:00",
-    "collected_at": "2026-12-29T18:00:25.207957+00:00",
+    "collected_at": "2026-12-29T23:38:23.792580+00:00",
     "origin": "google_news"
   },
   {
@@ -644,7 +1172,19 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-29T12:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.752049+00:00",
+    "collected_at": "2026-12-29T23:38:17.081082+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "a7dadb7739b4e7076c44ce9a",
+    "title": "Yuen: Yia Vang’s wedding had Uncrustables, and Lloyd the turkey still struts - Star Tribune",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9obnZCbHlCdktsNjVQRFhCMmUzbm9FajJRYnhtRG9NdmQ1d3RzLVVuTDhKUS1tUm1sNHVaOWpXVk9kTVIzV0ExUUNuWEtHcXZOUU9jTEtZMXU0RTd3bmI5U1pMQTFlUQ?oc=5",
+    "summary": "Yuen: Yia Vang’s wedding had Uncrustables, and Lloyd the turkey still struts Star Tribune",
+    "source": "Star Tribune",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-29T12:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:17.081750+00:00",
     "origin": "google_news"
   },
   {
@@ -660,15 +1200,15 @@
     "origin": "google_news"
   },
   {
-    "id": "ce54c29436d88e3a35658959",
-    "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
-    "summary": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba Reuters",
-    "source": "Reuters",
+    "id": "0e3dd316ce79eb8af199f030",
+    "title": "Pochettino caught off guard by Balogun World Cup question - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wWkRxSUs4T1A5dDZ5d0xCcDN2YThSNnhYSWQ0TlgzUGNCaEU1T2ZXT0NiWWxOM0FYSXp5SFp5VG9SNk9idTF5aHlmTnpDZXRleEh2R2tsd09Ya1JWQXUwam9wQVlaQQ?oc=5",
+    "summary": "Pochettino caught off guard by Balogun World Cup question BBC",
+    "source": "BBC",
     "category_hint": "Top News",
     "priority": 9,
-    "published_at": "2026-12-29T11:41:29+00:00",
-    "collected_at": "2026-12-29T18:00:24.563620+00:00",
+    "published_at": "2026-12-29T11:55:17+00:00",
+    "collected_at": "2026-12-29T23:38:16.593947+00:00",
     "origin": "google_news"
   },
   {
@@ -680,7 +1220,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-29T11:30:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.755258+00:00",
+    "collected_at": "2026-12-29T23:38:17.082574+00:00",
     "origin": "google_news"
   },
   {
@@ -692,20 +1232,8 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T11:27:13+00:00",
-    "collected_at": "2026-12-29T18:00:32.402236+00:00",
+    "collected_at": "2026-12-29T23:38:23.306814+00:00",
     "origin": "rss"
-  },
-  {
-    "id": "c5dbe39e5a4ace215b653a05",
-    "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
-    "summary": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-12-29T11:24:07+00:00",
-    "collected_at": "2026-12-29T18:00:32.322838+00:00",
-    "origin": "google_news"
   },
   {
     "id": "0e182ab0e61efc01ecfba632",
@@ -716,19 +1244,31 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T11:22:35+00:00",
-    "collected_at": "2026-12-29T18:00:23.913557+00:00",
+    "collected_at": "2026-12-29T23:38:15.301859+00:00",
     "origin": "rss"
   },
   {
-    "id": "28e464b1976489ad48d2ffae",
-    "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+    "id": "1ba80b3906f05e83b5bf57b8",
+    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HV0ktak5lX3VkYnRMeTRJNlpzQl9fWkp4WWNkQzVKMVU3RkhqTW1scTcxUVEwSEpFU01aX0lsWDdEVDV2VHRLNnN6RFVQUzM1bm14cmNXbFlUYTA?oc=5",
+    "summary": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict BBC",
+    "source": "BBC",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T11:22:35+00:00",
+    "collected_at": "2026-12-29T23:38:16.592277+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "32972a91c88e30ce63695d64",
+    "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-    "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+    "summary": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
     "source": "NPR Top Stories",
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T11:20:54+00:00",
-    "collected_at": "2026-12-29T18:00:23.816423+00:00",
+    "collected_at": "2026-12-29T23:38:15.129484+00:00",
     "origin": "rss"
   },
   {
@@ -752,7 +1292,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T11:19:52+00:00",
-    "collected_at": "2026-12-29T18:00:23.912580+00:00",
+    "collected_at": "2026-12-29T23:38:15.301322+00:00",
     "origin": "rss"
   },
   {
@@ -764,7 +1304,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T11:16:53+00:00",
-    "collected_at": "2026-12-29T18:00:25.211133+00:00",
+    "collected_at": "2026-12-29T23:38:16.589354+00:00",
     "origin": "google_news"
   },
   {
@@ -776,7 +1316,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-29T11:15:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.760768+00:00",
+    "collected_at": "2026-12-29T23:38:17.087123+00:00",
     "origin": "google_news"
   },
   {
@@ -788,7 +1328,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-29T11:14:00+00:00",
-    "collected_at": "2026-12-29T18:00:29.089452+00:00",
+    "collected_at": "2026-12-29T23:38:20.032769+00:00",
     "origin": "google_news"
   },
   {
@@ -800,7 +1340,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-29T11:11:29+00:00",
-    "collected_at": "2026-12-29T18:00:32.330737+00:00",
+    "collected_at": "2026-12-29T23:38:22.896868+00:00",
     "origin": "google_news"
   },
   {
@@ -811,8 +1351,8 @@
     "source": "Star Tribune",
     "category_hint": "Minnesota",
     "priority": 9,
-    "published_at": "2026-12-29T11:10:04+00:00",
-    "collected_at": "2026-12-29T18:00:25.750887+00:00",
+    "published_at": "2026-12-29T11:11:28+00:00",
+    "collected_at": "2026-12-29T23:38:17.079803+00:00",
     "origin": "google_news"
   },
   {
@@ -824,7 +1364,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T11:00:35+00:00",
-    "collected_at": "2026-12-29T18:00:32.403170+00:00",
+    "collected_at": "2026-12-29T23:38:23.307420+00:00",
     "origin": "rss"
   },
   {
@@ -836,7 +1376,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-29T11:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.751273+00:00",
+    "collected_at": "2026-12-29T23:38:17.080516+00:00",
     "origin": "google_news"
   },
   {
@@ -848,7 +1388,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T10:56:57+00:00",
-    "collected_at": "2026-12-29T18:00:33.622283+00:00",
+    "collected_at": "2026-12-29T23:38:24.296105+00:00",
     "origin": "google_news"
   },
   {
@@ -860,7 +1400,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T10:52:24+00:00",
-    "collected_at": "2026-12-29T18:00:33.617120+00:00",
+    "collected_at": "2026-12-29T23:38:24.293433+00:00",
     "origin": "google_news"
   },
   {
@@ -873,6 +1413,18 @@
     "priority": 7,
     "published_at": "2026-12-29T10:51:30+00:00",
     "collected_at": "2026-12-29T18:00:33.617895+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "848d1df1d18177b9e49b81b2",
+    "title": "California Supreme Court Defines \"Day Of Rest\" Requirements - Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbWl6ZHotY2R5ZEMxRFB5UEczbWlGSEVNcW9DemJMUTFsLUJDa05NRk9FbFJndDNWemt2Z05ST0ZmSkJ1M3pIb2c5X1BGdGphSHdZNDFlMzhmWmxUYkRhYVlITzN4YTctY3R1cXBQbmJySHdJSUJQVHBpVUZyRk9sOC12X1MxTTd0TlZoeXZNRTdsS0tjd3Z4ak9RMTA5d0paV1hMc3ZwMXRXZ3BiUmxaNXViT3RVLXlQYVQ1QmtiSHBETVAtNGc?oc=5",
+    "summary": "California Supreme Court Defines \"Day Of Rest\" Requirements Legal 500",
+    "source": "Legal 500",
+    "category_hint": "California Law",
+    "priority": 10,
+    "published_at": "2026-12-29T10:45:18+00:00",
+    "collected_at": "2026-12-29T23:38:26.867689+00:00",
     "origin": "google_news"
   },
   {
@@ -896,7 +1448,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T10:21:00+00:00",
-    "collected_at": "2026-12-29T18:00:33.625304+00:00",
+    "collected_at": "2026-12-29T23:38:24.295722+00:00",
     "origin": "google_news"
   },
   {
@@ -908,7 +1460,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T10:11:39+00:00",
-    "collected_at": "2026-12-29T18:00:25.212451+00:00",
+    "collected_at": "2026-12-29T23:38:16.591096+00:00",
     "origin": "google_news"
   },
   {
@@ -932,7 +1484,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T10:01:52+00:00",
-    "collected_at": "2026-12-29T18:00:24.562822+00:00",
+    "collected_at": "2026-12-29T23:38:16.065319+00:00",
     "origin": "google_news"
   },
   {
@@ -944,7 +1496,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T10:01:24+00:00",
-    "collected_at": "2026-12-29T18:00:32.968042+00:00",
+    "collected_at": "2026-12-29T23:38:23.798969+00:00",
     "origin": "google_news"
   },
   {
@@ -956,7 +1508,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T10:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:23.816667+00:00",
+    "collected_at": "2026-12-29T23:38:15.129634+00:00",
     "origin": "rss"
   },
   {
@@ -968,8 +1520,68 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T10:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:23.816908+00:00",
+    "collected_at": "2026-12-29T23:38:15.129779+00:00",
     "origin": "rss"
+  },
+  {
+    "id": "ccbe19ac396a0d58486fb283",
+    "title": "‘Something has to happen’: Cuban couple in Minnesota torn over U.S. strikes on Cuba - MPR News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3k5dXJOaWc5TGkyMFhabEpmU3A2ZDMtNWprb3djQVFLM3h1ZW9IRTlJZGdIN0hwWnNhVTdhTjFMQ3pVTDFYbEJDZGJTeVNlZVNTZGpwTndYdnhSb1o0dXVOVENHdnlCS29DNjZjVHJHTEExRjZsRHBzSFVMOXZVZHNnSGdyUXdOSWNFZUFkRUhpNjZjbUtMMy1JblVRcElMN1E?oc=5",
+    "summary": "‘Something has to happen’: Cuban couple in Minnesota torn over U.S. strikes on Cuba MPR News",
+    "source": "MPR News",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-29T10:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:17.079552+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "42389f4e05023b9b2933812c",
+    "title": "In a toss-and-replace world, Fix-It Clinics let Minnesotans save money, help the environment - MPR News",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb2xjM1FfVml0RTlZamVETEp3MXVOX1F5cGFRWmYyV1EzaEtOVDBEUlQtTnNsX3lJalRZYlYtMnNsbXZ4MDNMbDZEQWVSWTdwaTUwbktoRXZ5UlVhZHBhT05LMkZreFY5a1lyalBSb212NDdTNXJZOHlxYjRRMEZvcGxNYTdBTmtJekRqZTlOUE5aNW4xMnlZcGxqMllXeUppSnA3dg?oc=5",
+    "summary": "In a toss-and-replace world, Fix-It Clinics let Minnesotans save money, help the environment MPR News",
+    "source": "MPR News",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-29T10:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:17.080031+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "5929b2bcf7c6008658baddef",
+    "title": "Minnesota’s healthcare systems see a wave of mergers in 2026 as financial pressures mount - MPR News",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY3M5dVVndjd3NEpxMktlY1FIbnl0cWhGdmpscEZRMThFQ2p3WXhPOXg2YnhxVTdpNlZLVjZzT3RBUHFNN2xMcGhyQ2lOajBsVFFkWFUtTjljaHNTS2R5R2tJQXY0TkNnWEsyV1RfOUhKN2VrSHJrOGdDalVjX1RrcmJZS3c1akV2ckJhSkxyN0RMQlNqY3kyOVhSSE9oZw?oc=5",
+    "summary": "Minnesota’s healthcare systems see a wave of mergers in 2026 as financial pressures mount MPR News",
+    "source": "MPR News",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-29T10:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:17.080864+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "c6dfdfc3564f07eea908751d",
+    "title": "More Minnesotans lost SNAP benefits in 2026, straining local food banks and food shelves - MPR News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3dBbXlNTVlLNjhYbVhPd0ljM0NWQVBjTnh3Nk1NY09aaURTUjZFdXJWRTZlbWxYTGJ5bXo2OFZXN2J0QTVUNmY0ZHZvXzJ4eUhOUVYwc1daalhENnF1akIzeWhJYXJkOW1QTmItQkVrUmRBMFNxQjZlclZjcmhBQ2dDSVVKc0E2LVhhNks3X04tNms?oc=5",
+    "summary": "More Minnesotans lost SNAP benefits in 2026, straining local food banks and food shelves MPR News",
+    "source": "MPR News",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-29T10:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:17.081526+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "842e24607b52be216ca8918c",
+    "title": "How to achieve your life goals with minimal self-control - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZWx3TEFqTzI1cTFGWUJvcEl3WldNX09MLXVnZ1lGdkJYeHRFai1qd0kzUi1mX0hFeWxzUjZma2l2S0thSnF0a0I1Y3V4NWkwcmR2RHY4LUVfY0tlRjZxSlE3N2tpa25vWF9fUUl5clFpYmQ0WDNwb29tT0dvaUxaXzVFQmxtWVVqaXlIdWJtRTZHU2dXV2dOSDJIOWRSQk9jd3c?oc=5",
+    "summary": "How to achieve your life goals with minimal self-control BBC",
+    "source": "BBC",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-29T10:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:24.293635+00:00",
+    "origin": "google_news"
   },
   {
     "id": "76b2cb40717aff58b3e885dc",
@@ -1008,66 +1620,6 @@
     "origin": "rss"
   },
   {
-    "id": "ccbe19ac396a0d58486fb283",
-    "title": "‘Something has to happen’: Cuban couple in Minnesota torn over U.S. strikes on Cuba - MPR News",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3k5dXJOaWc5TGkyMFhabEpmU3A2ZDMtNWprb3djQVFLM3h1ZW9IRTlJZGdIN0hwWnNhVTdhTjFMQ3pVTDFYbEJDZGJTeVNlZVNTZGpwTndYdnhSb1o0dXVOVENHdnlCS29DNjZjVHJHTEExRjZsRHBzSFVMOXZVZHNnSGdyUXdOSWNFZUFkRUhpNjZjbUtMMy1JblVRcElMN1E?oc=5",
-    "summary": "‘Something has to happen’: Cuban couple in Minnesota torn over U.S. strikes on Cuba MPR News",
-    "source": "MPR News",
-    "category_hint": "Minnesota",
-    "priority": 9,
-    "published_at": "2026-12-29T10:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.751680+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "42389f4e05023b9b2933812c",
-    "title": "In a toss-and-replace world, Fix-It Clinics let Minnesotans save money, help the environment - MPR News",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb2xjM1FfVml0RTlZamVETEp3MXVOX1F5cGFRWmYyV1EzaEtOVDBEUlQtTnNsX3lJalRZYlYtMnNsbXZ4MDNMbDZEQWVSWTdwaTUwbktoRXZ5UlVhZHBhT05LMkZreFY5a1lyalBSb212NDdTNXJZOHlxYjRRMEZvcGxNYTdBTmtJekRqZTlOUE5aNW4xMnlZcGxqMllXeUppSnA3dg?oc=5",
-    "summary": "In a toss-and-replace world, Fix-It Clinics let Minnesotans save money, help the environment MPR News",
-    "source": "MPR News",
-    "category_hint": "Minnesota",
-    "priority": 9,
-    "published_at": "2026-12-29T10:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.752404+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "5929b2bcf7c6008658baddef",
-    "title": "Minnesota’s healthcare systems see a wave of mergers in 2026 as financial pressures mount - MPR News",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY3M5dVVndjd3NEpxMktlY1FIbnl0cWhGdmpscEZRMThFQ2p3WXhPOXg2YnhxVTdpNlZLVjZzT3RBUHFNN2xMcGhyQ2lOajBsVFFkWFUtTjljaHNTS2R5R2tJQXY0TkNnWEsyV1RfOUhKN2VrSHJrOGdDalVjX1RrcmJZS3c1akV2ckJhSkxyN0RMQlNqY3kyOVhSSE9oZw?oc=5",
-    "summary": "Minnesota’s healthcare systems see a wave of mergers in 2026 as financial pressures mount MPR News",
-    "source": "MPR News",
-    "category_hint": "Minnesota",
-    "priority": 9,
-    "published_at": "2026-12-29T10:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.752868+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "c6dfdfc3564f07eea908751d",
-    "title": "More Minnesotans lost SNAP benefits in 2026, straining local food banks and food shelves - MPR News",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3dBbXlNTVlLNjhYbVhPd0ljM0NWQVBjTnh3Nk1NY09aaURTUjZFdXJWRTZlbWxYTGJ5bXo2OFZXN2J0QTVUNmY0ZHZvXzJ4eUhOUVYwc1daalhENnF1akIzeWhJYXJkOW1QTmItQkVrUmRBMFNxQjZlclZjcmhBQ2dDSVVKc0E2LVhhNks3X04tNms?oc=5",
-    "summary": "More Minnesotans lost SNAP benefits in 2026, straining local food banks and food shelves MPR News",
-    "source": "MPR News",
-    "category_hint": "Minnesota",
-    "priority": 9,
-    "published_at": "2026-12-29T10:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.753897+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "842e24607b52be216ca8918c",
-    "title": "How to achieve your life goals with minimal self-control - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZWx3TEFqTzI1cTFGWUJvcEl3WldNX09MLXVnZ1lGdkJYeHRFai1qd0kzUi1mX0hFeWxzUjZma2l2S0thSnF0a0I1Y3V4NWkwcmR2RHY4LUVfY0tlRjZxSlE3N2tpa25vWF9fUUl5clFpYmQ0WDNwb29tT0dvaUxaXzVFQmxtWVVqaXlIdWJtRTZHU2dXV2dOSDJIOWRSQk9jd3c?oc=5",
-    "summary": "How to achieve your life goals with minimal self-control BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-12-29T10:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:33.617570+00:00",
-    "origin": "google_news"
-  },
-  {
     "id": "a2b850d79438013142ba6384",
     "title": "Morning news brief",
     "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
@@ -1100,7 +1652,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-29T09:16:49+00:00",
-    "collected_at": "2026-12-29T18:00:32.334172+00:00",
+    "collected_at": "2026-12-29T23:38:22.900427+00:00",
     "origin": "google_news"
   },
   {
@@ -1112,7 +1664,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T09:13:35+00:00",
-    "collected_at": "2026-12-29T18:00:32.402912+00:00",
+    "collected_at": "2026-12-29T23:38:23.307256+00:00",
     "origin": "rss"
   },
   {
@@ -1124,7 +1676,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T08:43:07+00:00",
-    "collected_at": "2026-12-29T18:00:33.624957+00:00",
+    "collected_at": "2026-12-29T23:38:24.298072+00:00",
     "origin": "google_news"
   },
   {
@@ -1148,7 +1700,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T08:31:19+00:00",
-    "collected_at": "2026-12-29T18:00:32.969397+00:00",
+    "collected_at": "2026-12-29T23:38:23.799886+00:00",
     "origin": "google_news"
   },
   {
@@ -1172,7 +1724,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-29T08:28:50+00:00",
-    "collected_at": "2026-12-29T18:00:32.335585+00:00",
+    "collected_at": "2026-12-29T23:38:22.901111+00:00",
     "origin": "google_news"
   },
   {
@@ -1184,7 +1736,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T07:43:58+00:00",
-    "collected_at": "2026-12-29T18:00:33.626957+00:00",
+    "collected_at": "2026-12-29T23:38:24.299247+00:00",
     "origin": "google_news"
   },
   {
@@ -1196,7 +1748,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T07:32:00+00:00",
-    "collected_at": "2026-12-29T18:00:24.561492+00:00",
+    "collected_at": "2026-12-29T23:38:16.063154+00:00",
     "origin": "google_news"
   },
   {
@@ -1205,10 +1757,10 @@
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
     "summary": "Ant Group-founded AI firm Robbyant raises $840 million in funding round Reuters",
     "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
+    "category_hint": "Tech & AI",
+    "priority": 8,
     "published_at": "2026-12-29T07:26:36+00:00",
-    "collected_at": "2026-12-29T18:00:25.214086+00:00",
+    "collected_at": "2026-12-29T23:38:22.899208+00:00",
     "origin": "google_news"
   },
   {
@@ -1232,7 +1784,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T07:20:00+00:00",
-    "collected_at": "2026-12-29T18:00:33.618244+00:00",
+    "collected_at": "2026-12-29T23:38:24.292879+00:00",
     "origin": "google_news"
   },
   {
@@ -1244,7 +1796,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T07:19:36+00:00",
-    "collected_at": "2026-12-29T09:35:54.167462+00:00",
+    "collected_at": "2026-12-29T23:38:16.065721+00:00",
     "origin": "google_news"
   },
   {
@@ -1256,7 +1808,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T07:13:33+00:00",
-    "collected_at": "2026-12-29T18:00:25.216785+00:00",
+    "collected_at": "2026-12-29T23:38:16.594530+00:00",
     "origin": "google_news"
   },
   {
@@ -1268,7 +1820,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T07:10:25+00:00",
-    "collected_at": "2026-12-29T18:00:33.624202+00:00",
+    "collected_at": "2026-12-29T23:38:24.297167+00:00",
     "origin": "google_news"
   },
   {
@@ -1280,7 +1832,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T07:09:33+00:00",
-    "collected_at": "2026-12-29T18:00:33.623547+00:00",
+    "collected_at": "2026-12-29T23:38:24.297586+00:00",
     "origin": "google_news"
   },
   {
@@ -1292,7 +1844,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T07:05:34+00:00",
-    "collected_at": "2026-12-29T18:00:32.403385+00:00",
+    "collected_at": "2026-12-29T23:38:23.307575+00:00",
     "origin": "rss"
   },
   {
@@ -1304,7 +1856,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T06:59:51+00:00",
-    "collected_at": "2026-12-29T18:00:33.623236+00:00",
+    "collected_at": "2026-12-29T23:38:24.296959+00:00",
     "origin": "google_news"
   },
   {
@@ -1316,7 +1868,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T06:57:28+00:00",
-    "collected_at": "2026-12-29T18:00:25.205882+00:00",
+    "collected_at": "2026-12-29T23:38:16.587955+00:00",
     "origin": "google_news"
   },
   {
@@ -1340,7 +1892,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T06:54:33+00:00",
-    "collected_at": "2026-12-29T18:00:24.561142+00:00",
+    "collected_at": "2026-12-29T23:38:16.065113+00:00",
     "origin": "google_news"
   },
   {
@@ -1352,7 +1904,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T06:29:50+00:00",
-    "collected_at": "2026-12-29T18:00:25.206264+00:00",
+    "collected_at": "2026-12-29T23:38:16.588183+00:00",
     "origin": "google_news"
   },
   {
@@ -1376,7 +1928,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T06:29:22+00:00",
-    "collected_at": "2026-12-29T18:00:33.621951+00:00",
+    "collected_at": "2026-12-29T23:38:24.295913+00:00",
     "origin": "google_news"
   },
   {
@@ -1388,7 +1940,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T06:24:15+00:00",
-    "collected_at": "2026-12-29T18:00:32.402694+00:00",
+    "collected_at": "2026-12-29T23:38:23.307115+00:00",
     "origin": "rss"
   },
   {
@@ -1412,7 +1964,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-29T05:58:58+00:00",
-    "collected_at": "2026-12-29T18:00:29.087357+00:00",
+    "collected_at": "2026-12-29T23:38:20.029864+00:00",
     "origin": "google_news"
   },
   {
@@ -1424,7 +1976,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T05:48:08+00:00",
-    "collected_at": "2026-12-29T18:00:24.561836+00:00",
+    "collected_at": "2026-12-29T23:38:16.065936+00:00",
     "origin": "google_news"
   },
   {
@@ -1436,20 +1988,8 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T05:20:02+00:00",
-    "collected_at": "2026-12-29T18:00:32.955449+00:00",
+    "collected_at": "2026-12-29T23:38:23.792807+00:00",
     "origin": "google_news"
-  },
-  {
-    "id": "78657a9515133c21142debc9",
-    "title": "Why has the US struck Cuba and what do we know so far?",
-    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-12-29T05:18:53+00:00",
-    "collected_at": "2026-12-29T18:00:23.916916+00:00",
-    "origin": "rss"
   },
   {
     "id": "cd9422c59d7da30c00ff52d0",
@@ -1472,7 +2012,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T04:56:34+00:00",
-    "collected_at": "2026-12-29T18:00:32.402471+00:00",
+    "collected_at": "2026-12-29T23:38:23.306974+00:00",
     "origin": "rss"
   },
   {
@@ -1484,7 +2024,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T04:47:16+00:00",
-    "collected_at": "2026-12-29T18:00:32.955820+00:00",
+    "collected_at": "2026-12-29T23:38:23.793030+00:00",
     "origin": "google_news"
   },
   {
@@ -1496,7 +2036,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-29T04:35:28+00:00",
-    "collected_at": "2026-12-29T18:00:29.087725+00:00",
+    "collected_at": "2026-12-29T23:38:20.030814+00:00",
     "origin": "google_news"
   },
   {
@@ -1508,7 +2048,31 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T04:17:59+00:00",
-    "collected_at": "2026-12-29T18:00:25.209315+00:00",
+    "collected_at": "2026-12-29T23:38:16.590183+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "dcb1dc23bb0e8a59b636aaf1",
+    "title": "What Trump really wants from Cuba - The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVNSZUNfa0lGTFU4TmJQQUJGaUlPcDd5TVJjNWszSTF6aC1ZTnpKZWNwYU9BdDR1OFBUWXZKWWtXdmt6dVRyaDVWekF3S1ZNanZsajZkODFuSlpIaVBLak9WUkh5bFQ0NHFFR24yM3A5RmM1YUd2YkQ5VmlYZW9FYjJCWTA?oc=5",
+    "summary": "What Trump really wants from Cuba The Washington Post",
+    "source": "The Washington Post",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-29T04:15:55+00:00",
+    "collected_at": "2026-12-29T23:38:16.063573+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "2ce34ecdb89200e06876382d",
+    "title": "Macaulay Culkin Says He and Catherine O’Hara ‘Lost Track’ of Each Other Before Walk of Fame Ceremony - People.com",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMEk5QTFoN2VlZ0wzVG82R0UzeVAwYUxKVkh1Q0FzLTVlSGdTRVBxN3htZ2RaSXBqQmJQZkQxUDJxQ1h3d2FnQkphSmh2amRubmxmUVp1T3c4OHhuVGlXSENLdzVIckwzdWxKb0hETzRaUHFsUExKRUNVUG8zS0VCN29MVVV0REJjQWhmOUFRbzRSRjNhYlhBNTlDdXZDYmNYNUE?oc=5",
+    "summary": "Macaulay Culkin Says He and Catherine O’Hara ‘Lost Track’ of Each Other Before Walk of Fame Ceremony People.com",
+    "source": "People.com",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-29T04:10:22+00:00",
+    "collected_at": "2026-12-29T23:38:23.795284+00:00",
     "origin": "google_news"
   },
   {
@@ -1520,7 +2084,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-29T03:51:00+00:00",
-    "collected_at": "2026-12-29T18:00:33.620872+00:00",
+    "collected_at": "2026-12-29T23:38:24.295221+00:00",
     "origin": "google_news"
   },
   {
@@ -1544,7 +2108,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-29T03:03:43+00:00",
-    "collected_at": "2026-12-29T18:00:25.753222+00:00",
+    "collected_at": "2026-12-29T23:38:17.081281+00:00",
     "origin": "google_news"
   },
   {
@@ -1556,7 +2120,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T02:57:00+00:00",
-    "collected_at": "2026-12-29T18:00:24.554587+00:00",
+    "collected_at": "2026-12-29T23:38:16.059783+00:00",
     "origin": "google_news"
   },
   {
@@ -1568,7 +2132,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T02:51:30+00:00",
-    "collected_at": "2026-12-29T09:35:54.724249+00:00",
+    "collected_at": "2026-12-29T23:38:16.594721+00:00",
     "origin": "google_news"
   },
   {
@@ -1580,7 +2144,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T02:49:28+00:00",
-    "collected_at": "2026-12-29T18:00:23.916699+00:00",
+    "collected_at": "2026-12-29T23:38:15.303868+00:00",
     "origin": "rss"
   },
   {
@@ -1592,7 +2156,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-29T02:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.956558+00:00",
+    "collected_at": "2026-12-29T23:38:23.794656+00:00",
     "origin": "google_news"
   },
   {
@@ -1604,7 +2168,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-29T01:46:09+00:00",
-    "collected_at": "2026-12-29T09:36:01.046865+00:00",
+    "collected_at": "2026-12-29T23:38:22.900812+00:00",
     "origin": "google_news"
   },
   {
@@ -1616,7 +2180,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T01:41:10+00:00",
-    "collected_at": "2026-12-29T18:00:23.911892+00:00",
+    "collected_at": "2026-12-29T23:38:15.300903+00:00",
     "origin": "rss"
   },
   {
@@ -1628,19 +2192,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T01:41:10+00:00",
-    "collected_at": "2026-12-29T18:00:25.213110+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "0b66c8c7ca7c9e43d01b535f",
-    "title": "UK watchdog tells consumers not to share bank details with AI agents - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
-    "summary": "UK watchdog tells consumers not to share bank details with AI agents Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-12-29T01:37:11+00:00",
-    "collected_at": "2026-12-29T18:00:32.326352+00:00",
+    "collected_at": "2026-12-29T23:38:16.592870+00:00",
     "origin": "google_news"
   },
   {
@@ -1652,7 +2204,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T01:11:43+00:00",
-    "collected_at": "2026-12-29T09:35:54.724053+00:00",
+    "collected_at": "2026-12-29T23:38:16.595267+00:00",
     "origin": "google_news"
   },
   {
@@ -1664,8 +2216,20 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T01:01:47+00:00",
-    "collected_at": "2026-12-29T18:00:23.916485+00:00",
+    "collected_at": "2026-12-29T23:38:15.303617+00:00",
     "origin": "rss"
+  },
+  {
+    "id": "b43b7a30c2b0e8dd1c52addf",
+    "title": "Willie Nelson’s Son Lukas Nelson Waited Weeks to Pull Off One-of-a-Kind Proposal to Kirra Spalding - People.com",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFVGVXQtTF8tMUEtQmhQOEFtdVV0WlUzYjFtOU9fZWpnS0hSVFVHWUZPWThKaWN2VHB1YkxFNjZYU0t2bFZEOTVLOEVtUGdybm9iLUF1VFNGdnBwTTRIVUh0cVJNNExEeUI1LWt0VC1VNXFFVTJDSHcza3hCS1VTQnNlT3FveTdqTmNNTUVnT3pmMWVvbkFjQWRfeG43Q0dSejRCWnRNdFE1U1N2SUtB?oc=5",
+    "summary": "Willie Nelson’s Son Lukas Nelson Waited Weeks to Pull Off One-of-a-Kind Proposal to Kirra Spalding People.com",
+    "source": "People.com",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-29T00:44:41+00:00",
+    "collected_at": "2026-12-29T23:38:23.796905+00:00",
+    "origin": "google_news"
   },
   {
     "id": "1abe6b5a27e62cc318ad61a7",
@@ -1676,7 +2240,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-29T00:31:07+00:00",
-    "collected_at": "2026-12-29T18:00:29.089774+00:00",
+    "collected_at": "2026-12-29T23:38:20.033371+00:00",
     "origin": "google_news"
   },
   {
@@ -1688,7 +2252,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-29T00:24:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.216131+00:00",
+    "collected_at": "2026-12-29T23:38:16.594135+00:00",
     "origin": "google_news"
   },
   {
@@ -1712,7 +2276,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-29T00:02:30+00:00",
-    "collected_at": "2026-12-29T18:00:23.914331+00:00",
+    "collected_at": "2026-12-29T23:38:15.302346+00:00",
     "origin": "rss"
   },
   {
@@ -1748,7 +2312,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-28T23:21:05+00:00",
-    "collected_at": "2026-12-29T18:00:29.093222+00:00",
+    "collected_at": "2026-12-29T23:38:20.034947+00:00",
     "origin": "google_news"
   },
   {
@@ -1800,15 +2364,15 @@
     "origin": "google_news"
   },
   {
-    "id": "d0f8eff2bae2de0088db6ae6",
-    "title": "Minnesota high school boys basketball state poll: Week 4 - Strib Varsity",
+    "id": "5b7a9173faec2f0c650267fc",
+    "title": "Minnesota high school boys basketball state poll: Week 4 - Star Tribune",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUXJ2ZlNObWE1S3pkLUgwbHhNTlo2TmV2T04xYzRlejA2YkNwblFwUnN0NG9LNi1nSGY1TjA1dWpjbmN2OW5vM1F6Z2FORUZpTFJ5NEJHZ0NCV19kSTFqVnZLUkFnZ3VSZGxYeVBJZDZaa01SM2NVai1xMHBiWjE4X0ZvNkJfdGRLS1cwcEd3VXFRSXktT2dxclZSMmltWU1QR0FBcVFfNzU4QXNC?oc=5",
-    "summary": "Minnesota high school boys basketball state poll: Week 4 Strib Varsity",
-    "source": "Strib Varsity",
+    "summary": "Minnesota high school boys basketball state poll: Week 4 Star Tribune",
+    "source": "Star Tribune",
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T23:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.758343+00:00",
+    "collected_at": "2026-12-29T23:38:17.083916+00:00",
     "origin": "google_news"
   },
   {
@@ -1820,19 +2384,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T22:58:36+00:00",
-    "collected_at": "2026-12-29T18:00:25.759320+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "d2b344d4f60d3745c1db821b",
-    "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change - The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16WV84T0VNV1RrdmVZbzFtNlBmRVZhYXVMSmdZdm5GTmswWmFJU3FoS3Y3NnpjNGxXYkp6WlhFY05tVjlJNWVsNWNKaVBiYTVPd3FKTE5jM1VyenV5TVdsMlZWLW44QkgxN3lzM1Y2OGlTbF9KOTZNLTZn?oc=5",
-    "summary": "Trump’s Remarks on Taiwan Hint at Major Policy Change The New York Times",
-    "source": "The New York Times",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-28T22:50:08+00:00",
-    "collected_at": "2026-12-29T18:00:24.565920+00:00",
+    "collected_at": "2026-12-29T23:38:17.086520+00:00",
     "origin": "google_news"
   },
   {
@@ -1844,7 +2396,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T22:47:12+00:00",
-    "collected_at": "2026-12-29T18:00:32.957286+00:00",
+    "collected_at": "2026-12-29T23:38:23.793729+00:00",
     "origin": "google_news"
   },
   {
@@ -1868,7 +2420,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T22:38:29+00:00",
-    "collected_at": "2026-12-29T18:00:25.214840+00:00",
+    "collected_at": "2026-12-29T23:38:16.591901+00:00",
     "origin": "google_news"
   },
   {
@@ -1880,7 +2432,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T22:32:27+00:00",
-    "collected_at": "2026-12-29T18:00:25.755910+00:00",
+    "collected_at": "2026-12-29T23:38:17.082776+00:00",
     "origin": "google_news"
   },
   {
@@ -1892,7 +2444,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-28T22:32:00+00:00",
-    "collected_at": "2026-12-29T18:00:29.095722+00:00",
+    "collected_at": "2026-12-29T23:38:20.037751+00:00",
     "origin": "google_news"
   },
   {
@@ -1904,7 +2456,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-28T22:13:36+00:00",
-    "collected_at": "2026-12-29T18:00:29.088445+00:00",
+    "collected_at": "2026-12-29T23:38:20.032384+00:00",
     "origin": "google_news"
   },
   {
@@ -1916,7 +2468,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-28T22:02:41+00:00",
-    "collected_at": "2026-12-29T18:00:33.618578+00:00",
+    "collected_at": "2026-12-29T23:38:24.294235+00:00",
     "origin": "google_news"
   },
   {
@@ -1976,7 +2528,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T21:43:56+00:00",
-    "collected_at": "2026-12-29T18:00:32.956916+00:00",
+    "collected_at": "2026-12-29T23:38:23.793263+00:00",
     "origin": "google_news"
   },
   {
@@ -2004,15 +2556,27 @@
     "origin": "google_news"
   },
   {
-    "id": "2881ee0563da4893151c84f4",
-    "title": "Minnesota high school girls basketball state poll: Week 5 - Strib Varsity",
+    "id": "c2c8cf57d5e41ba4062be72e",
+    "title": "AP White House reporter details Trump’s demeanor following U.S. strikes on Cuba - AP News",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRm5wNE8xYzRKQlQtYUQ2NG1JMnFXVWxlcXZpNTc3TUIzazJqcWVnV1NNbFgzcTFDWF8wZ3FsWEZUWnNTbVdqUFRlV2ZxMmpIX1F0UjVoYXl4NXlIRV82WjJBSndfRXhMUmNQaTNRRW0yVjdtTG5QaEw3UmYwTFA5OEdSN1NKcEhMS0VSdXA5Nnphc3ljVGJHelpvXy1kTWZmMHI1dUNnWDRPUWZmYlNZekhNV0gzblplNVBtYTBDX0JzbGJLRkNQRnJQMzAtck9R?oc=5",
+    "summary": "AP White House reporter details Trump’s demeanor following U.S. strikes on Cuba AP News",
+    "source": "AP News",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-28T21:35:00+00:00",
+    "collected_at": "2026-12-29T23:38:16.066766+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "e45582e7b1734ee769b09a53",
+    "title": "Minnesota high school girls basketball state poll: Week 5 - Star Tribune",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWEhiV0paLTZWbVktZko4OGhCYTBDZlJjb0lTU0dJUGV5eWpXaDN0eHBEd281TmJVMlJtTXpSb2x1UVVoNnIyajhRWlVOQzZGTFJ2YkNYTmg2SkVWT1ZKaXZmN2JzTDBOLS1HMGJENlhPTHJkMDdLVnRwY0pKQlc2cmJoRkdEak5qNUVKVXQ3NW5kcElLNzAtdkZ5U0puSC1SbzZQYmhZbkhwSG9CVHZMRXRTMWg?oc=5",
-    "summary": "Minnesota high school girls basketball state poll: Week 5 Strib Varsity",
-    "source": "Strib Varsity",
+    "summary": "Minnesota high school girls basketball state poll: Week 5 Star Tribune",
+    "source": "Star Tribune",
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T21:30:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.759984+00:00",
+    "collected_at": "2026-12-29T23:38:17.084110+00:00",
     "origin": "google_news"
   },
   {
@@ -2024,7 +2588,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T21:29:13+00:00",
-    "collected_at": "2026-12-29T18:00:32.968379+00:00",
+    "collected_at": "2026-12-29T23:38:23.799478+00:00",
     "origin": "google_news"
   },
   {
@@ -2048,7 +2612,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T21:17:57+00:00",
-    "collected_at": "2026-12-29T18:00:32.960695+00:00",
+    "collected_at": "2026-12-29T23:38:23.796146+00:00",
     "origin": "google_news"
   },
   {
@@ -2060,7 +2624,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T21:15:44+00:00",
-    "collected_at": "2026-12-29T18:00:25.754901+00:00",
+    "collected_at": "2026-12-29T23:38:17.082375+00:00",
     "origin": "google_news"
   },
   {
@@ -2072,7 +2636,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T21:06:17+00:00",
-    "collected_at": "2026-12-29T18:00:32.962372+00:00",
+    "collected_at": "2026-12-29T23:38:23.797112+00:00",
     "origin": "google_news"
   },
   {
@@ -2084,7 +2648,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T21:00:10+00:00",
-    "collected_at": "2026-12-29T18:00:25.210340+00:00",
+    "collected_at": "2026-12-29T23:38:16.590609+00:00",
     "origin": "google_news"
   },
   {
@@ -2108,7 +2672,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T20:45:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.757363+00:00",
+    "collected_at": "2026-12-29T23:38:17.083518+00:00",
     "origin": "google_news"
   },
   {
@@ -2120,7 +2684,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T20:40:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.756711+00:00",
+    "collected_at": "2026-12-29T23:38:17.083271+00:00",
     "origin": "google_news"
   },
   {
@@ -2136,15 +2700,15 @@
     "origin": "google_news"
   },
   {
-    "id": "1155c149153f045e05c37ba2",
-    "title": "California's minimum wage increases to $17.40 on January 1; new $20.40 minimum wage for certain agricultural workers | California Department of Industrial Relations - California Department of Industrial Relations (DIR) (.gov)",
+    "id": "2534cd2e506a57fe332e5fa7",
+    "title": "California's minimum wage increases to $17.40 on January 1; new $20.40 minimum wage for certain agricultural workers - California Department of Industrial Relations (DIR) (.gov)",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BTGowTDRHd0g0cnM4dFp2NVFLc1BDYXdpN2VaRkxzWDRJZDd3cTc3Tmx2bUNWRkpZZC1GcHAzeVV6WlA2WjVkSGlscnhQdnFGcXhFTmFVemVENnZkbEE?oc=5",
-    "summary": "California's minimum wage increases to $17.40 on January 1; new $20.40 minimum wage for certain agricultural workers | California Department of Industrial Relations California Department of Industrial Relations (DIR) (.gov)",
+    "summary": "California's minimum wage increases to $17.40 on January 1; new $20.40 minimum wage for certain agricultural workers California Department of Industrial Relations (DIR) (.gov)",
     "source": "California Department of Industrial Relations (DIR) (.gov)",
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-28T20:22:04+00:00",
-    "collected_at": "2026-12-29T18:00:38.298922+00:00",
+    "collected_at": "2026-12-29T23:38:27.981927+00:00",
     "origin": "google_news"
   },
   {
@@ -2156,7 +2720,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T20:07:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.959648+00:00",
+    "collected_at": "2026-12-29T23:38:23.795740+00:00",
     "origin": "google_news"
   },
   {
@@ -2168,7 +2732,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T20:06:13+00:00",
-    "collected_at": "2026-12-29T18:00:32.960358+00:00",
+    "collected_at": "2026-12-29T23:38:23.796384+00:00",
     "origin": "google_news"
   },
   {
@@ -2180,7 +2744,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T20:03:17+00:00",
-    "collected_at": "2026-12-29T18:00:25.217432+00:00",
+    "collected_at": "2026-12-29T23:38:16.595084+00:00",
     "origin": "google_news"
   },
   {
@@ -2204,7 +2768,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T20:00:02+00:00",
-    "collected_at": "2026-12-29T18:00:32.403597+00:00",
+    "collected_at": "2026-12-29T23:38:23.307705+00:00",
     "origin": "rss"
   },
   {
@@ -2216,7 +2780,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T19:55:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.753568+00:00",
+    "collected_at": "2026-12-29T23:38:17.080261+00:00",
     "origin": "google_news"
   },
   {
@@ -2240,7 +2804,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-28T19:53:59+00:00",
-    "collected_at": "2026-12-29T18:00:33.626321+00:00",
+    "collected_at": "2026-12-29T23:38:24.299461+00:00",
     "origin": "google_news"
   },
   {
@@ -2252,7 +2816,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T19:52:35+00:00",
-    "collected_at": "2026-12-29T18:00:32.962704+00:00",
+    "collected_at": "2026-12-29T23:38:23.797341+00:00",
     "origin": "google_news"
   },
   {
@@ -2264,8 +2828,20 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-28T19:52:02+00:00",
-    "collected_at": "2026-12-29T18:00:23.916273+00:00",
+    "collected_at": "2026-12-29T23:38:15.303493+00:00",
     "origin": "rss"
+  },
+  {
+    "id": "d2b344d4f60d3745c1db821b",
+    "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change - The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16WV84T0VNV1RrdmVZbzFtNlBmRVZhYXVMSmdZdm5GTmswWmFJU3FoS3Y3NnpjNGxXYkp6WlhFY05tVjlJNWVsNWNKaVBiYTVPd3FKTE5jM1VyenV5TVdsMlZWLW44QkgxN3lzM1Y2OGlTbF9KOTZNLTZn?oc=5",
+    "summary": "Trump’s Remarks on Taiwan Hint at Major Policy Change The New York Times",
+    "source": "The New York Times",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-28T19:48:14+00:00",
+    "collected_at": "2026-12-29T23:38:16.067777+00:00",
+    "origin": "google_news"
   },
   {
     "id": "32ecc5fa4870b3386bbff105",
@@ -2276,7 +2852,19 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-28T19:45:00+00:00",
-    "collected_at": "2026-12-29T18:00:29.096081+00:00",
+    "collected_at": "2026-12-29T23:38:20.036745+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "23aa0bd9a7f6baa371476880",
+    "title": "Opinion | Are Minnesotans getting soft about winter? - Star Tribune",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSng2QWxfS2J1bW5Tdm5SdEZoSEs4R1JMX0FZS3JiRjRJb3duYUt6bnJYQk02Q1BlYk5ZY05vald3bFRDWkplVTlONWlEZWtyd0g3WTVkMWVfbmhpZ2toNXZBT29oNjRpVEhqQmhhcGJ5QTFXVVNqRmVJcVl5SWtBUnRUTWpERGswX3Zrc3NkVQ?oc=5",
+    "summary": "Opinion | Are Minnesotans getting soft about winter? Star Tribune",
+    "source": "Star Tribune",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-28T19:40:59+00:00",
+    "collected_at": "2026-12-29T23:38:17.086327+00:00",
     "origin": "google_news"
   },
   {
@@ -2288,7 +2876,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T19:35:21+00:00",
-    "collected_at": "2026-12-29T18:00:25.215181+00:00",
+    "collected_at": "2026-12-29T23:38:16.594337+00:00",
     "origin": "google_news"
   },
   {
@@ -2312,7 +2900,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T19:30:58+00:00",
-    "collected_at": "2026-12-29T18:00:24.555756+00:00",
+    "collected_at": "2026-12-29T23:38:16.060340+00:00",
     "origin": "google_news"
   },
   {
@@ -2336,7 +2924,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-28T19:26:00+00:00",
-    "collected_at": "2026-12-29T18:00:29.098182+00:00",
+    "collected_at": "2026-12-29T23:38:20.037352+00:00",
     "origin": "google_news"
   },
   {
@@ -2360,7 +2948,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T19:23:18+00:00",
-    "collected_at": "2026-12-29T18:00:32.958348+00:00",
+    "collected_at": "2026-12-29T23:38:23.794427+00:00",
     "origin": "google_news"
   },
   {
@@ -2372,7 +2960,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-28T19:19:20+00:00",
-    "collected_at": "2026-12-29T18:00:29.097397+00:00",
+    "collected_at": "2026-12-29T23:38:20.037552+00:00",
     "origin": "google_news"
   },
   {
@@ -2396,7 +2984,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T19:01:33+00:00",
-    "collected_at": "2026-12-29T18:00:25.214408+00:00",
+    "collected_at": "2026-12-29T23:38:16.591710+00:00",
     "origin": "google_news"
   },
   {
@@ -2408,7 +2996,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-28T19:00:14+00:00",
-    "collected_at": "2026-12-29T18:00:23.915409+00:00",
+    "collected_at": "2026-12-29T23:38:15.302979+00:00",
     "origin": "rss"
   },
   {
@@ -2420,7 +3008,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T18:57:11+00:00",
-    "collected_at": "2026-12-29T18:00:32.967370+00:00",
+    "collected_at": "2026-12-29T23:38:23.798774+00:00",
     "origin": "google_news"
   },
   {
@@ -2468,7 +3056,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T18:30:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.959310+00:00",
+    "collected_at": "2026-12-29T23:38:23.795081+00:00",
     "origin": "google_news"
   },
   {
@@ -2516,7 +3104,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-28T18:21:25+00:00",
-    "collected_at": "2026-12-29T18:00:29.088777+00:00",
+    "collected_at": "2026-12-29T23:38:20.031243+00:00",
     "origin": "google_news"
   },
   {
@@ -2528,7 +3116,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-28T18:12:00+00:00",
-    "collected_at": "2026-12-29T18:00:36.055619+00:00",
+    "collected_at": "2026-12-29T23:38:26.338473+00:00",
     "origin": "google_news"
   },
   {
@@ -2552,7 +3140,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-28T17:40:29+00:00",
-    "collected_at": "2026-12-29T18:00:33.627298+00:00",
+    "collected_at": "2026-12-29T23:38:24.299659+00:00",
     "origin": "google_news"
   },
   {
@@ -2588,7 +3176,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T17:17:15+00:00",
-    "collected_at": "2026-12-29T18:00:32.328434+00:00",
+    "collected_at": "2026-12-29T23:38:22.897061+00:00",
     "origin": "google_news"
   },
   {
@@ -2604,6 +3192,18 @@
     "origin": "google_news"
   },
   {
+    "id": "c5dbe39e5a4ace215b653a05",
+    "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+    "summary": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-28T17:07:00+00:00",
+    "collected_at": "2026-12-29T23:38:22.893358+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "4929a5e58fe5c74d183b640c",
     "title": "Banks’ new No. 1 priority: Keeping hackers out, whatever it costs - Reuters",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzRBcXdKQUV5X0hOUG13dTlHVlhTQ0tob3ZUQWR5M0REazJTSU5WVnlRWURpZHJQaEItY3pvZEdSRlZkQmVoalZDM3VfOWo4eVZzQUJJQlMxQXhEelRNNk04eFFGNGNndFNsclBoaWpxUzRDODNxR1dXMU80Y1F3Q1F6eE9taWw5TncwUG5NRnZ0ZVVrTUV5WTdaay1JMWhkenR0cmc5QXBhVGNXbTlab0YwWTJQNkQ5Q2kyUDgtR3pHTktDTFhkQ0pQTHY?oc=5",
@@ -2612,7 +3212,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T17:06:51+00:00",
-    "collected_at": "2026-12-29T18:00:32.331095+00:00",
+    "collected_at": "2026-12-29T23:38:22.898500+00:00",
     "origin": "google_news"
   },
   {
@@ -2624,7 +3224,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-28T17:00:49+00:00",
-    "collected_at": "2026-12-29T18:00:29.092863+00:00",
+    "collected_at": "2026-12-29T23:38:20.034526+00:00",
     "origin": "google_news"
   },
   {
@@ -2661,6 +3261,18 @@
     "priority": 7,
     "published_at": "2026-12-28T17:00:14+00:00",
     "collected_at": "2026-12-29T18:00:32.962047+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "4b8c7949ae3535ecc6ceab63",
+    "title": "Carter Faith Talks ‘Surreal’ First Grammy Nomination Alongside Her Music Heroes (Exclusive) - People.com",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWERsajVMRzRGUHdHeWtNdlpkODM0UkJ1MTQ1RG1mc3JNdGwySTZqb09VVkdWVW1FMGJ6VGRGTUREM0xXU1VOTGRIcXFNU1F2cVdMRTZJUzlCYnp2ODI0V0daNGlJdGd5cW80aXFZdWdzRzBhTzhsM3c3YmcxcUE1dXlNWFk?oc=5",
+    "summary": "Carter Faith Talks ‘Surreal’ First Grammy Nomination Alongside Her Music Heroes (Exclusive) People.com",
+    "source": "People.com",
+    "category_hint": "Entertainment & Culture",
+    "priority": 7,
+    "published_at": "2026-12-28T17:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:23.800514+00:00",
     "origin": "google_news"
   },
   {
@@ -2720,7 +3332,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T16:42:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.758026+00:00",
+    "collected_at": "2026-12-29T23:38:17.083715+00:00",
     "origin": "google_news"
   },
   {
@@ -2732,7 +3344,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T16:35:10+00:00",
-    "collected_at": "2026-12-29T18:00:32.328114+00:00",
+    "collected_at": "2026-12-29T23:38:22.896671+00:00",
     "origin": "google_news"
   },
   {
@@ -2756,7 +3368,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T16:33:18+00:00",
-    "collected_at": "2026-12-29T18:00:32.957637+00:00",
+    "collected_at": "2026-12-29T23:38:23.793504+00:00",
     "origin": "google_news"
   },
   {
@@ -2852,7 +3464,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T15:45:40+00:00",
-    "collected_at": "2026-12-29T18:00:25.760447+00:00",
+    "collected_at": "2026-12-29T23:38:17.086723+00:00",
     "origin": "google_news"
   },
   {
@@ -2888,7 +3500,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-28T15:22:56+00:00",
-    "collected_at": "2026-12-29T18:00:29.096417+00:00",
+    "collected_at": "2026-12-29T23:38:20.036534+00:00",
     "origin": "google_news"
   },
   {
@@ -2912,7 +3524,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T15:13:19+00:00",
-    "collected_at": "2026-12-29T18:00:32.327015+00:00",
+    "collected_at": "2026-12-29T23:38:22.896151+00:00",
     "origin": "google_news"
   },
   {
@@ -2924,7 +3536,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T15:13:10+00:00",
-    "collected_at": "2026-12-29T18:00:32.329113+00:00",
+    "collected_at": "2026-12-29T23:38:22.897483+00:00",
     "origin": "google_news"
   },
   {
@@ -2948,7 +3560,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-28T15:09:55+00:00",
-    "collected_at": "2026-12-29T18:00:29.098814+00:00",
+    "collected_at": "2026-12-29T23:38:20.037143+00:00",
     "origin": "google_news"
   },
   {
@@ -2960,7 +3572,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T15:00:24+00:00",
-    "collected_at": "2026-12-29T18:00:25.212130+00:00",
+    "collected_at": "2026-12-29T23:38:16.592489+00:00",
     "origin": "google_news"
   },
   {
@@ -2984,7 +3596,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T14:58:49+00:00",
-    "collected_at": "2026-12-29T18:00:25.212776+00:00",
+    "collected_at": "2026-12-29T23:38:16.592682+00:00",
     "origin": "google_news"
   },
   {
@@ -3020,7 +3632,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T14:23:00+00:00",
-    "collected_at": "2026-12-29T18:00:24.560178+00:00",
+    "collected_at": "2026-12-29T23:38:16.062942+00:00",
     "origin": "google_news"
   },
   {
@@ -3032,7 +3644,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T14:22:16+00:00",
-    "collected_at": "2026-12-29T18:00:24.559527+00:00",
+    "collected_at": "2026-12-29T23:38:16.062236+00:00",
     "origin": "google_news"
   },
   {
@@ -3104,7 +3716,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T13:00:38+00:00",
-    "collected_at": "2026-12-29T18:00:32.328751+00:00",
+    "collected_at": "2026-12-29T23:38:22.897258+00:00",
     "origin": "google_news"
   },
   {
@@ -3116,7 +3728,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T13:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.325677+00:00",
+    "collected_at": "2026-12-29T23:38:22.895141+00:00",
     "origin": "google_news"
   },
   {
@@ -3128,7 +3740,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T13:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.957996+00:00",
+    "collected_at": "2026-12-29T23:38:23.793945+00:00",
     "origin": "google_news"
   },
   {
@@ -3180,18 +3792,6 @@
     "origin": "rss"
   },
   {
-    "id": "24fb57abf19f35496f9caa89",
-    "title": "What to know about Minnesota’s new kindergarten assessment - Star Tribune",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU19JVllRRXZyNkRFTkFnamc3anp4dnlCQ0pxZUxDbnZiRVJPM3hpM2pYa3JseGRpTVlTY1pOZ1FyNkE4eEpuOXU3VE1vLWFZQ2VuQ1Q0ODZkVTFaRFNWSGN4RngyQ3lQWnJIaF9ncjBGQ0R1UkNhcDVVUEFTRWFUVzNVMVVOSVk1dlg5Sy0xT1E?oc=5",
-    "summary": "What to know about Minnesota’s new kindergarten assessment Star Tribune",
-    "source": "Star Tribune",
-    "category_hint": "Minnesota",
-    "priority": 9,
-    "published_at": "2026-12-28T12:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.756264+00:00",
-    "origin": "google_news"
-  },
-  {
     "id": "48eae7bebcdc52342bb60494",
     "title": "Simley senior Charli Raymond chases sixth wrestling title before playing college softball - Strib Varsity",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMHIxdDlCUVpSVHM1RTgydWhhTmljTkN2d05TaGhBVmlSZ2F3VUtuajJhSGdTWTJWSDFEYXMxQzE4X3EtTWRQRWJ0SElPc3R6WjVMSWt0T2RSa2F1MWhRNVZJM0p6ZVhqNHpOUUg2cDNEZkRBSkVveFZROG5zTVpEY21hbEVReVd5SElhenM2RnJzdzBaMVlzcWxHMHkxMUxkLUszRk5SMmt4bTVoT0E?oc=5",
@@ -3200,7 +3800,19 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T12:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.758667+00:00",
+    "collected_at": "2026-12-29T23:38:17.084997+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "24fb57abf19f35496f9caa89",
+    "title": "What to know about Minnesota’s new kindergarten assessment - Star Tribune",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU19JVllRRXZyNkRFTkFnamc3anp4dnlCQ0pxZUxDbnZiRVJPM3hpM2pYa3JseGRpTVlTY1pOZ1FyNkE4eEpuOXU3VE1vLWFZQ2VuQ1Q0ODZkVTFaRFNWSGN4RngyQ3lQWnJIaF9ncjBGQ0R1UkNhcDVVUEFTRWFUVzNVMVVOSVk1dlg5Sy0xT1E?oc=5",
+    "summary": "What to know about Minnesota’s new kindergarten assessment Star Tribune",
+    "source": "Star Tribune",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:17.086124+00:00",
     "origin": "google_news"
   },
   {
@@ -3212,7 +3824,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-28T12:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:29.090576+00:00",
+    "collected_at": "2026-12-29T23:38:20.031982+00:00",
     "origin": "google_news"
   },
   {
@@ -3224,7 +3836,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T12:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.322136+00:00",
+    "collected_at": "2026-12-29T23:38:22.893122+00:00",
     "origin": "google_news"
   },
   {
@@ -3260,7 +3872,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T11:44:03+00:00",
-    "collected_at": "2026-12-29T18:00:25.218088+00:00",
+    "collected_at": "2026-12-29T23:38:16.595568+00:00",
     "origin": "google_news"
   },
   {
@@ -3276,27 +3888,15 @@
     "origin": "google_news"
   },
   {
-    "id": "54798c02f8e9eb1cac975798",
-    "title": "See 16 Netflix Shows Canceled in 2026 - People.com",
+    "id": "255bf8cc107684aff4ed1210",
+    "title": "See 17 Netflix Shows Canceled in 2026 - People.com",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kMlV3YjBHMWRQc2c0UEVHRUc2eFhQNm1NUHBRSzVtNXlFeThRV2k3aE1SYzliSVEwTEliRGhPMHdxUnNFOW01Qm1xYURmcnFjcHVfcFlhX29zQ21VUWN1NFpmTVl3cm9ud3lOS3JlQlVtbTJLUURXOQ?oc=5",
-    "summary": "See 16 Netflix Shows Canceled in 2026 People.com",
+    "summary": "See 17 Netflix Shows Canceled in 2026 People.com",
     "source": "People.com",
     "category_hint": "Entertainment & Culture",
     "priority": 7,
-    "published_at": "2026-12-28T11:32:00+00:00",
-    "collected_at": "2026-12-28T17:48:57.741693+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "b282d488f220d97eaa3db09d",
-    "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-    "summary": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-28T11:22:35+00:00",
-    "collected_at": "2026-12-29T01:53:58.387352+00:00",
+    "published_at": "2026-12-28T11:35:37+00:00",
+    "collected_at": "2026-12-29T23:38:23.799250+00:00",
     "origin": "google_news"
   },
   {
@@ -3308,7 +3908,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T11:11:44+00:00",
-    "collected_at": "2026-12-29T18:00:25.758999+00:00",
+    "collected_at": "2026-12-29T23:38:17.085403+00:00",
     "origin": "google_news"
   },
   {
@@ -3332,7 +3932,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T11:02:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.325004+00:00",
+    "collected_at": "2026-12-29T23:38:22.894532+00:00",
     "origin": "google_news"
   },
   {
@@ -3344,7 +3944,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T11:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.757047+00:00",
+    "collected_at": "2026-12-29T23:38:17.084779+00:00",
     "origin": "google_news"
   },
   {
@@ -3356,7 +3956,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T11:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.757691+00:00",
+    "collected_at": "2026-12-29T23:38:17.087733+00:00",
     "origin": "google_news"
   },
   {
@@ -3396,6 +3996,18 @@
     "origin": "rss"
   },
   {
+    "id": "b282d488f220d97eaa3db09d",
+    "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+    "summary": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
+    "source": "Reuters",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-28T10:20:00+00:00",
+    "collected_at": "2026-12-29T23:38:16.064401+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "7c3e88bb5da3b556953aa407",
     "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say - Reuters",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
@@ -3404,7 +4016,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T10:10:57+00:00",
-    "collected_at": "2026-12-29T18:00:32.325336+00:00",
+    "collected_at": "2026-12-29T23:38:22.894920+00:00",
     "origin": "google_news"
   },
   {
@@ -3416,7 +4028,19 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T10:09:23+00:00",
-    "collected_at": "2026-12-29T18:00:32.327341+00:00",
+    "collected_at": "2026-12-29T23:38:22.895765+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "883c791dc349d95fd44713a5",
+    "title": "Tim Walz’s time as governor is coming to an end. Here's a look back in sound - MPR News",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXFLbHVOcXJ4WWh3Q3JPY3JpQlI4OE1UUHFKa1kyMTkwRDUwRmJOU1paZ05ySzVoOFVBVllwdnpvTTlKLVJCQXVaemhLN1oyLXA2cmhTdjY1ZGE4RVFqY3FEYjA3djdpNHQ5WUoxbWZXbURjazhWYTd3R0dKNk5DWG9DY3Q0c2ZHSzlTRVkyRFVZOUNEV0JHVG5RNHg5eTNRREZmREJKSQ?oc=5",
+    "summary": "Tim Walz’s time as governor is coming to an end. Here's a look back in sound MPR News",
+    "source": "MPR News",
+    "category_hint": "Minnesota",
+    "priority": 9,
+    "published_at": "2026-12-28T10:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:17.086928+00:00",
     "origin": "google_news"
   },
   {
@@ -3428,7 +4052,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-28T10:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:33.628734+00:00",
+    "collected_at": "2026-12-29T23:38:24.300366+00:00",
     "origin": "google_news"
   },
   {
@@ -3512,7 +4136,19 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T09:49:18+00:00",
-    "collected_at": "2026-12-29T18:00:25.218519+00:00",
+    "collected_at": "2026-12-29T23:38:16.595761+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "def33c2fd787af6f6dae2f4e",
+    "title": "Fears over upgrade to 107-mile power line in Strathpeffer - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBISmZxQWhrNDRBdTdEcVBmY2dhZ0x2cUsxa2w2Z1FIaFBDeW5GeWlMUkZ3NzNLbGpwa0RMdWFVNFpwcDlUSld5d1lDbkJnY2xtbnVfRS1hSjFtWjQ?oc=5",
+    "summary": "Fears over upgrade to 107-mile power line in Strathpeffer BBC",
+    "source": "BBC",
+    "category_hint": "Good News",
+    "priority": 7,
+    "published_at": "2026-12-28T09:37:58+00:00",
+    "collected_at": "2026-12-29T23:38:24.292670+00:00",
     "origin": "google_news"
   },
   {
@@ -3572,7 +4208,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T08:22:46+00:00",
-    "collected_at": "2026-12-29T18:00:24.558423+00:00",
+    "collected_at": "2026-12-29T23:38:16.063774+00:00",
     "origin": "google_news"
   },
   {
@@ -3596,7 +4232,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T07:36:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.333519+00:00",
+    "collected_at": "2026-12-29T23:38:22.899824+00:00",
     "origin": "google_news"
   },
   {
@@ -3644,7 +4280,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-28T07:18:32+00:00",
-    "collected_at": "2026-12-29T18:00:33.623862+00:00",
+    "collected_at": "2026-12-29T23:38:24.297385+00:00",
     "origin": "google_news"
   },
   {
@@ -3668,7 +4304,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T07:17:00+00:00",
-    "collected_at": "2026-12-29T18:00:24.556104+00:00",
+    "collected_at": "2026-12-29T23:38:16.060550+00:00",
     "origin": "google_news"
   },
   {
@@ -3680,7 +4316,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-28T07:15:27+00:00",
-    "collected_at": "2026-12-29T18:00:23.914544+00:00",
+    "collected_at": "2026-12-29T23:38:15.302475+00:00",
     "origin": "rss"
   },
   {
@@ -3705,6 +4341,18 @@
     "priority": 7,
     "published_at": "2026-12-28T07:06:58+00:00",
     "collected_at": "2026-12-29T01:54:06.751099+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "b518aa08459bb01c48f66f7a",
+    "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+    "summary": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips Reuters",
+    "source": "Reuters",
+    "category_hint": "Tech & AI",
+    "priority": 8,
+    "published_at": "2026-12-28T06:50:03+00:00",
+    "collected_at": "2026-12-29T23:38:22.901324+00:00",
     "origin": "google_news"
   },
   {
@@ -3740,7 +4388,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T06:18:30+00:00",
-    "collected_at": "2026-12-29T18:00:24.560807+00:00",
+    "collected_at": "2026-12-29T23:38:16.064908+00:00",
     "origin": "google_news"
   },
   {
@@ -3776,7 +4424,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T03:55:48+00:00",
-    "collected_at": "2026-12-28T17:48:57.747704+00:00",
+    "collected_at": "2026-12-29T23:38:23.800719+00:00",
     "origin": "google_news"
   },
   {
@@ -3800,7 +4448,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-28T03:37:48+00:00",
-    "collected_at": "2026-12-29T18:00:25.754259+00:00",
+    "collected_at": "2026-12-29T23:38:17.084574+00:00",
     "origin": "google_news"
   },
   {
@@ -3824,7 +4472,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-28T03:10:33+00:00",
-    "collected_at": "2026-12-29T18:00:23.913331+00:00",
+    "collected_at": "2026-12-29T23:38:15.301725+00:00",
     "origin": "rss"
   },
   {
@@ -3872,7 +4520,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T02:32:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.333835+00:00",
+    "collected_at": "2026-12-29T23:38:22.900215+00:00",
     "origin": "google_news"
   },
   {
@@ -3884,19 +4532,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-28T02:28:57+00:00",
-    "collected_at": "2026-12-29T18:00:32.322498+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "b518aa08459bb01c48f66f7a",
-    "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
-    "summary": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips Reuters",
-    "source": "Reuters",
-    "category_hint": "Tech & AI",
-    "priority": 8,
-    "published_at": "2026-12-28T02:12:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.335264+00:00",
+    "collected_at": "2026-12-29T23:38:22.892885+00:00",
     "origin": "google_news"
   },
   {
@@ -3920,7 +4556,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-28T01:31:00+00:00",
-    "collected_at": "2026-12-29T18:00:34.216177+00:00",
+    "collected_at": "2026-12-29T23:38:24.791244+00:00",
     "origin": "google_news"
   },
   {
@@ -3932,7 +4568,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-28T01:29:18+00:00",
-    "collected_at": "2026-12-29T18:00:32.961696+00:00",
+    "collected_at": "2026-12-29T23:38:23.795937+00:00",
     "origin": "google_news"
   },
   {
@@ -3944,7 +4580,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-28T01:13:42+00:00",
-    "collected_at": "2026-12-29T18:00:23.913784+00:00",
+    "collected_at": "2026-12-29T23:38:15.302063+00:00",
     "origin": "rss"
   },
   {
@@ -3992,7 +4628,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-28T00:26:20+00:00",
-    "collected_at": "2026-12-29T18:00:24.563291+00:00",
+    "collected_at": "2026-12-29T23:38:16.067272+00:00",
     "origin": "google_news"
   },
   {
@@ -4016,7 +4652,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-27T23:58:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.327771+00:00",
+    "collected_at": "2026-12-29T23:38:22.895956+00:00",
     "origin": "google_news"
   },
   {
@@ -4028,7 +4664,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-27T23:16:45+00:00",
-    "collected_at": "2026-12-29T18:00:24.557758+00:00",
+    "collected_at": "2026-12-29T23:38:16.061196+00:00",
     "origin": "google_news"
   },
   {
@@ -4100,7 +4736,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-27T22:37:54+00:00",
-    "collected_at": "2026-12-29T18:00:23.914965+00:00",
+    "collected_at": "2026-12-29T23:38:15.302719+00:00",
     "origin": "rss"
   },
   {
@@ -4172,7 +4808,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-27T22:01:22+00:00",
-    "collected_at": "2026-12-29T18:00:24.558749+00:00",
+    "collected_at": "2026-12-29T23:38:16.061424+00:00",
     "origin": "google_news"
   },
   {
@@ -4184,7 +4820,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-27T21:55:31+00:00",
-    "collected_at": "2026-12-29T18:00:32.404258+00:00",
+    "collected_at": "2026-12-29T23:38:23.308163+00:00",
     "origin": "rss"
   },
   {
@@ -4220,7 +4856,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-27T21:44:15+00:00",
-    "collected_at": "2026-12-29T18:00:33.621327+00:00",
+    "collected_at": "2026-12-29T23:38:24.295530+00:00",
     "origin": "google_news"
   },
   {
@@ -4244,7 +4880,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-27T21:37:46+00:00",
-    "collected_at": "2026-12-29T18:00:32.330095+00:00",
+    "collected_at": "2026-12-29T23:38:22.898272+00:00",
     "origin": "google_news"
   },
   {
@@ -4256,7 +4892,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-27T21:29:11+00:00",
-    "collected_at": "2026-12-29T18:00:24.555314+00:00",
+    "collected_at": "2026-12-29T23:38:16.061628+00:00",
     "origin": "google_news"
   },
   {
@@ -4280,7 +4916,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-27T21:12:10+00:00",
-    "collected_at": "2026-12-29T18:00:24.559842+00:00",
+    "collected_at": "2026-12-29T23:38:16.062547+00:00",
     "origin": "google_news"
   },
   {
@@ -4328,7 +4964,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-27T20:28:20+00:00",
-    "collected_at": "2026-12-29T18:00:32.967699+00:00",
+    "collected_at": "2026-12-29T23:38:23.798577+00:00",
     "origin": "google_news"
   },
   {
@@ -4340,7 +4976,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-27T20:25:00+00:00",
-    "collected_at": "2026-12-29T18:00:33.624527+00:00",
+    "collected_at": "2026-12-29T23:38:24.298260+00:00",
     "origin": "google_news"
   },
   {
@@ -4460,7 +5096,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-27T19:04:00+00:00",
-    "collected_at": "2026-12-29T18:00:24.558096+00:00",
+    "collected_at": "2026-12-29T23:38:16.061831+00:00",
     "origin": "google_news"
   },
   {
@@ -4532,7 +5168,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-27T17:51:10+00:00",
-    "collected_at": "2026-12-29T18:00:23.914023+00:00",
+    "collected_at": "2026-12-29T23:38:15.302202+00:00",
     "origin": "rss"
   },
   {
@@ -4568,7 +5204,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-27T17:30:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.961034+00:00",
+    "collected_at": "2026-12-29T23:38:23.795536+00:00",
     "origin": "google_news"
   },
   {
@@ -4580,7 +5216,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-27T17:26:00+00:00",
-    "collected_at": "2026-12-29T18:00:24.562500+00:00",
+    "collected_at": "2026-12-29T23:38:16.066137+00:00",
     "origin": "google_news"
   },
   {
@@ -4676,7 +5312,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-27T16:21:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.754581+00:00",
+    "collected_at": "2026-12-29T23:38:17.081959+00:00",
     "origin": "google_news"
   },
   {
@@ -4700,7 +5336,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-27T16:09:39+00:00",
-    "collected_at": "2026-12-29T18:00:23.915616+00:00",
+    "collected_at": "2026-12-29T23:38:15.303109+00:00",
     "origin": "rss"
   },
   {
@@ -4724,7 +5360,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-27T15:53:20+00:00",
-    "collected_at": "2026-12-29T18:00:24.562184+00:00",
+    "collected_at": "2026-12-29T23:38:16.067527+00:00",
     "origin": "google_news"
   },
   {
@@ -4748,7 +5384,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-27T15:45:04+00:00",
-    "collected_at": "2026-12-29T18:00:32.403809+00:00",
+    "collected_at": "2026-12-29T23:38:23.307872+00:00",
     "origin": "rss"
   },
   {
@@ -4772,7 +5408,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-27T15:30:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.755579+00:00",
+    "collected_at": "2026-12-29T23:38:17.082158+00:00",
     "origin": "google_news"
   },
   {
@@ -4880,7 +5516,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-27T13:34:38+00:00",
-    "collected_at": "2026-12-29T18:00:23.914754+00:00",
+    "collected_at": "2026-12-29T23:38:15.302598+00:00",
     "origin": "rss"
   },
   {
@@ -4892,7 +5528,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-27T13:01:23+00:00",
-    "collected_at": "2026-12-29T18:00:24.560494+00:00",
+    "collected_at": "2026-12-29T23:38:16.066345+00:00",
     "origin": "google_news"
   },
   {
@@ -5076,15 +5712,15 @@
     "origin": "google_news"
   },
   {
-    "id": "c34974a9cc0e924470e8e903",
-    "title": "New Front Opens in the Drive to Disempower Federal Watchdogs - The New York Times",
+    "id": "f30f55f3a261734324219327",
+    "title": "Trump Officials Advance Effort to Disempower Inspectors General - The New York Times",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaG9UbEM2VVBoUXBfc0k1WWlndnMzSmhHc3JaUzkyLVJ6OEYtcHVlYnBhNUUtQnNXSW9RYmdRb3I0UGJVeWxIMFlvTGs4d1I1bmxVc0JLYVJldHV1TlRvS0tYNHU2UElzX2hUV1Y4RDN2NktUcGRsckdRWE40RFd1ekRVNUFwaGU2aVE?oc=5",
-    "summary": "New Front Opens in the Drive to Disempower Federal Watchdogs The New York Times",
+    "summary": "Trump Officials Advance Effort to Disempower Inspectors General The New York Times",
     "source": "The New York Times",
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-27T10:01:20+00:00",
-    "collected_at": "2026-12-29T18:00:24.556770+00:00",
+    "collected_at": "2026-12-29T23:38:16.064609+00:00",
     "origin": "google_news"
   },
   {
@@ -5132,7 +5768,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-27T09:22:35+00:00",
-    "collected_at": "2026-12-29T18:00:33.616435+00:00",
+    "collected_at": "2026-12-29T23:38:24.292454+00:00",
     "origin": "google_news"
   },
   {
@@ -5144,7 +5780,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-27T09:20:46+00:00",
-    "collected_at": "2026-12-29T18:00:38.300475+00:00",
+    "collected_at": "2026-12-29T23:38:27.982916+00:00",
     "origin": "google_news"
   },
   {
@@ -5216,7 +5852,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-27T09:10:17+00:00",
-    "collected_at": "2026-12-29T18:00:33.626636+00:00",
+    "collected_at": "2026-12-29T23:38:24.299052+00:00",
     "origin": "google_news"
   },
   {
@@ -5228,7 +5864,7 @@
     "category_hint": "Business & Economy",
     "priority": 7,
     "published_at": "2026-12-27T08:58:00+00:00",
-    "collected_at": "2026-12-29T18:00:30.562520+00:00",
+    "collected_at": "2026-12-29T23:38:21.200651+00:00",
     "origin": "google_news"
   },
   {
@@ -5264,7 +5900,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-27T08:33:11+00:00",
-    "collected_at": "2026-12-29T18:00:23.915196+00:00",
+    "collected_at": "2026-12-29T23:38:15.302845+00:00",
     "origin": "rss"
   },
   {
@@ -5336,7 +5972,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-27T07:36:04+00:00",
-    "collected_at": "2026-12-29T18:00:32.404038+00:00",
+    "collected_at": "2026-12-29T23:38:23.308026+00:00",
     "origin": "rss"
   },
   {
@@ -5396,7 +6032,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-27T07:22:19+00:00",
-    "collected_at": "2026-12-29T18:00:33.627943+00:00",
+    "collected_at": "2026-12-29T23:38:24.299859+00:00",
     "origin": "google_news"
   },
   {
@@ -5432,7 +6068,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-27T07:18:28+00:00",
-    "collected_at": "2026-12-29T18:00:33.619564+00:00",
+    "collected_at": "2026-12-29T23:38:24.294640+00:00",
     "origin": "google_news"
   },
   {
@@ -5444,7 +6080,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-27T07:14:59+00:00",
-    "collected_at": "2026-12-29T18:00:33.615729+00:00",
+    "collected_at": "2026-12-29T23:38:24.292208+00:00",
     "origin": "google_news"
   },
   {
@@ -5492,7 +6128,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-27T05:33:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.323190+00:00",
+    "collected_at": "2026-12-29T23:38:22.893579+00:00",
     "origin": "google_news"
   },
   {
@@ -5600,7 +6236,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-27T00:43:01+00:00",
-    "collected_at": "2026-12-29T18:00:24.559092+00:00",
+    "collected_at": "2026-12-29T23:38:16.062751+00:00",
     "origin": "google_news"
   },
   {
@@ -5648,7 +6284,7 @@
     "category_hint": "Top News",
     "priority": 8,
     "published_at": "2026-12-27T00:03:03+00:00",
-    "collected_at": "2026-12-29T18:00:23.917380+00:00",
+    "collected_at": "2026-12-29T23:38:15.304331+00:00",
     "origin": "rss"
   },
   {
@@ -6068,7 +6704,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-26T16:57:16+00:00",
-    "collected_at": "2026-12-29T18:00:33.628293+00:00",
+    "collected_at": "2026-12-29T23:38:24.300144+00:00",
     "origin": "google_news"
   },
   {
@@ -6128,7 +6764,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-26T16:34:51+00:00",
-    "collected_at": "2026-12-29T18:00:32.404474+00:00",
+    "collected_at": "2026-12-29T23:38:23.308307+00:00",
     "origin": "rss"
   },
   {
@@ -6188,7 +6824,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-26T15:51:34+00:00",
-    "collected_at": "2026-12-29T18:00:33.622905+00:00",
+    "collected_at": "2026-12-29T23:38:24.296769+00:00",
     "origin": "google_news"
   },
   {
@@ -6248,7 +6884,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-26T15:13:28+00:00",
-    "collected_at": "2026-12-29T18:00:25.761749+00:00",
+    "collected_at": "2026-12-29T23:38:17.088229+00:00",
     "origin": "google_news"
   },
   {
@@ -6356,7 +6992,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-26T14:00:00+00:00",
-    "collected_at": "2026-12-29T01:54:06.153014+00:00",
+    "collected_at": "2026-12-29T23:38:23.797547+00:00",
     "origin": "google_news"
   },
   {
@@ -6668,7 +7304,7 @@
     "category_hint": "Top News",
     "priority": 9,
     "published_at": "2026-12-26T10:01:41+00:00",
-    "collected_at": "2026-12-29T09:35:54.169452+00:00",
+    "collected_at": "2026-12-29T23:38:16.063992+00:00",
     "origin": "google_news"
   },
   {
@@ -6728,7 +7364,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-26T09:29:57+00:00",
-    "collected_at": "2026-12-29T18:00:33.620224+00:00",
+    "collected_at": "2026-12-29T23:38:24.294832+00:00",
     "origin": "google_news"
   },
   {
@@ -6776,7 +7412,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-26T09:07:43+00:00",
-    "collected_at": "2026-12-29T18:00:38.299624+00:00",
+    "collected_at": "2026-12-29T23:38:27.982378+00:00",
     "origin": "google_news"
   },
   {
@@ -6812,7 +7448,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-26T07:43:55+00:00",
-    "collected_at": "2026-12-29T18:00:33.618902+00:00",
+    "collected_at": "2026-12-29T23:38:24.294444+00:00",
     "origin": "google_news"
   },
   {
@@ -6824,7 +7460,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-26T07:27:51+00:00",
-    "collected_at": "2026-12-29T18:00:32.405460+00:00",
+    "collected_at": "2026-12-29T23:38:23.308928+00:00",
     "origin": "rss"
   },
   {
@@ -6884,7 +7520,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-26T07:09:00+00:00",
-    "collected_at": "2026-12-29T18:00:33.616766+00:00",
+    "collected_at": "2026-12-29T23:38:24.293203+00:00",
     "origin": "google_news"
   },
   {
@@ -7028,7 +7664,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-26T00:15:05+00:00",
-    "collected_at": "2026-12-29T18:00:33.622594+00:00",
+    "collected_at": "2026-12-29T23:38:24.296355+00:00",
     "origin": "google_news"
   },
   {
@@ -7520,7 +8156,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-25T15:19:36+00:00",
-    "collected_at": "2026-12-29T18:00:32.404811+00:00",
+    "collected_at": "2026-12-29T23:38:23.308552+00:00",
     "origin": "rss"
   },
   {
@@ -8072,7 +8708,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-25T05:40:11+00:00",
-    "collected_at": "2026-12-29T18:00:33.619886+00:00",
+    "collected_at": "2026-12-29T23:38:24.295026+00:00",
     "origin": "google_news"
   },
   {
@@ -8408,7 +9044,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-24T22:23:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.759645+00:00",
+    "collected_at": "2026-12-29T23:38:17.084334+00:00",
     "origin": "google_news"
   },
   {
@@ -8924,7 +9560,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-24T17:47:46+00:00",
-    "collected_at": "2026-12-29T18:00:34.845401+00:00",
+    "collected_at": "2026-12-29T23:38:25.296882+00:00",
     "origin": "google_news"
   },
   {
@@ -8984,7 +9620,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-24T17:30:09+00:00",
-    "collected_at": "2026-12-29T18:00:29.097842+00:00",
+    "collected_at": "2026-12-29T23:38:20.036946+00:00",
     "origin": "google_news"
   },
   {
@@ -9416,7 +10052,7 @@
     "category_hint": "Good News",
     "priority": 7,
     "published_at": "2026-12-24T13:07:54+00:00",
-    "collected_at": "2026-12-29T18:00:33.616102+00:00",
+    "collected_at": "2026-12-29T23:38:24.293833+00:00",
     "origin": "google_news"
   },
   {
@@ -9572,7 +10208,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-24T12:00:01+00:00",
-    "collected_at": "2026-12-26T03:00:10.200965+00:00",
+    "collected_at": "2026-12-29T23:38:17.085190+00:00",
     "origin": "google_news"
   },
   {
@@ -9980,7 +10616,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-24T08:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:34.845046+00:00",
+    "collected_at": "2026-12-29T23:38:25.296651+00:00",
     "origin": "google_news"
   },
   {
@@ -10328,7 +10964,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-24T03:00:39+00:00",
-    "collected_at": "2026-12-29T18:00:32.405880+00:00",
+    "collected_at": "2026-12-29T23:38:23.309170+00:00",
     "origin": "rss"
   },
   {
@@ -10364,7 +11000,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-24T02:55:14+00:00",
-    "collected_at": "2026-12-29T18:00:34.847953+00:00",
+    "collected_at": "2026-12-29T23:38:25.297986+00:00",
     "origin": "google_news"
   },
   {
@@ -10544,7 +11180,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-24T00:09:06+00:00",
-    "collected_at": "2026-12-29T18:00:32.405036+00:00",
+    "collected_at": "2026-12-29T23:38:23.308679+00:00",
     "origin": "rss"
   },
   {
@@ -10964,7 +11600,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-23T21:01:51+00:00",
-    "collected_at": "2026-12-29T18:00:29.091888+00:00",
+    "collected_at": "2026-12-29T23:38:20.034321+00:00",
     "origin": "google_news"
   },
   {
@@ -11444,7 +12080,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-23T17:53:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.405669+00:00",
+    "collected_at": "2026-12-29T23:38:23.309048+00:00",
     "origin": "rss"
   },
   {
@@ -11732,7 +12368,7 @@
     "category_hint": "Minnesota Law",
     "priority": 10,
     "published_at": "2026-12-23T16:13:35+00:00",
-    "collected_at": "2026-12-29T18:00:27.988656+00:00",
+    "collected_at": "2026-12-29T23:38:19.043718+00:00",
     "origin": "google_news"
   },
   {
@@ -12368,7 +13004,7 @@
     "category_hint": "Minnesota Law",
     "priority": 10,
     "published_at": "2026-12-23T12:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:27.988295+00:00",
+    "collected_at": "2026-12-29T23:38:19.043470+00:00",
     "origin": "google_news"
   },
   {
@@ -12548,7 +13184,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-23T11:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:25.761437+00:00",
+    "collected_at": "2026-12-29T23:38:17.088026+00:00",
     "origin": "google_news"
   },
   {
@@ -12888,6 +13524,18 @@
     "origin": "google_news"
   },
   {
+    "id": "6718723a78c8b2f6a6fe7375",
+    "title": "2026 Midterm Election Results: Senate, House and Governor Races - AP News",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5",
+    "summary": "2026 Midterm Election Results: Senate, House and Governor Races AP News",
+    "source": "AP News",
+    "category_hint": "Top News",
+    "priority": 9,
+    "published_at": "2026-12-23T08:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:16.059261+00:00",
+    "origin": "google_news"
+  },
+  {
     "id": "8c1f5649f569cc0c8f7bc4ae",
     "title": "How Is the Economy Doing Right Now? - NerdWallet",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nRU1VZTZjeXA1TTdRU1g5d1Zha0RvU1phVU1LaGIwVmN6Wk5wTk5WRG5fTHMxZUZCZkdrb0oyVk1DU1VhM05Felp2WXNmbHktdzEwSTNYOTlTWmNtMmYyMjV6RkFTYUYwSVEtRWZn?oc=5",
@@ -13112,7 +13760,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-23T04:06:40+00:00",
-    "collected_at": "2026-12-29T18:00:32.406110+00:00",
+    "collected_at": "2026-12-29T23:38:23.309304+00:00",
     "origin": "rss"
   },
   {
@@ -13184,7 +13832,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-23T02:35:21+00:00",
-    "collected_at": "2026-12-29T18:00:32.406320+00:00",
+    "collected_at": "2026-12-29T23:38:23.309448+00:00",
     "origin": "rss"
   },
   {
@@ -13436,7 +14084,7 @@
     "category_hint": "Entertainment & Culture",
     "priority": 7,
     "published_at": "2026-12-23T00:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:32.405254+00:00",
+    "collected_at": "2026-12-29T23:38:23.308806+00:00",
     "origin": "rss"
   },
   {
@@ -13472,7 +14120,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-22T23:42:24+00:00",
-    "collected_at": "2026-12-29T18:00:34.215814+00:00",
+    "collected_at": "2026-12-29T23:38:24.791723+00:00",
     "origin": "google_news"
   },
   {
@@ -13976,7 +14624,7 @@
     "category_hint": "Federal Courts",
     "priority": 10,
     "published_at": "2026-12-22T20:42:13+00:00",
-    "collected_at": "2026-12-29T18:00:26.824855+00:00",
+    "collected_at": "2026-12-29T23:38:17.950009+00:00",
     "origin": "google_news"
   },
   {
@@ -13988,7 +14636,7 @@
     "category_hint": "Federal Courts",
     "priority": 10,
     "published_at": "2026-12-22T20:34:44+00:00",
-    "collected_at": "2026-12-29T18:00:27.387694+00:00",
+    "collected_at": "2026-12-29T23:38:18.561651+00:00",
     "origin": "google_news"
   },
   {
@@ -14000,7 +14648,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-22T20:33:25+00:00",
-    "collected_at": "2026-12-29T18:00:34.220091+00:00",
+    "collected_at": "2026-12-29T23:38:24.793932+00:00",
     "origin": "google_news"
   },
   {
@@ -14096,7 +14744,7 @@
     "category_hint": "U.S. Supreme Court",
     "priority": 10,
     "published_at": "2026-12-22T20:11:09+00:00",
-    "collected_at": "2026-12-29T18:00:26.329765+00:00",
+    "collected_at": "2026-12-29T23:38:17.596081+00:00",
     "origin": "google_news"
   },
   {
@@ -14180,7 +14828,7 @@
     "category_hint": "Federal Courts",
     "priority": 10,
     "published_at": "2026-12-22T19:57:12+00:00",
-    "collected_at": "2026-12-29T18:00:26.825232+00:00",
+    "collected_at": "2026-12-29T23:38:17.950251+00:00",
     "origin": "google_news"
   },
   {
@@ -14192,7 +14840,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-22T19:56:08+00:00",
-    "collected_at": "2026-12-29T18:00:34.218731+00:00",
+    "collected_at": "2026-12-29T23:38:24.793109+00:00",
     "origin": "google_news"
   },
   {
@@ -14240,7 +14888,7 @@
     "category_hint": "Federal Courts",
     "priority": 10,
     "published_at": "2026-12-22T19:45:36+00:00",
-    "collected_at": "2026-12-29T18:00:27.389260+00:00",
+    "collected_at": "2026-12-29T23:38:18.561858+00:00",
     "origin": "google_news"
   },
   {
@@ -14252,7 +14900,7 @@
     "category_hint": "Tech & AI",
     "priority": 8,
     "published_at": "2026-12-22T19:43:10+00:00",
-    "collected_at": "2026-12-29T18:00:32.332533+00:00",
+    "collected_at": "2026-12-29T23:38:22.900018+00:00",
     "origin": "google_news"
   },
   {
@@ -14888,7 +15536,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-22T15:52:59+00:00",
-    "collected_at": "2026-12-29T18:00:34.219080+00:00",
+    "collected_at": "2026-12-29T23:38:24.793325+00:00",
     "origin": "google_news"
   },
   {
@@ -14936,7 +15584,7 @@
     "category_hint": "U.S. Supreme Court",
     "priority": 10,
     "published_at": "2026-12-22T15:38:18+00:00",
-    "collected_at": "2026-12-29T18:00:26.336359+00:00",
+    "collected_at": "2026-12-29T23:38:17.599519+00:00",
     "origin": "google_news"
   },
   {
@@ -14948,7 +15596,7 @@
     "category_hint": "Federal Courts",
     "priority": 10,
     "published_at": "2026-12-22T15:37:28+00:00",
-    "collected_at": "2026-12-29T18:00:27.390275+00:00",
+    "collected_at": "2026-12-29T23:38:18.560201+00:00",
     "origin": "google_news"
   },
   {
@@ -15164,7 +15812,7 @@
     "category_hint": "Minnesota",
     "priority": 9,
     "published_at": "2026-12-22T14:20:00+00:00",
-    "collected_at": "2026-12-28T17:48:50.881157+00:00",
+    "collected_at": "2026-12-29T23:38:17.087527+00:00",
     "origin": "google_news"
   },
   {
@@ -15764,7 +16412,7 @@
     "category_hint": "U.S. Supreme Court",
     "priority": 10,
     "published_at": "2026-12-22T09:41:05+00:00",
-    "collected_at": "2026-12-29T18:00:26.333496+00:00",
+    "collected_at": "2026-12-29T23:38:17.597939+00:00",
     "origin": "google_news"
   },
   {
@@ -15848,7 +16496,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-22T08:09:26+00:00",
-    "collected_at": "2026-12-29T18:00:34.220881+00:00",
+    "collected_at": "2026-12-29T23:38:24.794464+00:00",
     "origin": "google_news"
   },
   {
@@ -15860,7 +16508,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-22T08:09:15+00:00",
-    "collected_at": "2026-12-29T18:00:34.218400+00:00",
+    "collected_at": "2026-12-29T23:38:24.792908+00:00",
     "origin": "google_news"
   },
   {
@@ -15872,7 +16520,7 @@
     "category_hint": "Business & Economy",
     "priority": 7,
     "published_at": "2026-12-22T08:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:30.564687+00:00",
+    "collected_at": "2026-12-29T23:38:21.202262+00:00",
     "origin": "google_news"
   },
   {
@@ -16364,7 +17012,7 @@
     "category_hint": "U.S. Supreme Court",
     "priority": 10,
     "published_at": "2026-12-22T03:12:05+00:00",
-    "collected_at": "2026-12-29T18:00:26.332754+00:00",
+    "collected_at": "2026-12-29T23:38:17.597286+00:00",
     "origin": "google_news"
   },
   {
@@ -16400,7 +17048,7 @@
     "category_hint": "Federal Courts",
     "priority": 10,
     "published_at": "2026-12-22T02:59:40+00:00",
-    "collected_at": "2026-12-29T18:00:27.392291+00:00",
+    "collected_at": "2026-12-29T23:38:18.562887+00:00",
     "origin": "google_news"
   },
   {
@@ -16580,7 +17228,7 @@
     "category_hint": "Federal Courts",
     "priority": 10,
     "published_at": "2026-12-22T00:48:27+00:00",
-    "collected_at": "2026-12-29T18:00:27.393093+00:00",
+    "collected_at": "2026-12-29T23:38:18.563392+00:00",
     "origin": "google_news"
   },
   {
@@ -16592,7 +17240,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-22T00:46:36+00:00",
-    "collected_at": "2026-12-29T18:00:37.016548+00:00",
+    "collected_at": "2026-12-29T23:38:26.868137+00:00",
     "origin": "google_news"
   },
   {
@@ -17048,7 +17696,7 @@
     "category_hint": "U.S. Supreme Court",
     "priority": 10,
     "published_at": "2026-12-21T22:08:08+00:00",
-    "collected_at": "2026-12-29T18:00:26.332425+00:00",
+    "collected_at": "2026-12-29T23:38:17.597543+00:00",
     "origin": "google_news"
   },
   {
@@ -17852,7 +18500,7 @@
     "category_hint": "Employment Law",
     "priority": 10,
     "published_at": "2026-12-21T18:10:06+00:00",
-    "collected_at": "2026-12-29T18:00:29.092226+00:00",
+    "collected_at": "2026-12-29T23:38:20.034093+00:00",
     "origin": "google_news"
   },
   {
@@ -18116,7 +18764,7 @@
     "category_hint": "Minnesota Law",
     "priority": 10,
     "published_at": "2026-12-21T16:16:17+00:00",
-    "collected_at": "2026-12-29T18:00:27.998731+00:00",
+    "collected_at": "2026-12-29T23:38:19.049350+00:00",
     "origin": "google_news"
   },
   {
@@ -18500,7 +19148,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-21T13:12:53+00:00",
-    "collected_at": "2026-12-29T18:00:34.215082+00:00",
+    "collected_at": "2026-12-29T23:38:24.790760+00:00",
     "origin": "google_news"
   },
   {
@@ -19088,7 +19736,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-21T08:43:19+00:00",
-    "collected_at": "2026-12-29T18:00:35.439959+00:00",
+    "collected_at": "2026-12-29T23:38:25.810166+00:00",
     "origin": "google_news"
   },
   {
@@ -19112,7 +19760,43 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-21T08:12:47+00:00",
-    "collected_at": "2026-12-29T18:00:35.438939+00:00",
+    "collected_at": "2026-12-29T23:38:25.810696+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "f07df50113a863f817d24ec1",
+    "title": "California Wage Order 16 – Wages, Hours And Working Conditions for Construction Workers - Shouse Law Group",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zdGxJcjU2UW5qTmhmRXFhWmRaQkJpYVY3N1VKMmhJcEttVTZWQUx3aWs4dlB6VE9vQWZMOEpEN2t0TE1RcG5DN214VnpmNU5nSEM4ZTdRcWQ3c2N1V3c?oc=5",
+    "summary": "California Wage Order 16 – Wages, Hours And Working Conditions for Construction Workers Shouse Law Group",
+    "source": "Shouse Law Group",
+    "category_hint": "California Law",
+    "priority": 10,
+    "published_at": "2026-12-21T08:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:25.297351+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "31427df2c11d96b3ff5b4634",
+    "title": "California Overtime Exemptions (2026-2027): Who is Exempt - Shouse Law Group",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ2txSU1uWVdpWENEdmJOLXdWUUtXU08xVExHajNUcm1MeFY5Tm9zWkg0eHcyX1lmU05iNmNDekRQcU1OS1BtMHdkU19mdDhpTTJwak51eGpJMDlyeXZiWnpmbWZiZzNQMVhlNWxacGhDN1NwSS1ydzdxSE5ERWRBTA?oc=5",
+    "summary": "California Overtime Exemptions (2026-2027): Who is Exempt Shouse Law Group",
+    "source": "Shouse Law Group",
+    "category_hint": "California Law",
+    "priority": 10,
+    "published_at": "2026-12-21T08:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:25.298550+00:00",
+    "origin": "google_news"
+  },
+  {
+    "id": "d49a23695c4f7a778abbd759",
+    "title": "A Reminder of Changes to California Workplace Law from 2026 - California Workplace Law Blog",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1VWOVVpamIyTXpPYmpxbVlaVTZUSEJLVnBnOTdnU3N6b1prZ0ZyNTg5TXRtZFpscjlwZk5PM1N5ZEVSM0NxblR1dUdoVDFPRjBaRkVvWXZrUFdLWTN0SndwdllkZ2xPR2s4aEpBLVJuX2QxbjFielhnRWxPTnV3aEpJeG1wM2pPT2NXd2kzZTlubXVSYVpZZDV4WHNBd0JCZk9YelVYV1hWQQ?oc=5",
+    "summary": "A Reminder of Changes to California Workplace Law from 2026 California Workplace Law Blog",
+    "source": "California Workplace Law Blog",
+    "category_hint": "California Law",
+    "priority": 9,
+    "published_at": "2026-12-21T08:00:00+00:00",
+    "collected_at": "2026-12-29T23:38:28.487884+00:00",
     "origin": "google_news"
   },
   {
@@ -19137,42 +19821,6 @@
     "priority": 10,
     "published_at": "2026-12-21T08:00:00+00:00",
     "collected_at": "2026-12-29T18:00:29.091575+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "f07df50113a863f817d24ec1",
-    "title": "California Wage Order 16 – Wages, Hours And Working Conditions for Construction Workers - Shouse Law Group",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zdGxJcjU2UW5qTmhmRXFhWmRaQkJpYVY3N1VKMmhJcEttVTZWQUx3aWs4dlB6VE9vQWZMOEpEN2t0TE1RcG5DN214VnpmNU5nSEM4ZTdRcWQ3c2N1V3c?oc=5",
-    "summary": "California Wage Order 16 – Wages, Hours And Working Conditions for Construction Workers Shouse Law Group",
-    "source": "Shouse Law Group",
-    "category_hint": "California Law",
-    "priority": 10,
-    "published_at": "2026-12-21T08:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:34.852653+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "31427df2c11d96b3ff5b4634",
-    "title": "California Overtime Exemptions (2026-2027): Who is Exempt - Shouse Law Group",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ2txSU1uWVdpWENEdmJOLXdWUUtXU08xVExHajNUcm1MeFY5Tm9zWkg0eHcyX1lmU05iNmNDekRQcU1OS1BtMHdkU19mdDhpTTJwak51eGpJMDlyeXZiWnpmbWZiZzNQMVhlNWxacGhDN1NwSS1ydzdxSE5ERWRBTA?oc=5",
-    "summary": "California Overtime Exemptions (2026-2027): Who is Exempt Shouse Law Group",
-    "source": "Shouse Law Group",
-    "category_hint": "California Law",
-    "priority": 10,
-    "published_at": "2026-12-21T08:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:34.853326+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "d49a23695c4f7a778abbd759",
-    "title": "A Reminder of Changes to California Workplace Law from 2026 - California Workplace Law Blog",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1VWOVVpamIyTXpPYmpxbVlaVTZUSEJLVnBnOTdnU3N6b1prZ0ZyNTg5TXRtZFpscjlwZk5PM1N5ZEVSM0NxblR1dUdoVDFPRjBaRkVvWXZrUFdLWTN0SndwdllkZ2xPR2s4aEpBLVJuX2QxbjFielhnRWxPTnV3aEpJeG1wM2pPT2NXd2kzZTlubXVSYVpZZDV4WHNBd0JCZk9YelVYV1hWQQ?oc=5",
-    "summary": "A Reminder of Changes to California Workplace Law from 2026 California Workplace Law Blog",
-    "source": "California Workplace Law Blog",
-    "category_hint": "California Law",
-    "priority": 9,
-    "published_at": "2026-12-21T08:00:00+00:00",
-    "collected_at": "2026-12-29T18:00:38.858346+00:00",
     "origin": "google_news"
   },
   {
@@ -19808,7 +20456,7 @@
     "category_hint": "U.S. Supreme Court",
     "priority": 10,
     "published_at": "2026-12-20T23:16:33+00:00",
-    "collected_at": "2026-12-29T18:00:26.331263+00:00",
+    "collected_at": "2026-12-29T23:38:17.596659+00:00",
     "origin": "google_news"
   },
   {
@@ -19928,7 +20576,7 @@
     "category_hint": "California Law",
     "priority": 10,
     "published_at": "2026-12-20T21:39:41+00:00",
-    "collected_at": "2026-12-29T18:00:34.225044+00:00",
+    "collected_at": "2026-12-29T23:38:24.797101+00:00",
     "origin": "google_news"
   },
   {
@@ -21393,366 +22041,6 @@
     "priority": 9,
     "published_at": "2026-12-19T23:42:10+00:00",
     "collected_at": "2026-12-20T00:57:38.247085+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "67482b9bd7b3c7a148533765",
-    "title": "California Supreme Court Submits To Federal Preemption, Holds Class Action Waivers Enforceable In Employment Cases – But Not In PAGA Claims - Legal 500",
-    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNNjdMRUZqZGpBYm13ZkM1V09rcjI2cDQ2clJTRXpDZG9HdEpJd2g2RXA5bGdicUJnN25tUVdDMUlVRmptSHMxeUVqZVB4Q0ZlU2xsXzVpcUVkV2RuTFBEYnVZSm02R1dRUU5JZFJKZWlrMXlESlE3cVhzOFB0SmV0ZE1GOXoxdnBiX2RQZUthbVJYYjdjd1ZKLVJsZkFMdXR6djRUNDIyWFhCUndSQnRVSmMtWEdRVDNIQVdRaXBYOG9sUnhuWWdLUzB4bmlYeXEzR2ZtejV6dTVvM0haQ2NyY0owbUlEbC1odzQzaHJ3Z1VlSVhobm04NEFIMFBJSWlvbWhpbTJicGtPZUNiN2MtdEdjbXFEMEtlR3lnNjVYQVdhM0hkN3M5MUw2SWdPS1hmMm1LbXpwS3JWNlE4?oc=5",
-    "summary": "California Supreme Court Submits To Federal Preemption, Holds Class Action Waivers Enforceable In Employment Cases – But Not In PAGA Claims Legal 500",
-    "source": "Legal 500",
-    "category_hint": "California Law",
-    "priority": 10,
-    "published_at": "2026-12-19T23:36:49+00:00",
-    "collected_at": "2026-12-24T10:23:22.298652+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "fd1723c71f9e86e71852dbd2",
-    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-    "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-12-19T23:05:29+00:00",
-    "collected_at": "2026-12-22T01:25:22.855946+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "24956450281b448b2c34ee71",
-    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tY3RRem5TVVRiRXM2bndKbFJDZDNoODA0aF9IY1E4NWRFNTYwVVVtZnZCekh6Yk8yeWhmM25lcGJWUGFrWTVuMEx3UzJXYlRyMHJZQTEwWjhYaGs?oc=5",
-    "summary": "His stunning exam results sparked suspicions of AI cheating - then he was found dead BBC",
-    "source": "BBC",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-19T23:05:29+00:00",
-    "collected_at": "2026-12-20T13:19:17.499327+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "5035c1f10590a355ee5d0773",
-    "title": "Jenny McCarthy Says She ‘Almost Died’ After Wellness Treatment Caused Severe Diarrhea - People.com",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2lJUWZ1SnlQTGM0eXZEMi10NXp4UEQ2Mm16bG1RcVBPNXZxMVhEQ0xRa21DWHJXSHJscE1DVDBXN29PUFNiblZnYWJRb2thNmdnVUpKbTk4T3YyZG5HSEhBZUpFM0JxdXAxaTNndW9iblZNMUtDMTlBVjRUeU1wZU1JbElnZUNYMi1aeHl1TXdwY0FXOW42VkM2dXZDcjBYYUpjZnhadElZRDRlWDB3Zg?oc=5",
-    "summary": "Jenny McCarthy Says She ‘Almost Died’ After Wellness Treatment Caused Severe Diarrhea People.com",
-    "source": "People.com",
-    "category_hint": "Entertainment & Culture",
-    "priority": 7,
-    "published_at": "2026-12-19T23:02:05+00:00",
-    "collected_at": "2026-12-22T08:54:21.864258+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "e50d16ba3976b440ccf26ef3",
-    "title": "KDOL offers new way to file missed unemployment certifications during outage - KWCH",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXBlX3VTcUVMd05nT2hjXzB2MEpMTGhVZUZmZ3AwUFNTZmV3LWtYeTYtN0lDcFpxQVlrTGVQWGJQNGNkYTZSMExpNmxTT29CN25wOG1uNDBHSnkwbzN5UHpnRjN2MW9mcmltam9fY3o5SVRDdDN3VTFjVWlUVHdhbzEwdGprRnpSQ1llaHA4VzgtM1J4Sk5qYUY4TkJvdWxwRkRwQVpyYXBid9IBvgFBVV95cUxOVk4xQW9ibmE0U21ybG53cU1JSmR3SEp0d25GZzlPRkh3Mlh1eENiUnAzWkpzb0tfenhLbDNqYlRmSVdEazhvbmtQcHBxVFdyTTFmVjN2clUzS01fNmxDWkhrNmtnbW1CSkFVeFFxU0VMdXB4NGpEa1R1RU1nSW9UdENzbXNJR0RySDl2cjgybE9ua3dYUDkzazExei1BZEMxUHNNaHRmbU51N09QUTRKOGxSb2tidXRkaDJHT21n?oc=5",
-    "summary": "KDOL offers new way to file missed unemployment certifications during outage KWCH",
-    "source": "KWCH",
-    "category_hint": "Employment Law",
-    "priority": 10,
-    "published_at": "2026-12-19T23:00:00+00:00",
-    "collected_at": "2026-12-20T13:19:21.407214+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "76e79179d482aeacd8fc59d6",
-    "title": "KDOL offers new way to file missed unemployment certifications during outage - KWCH",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXBlX3VTcUVMd05nT2hjXzB2MEpMTGhVZUZmZ3AwUFNTZmV3LWtYeTYtN0lDcFpxQVlrTGVQWGJQNGNkYTZSMExpNmxTT29CN25wOG1uNDBHSnkwbzN5UHpnRjN2MW9mcmltam9fY3o5SVRDdDN3VTFjVWlUVHdhbzEwdGprRnpSQ1llaHA4VzgtM1J4Sk5qYUY4TkJvdWxwRkRwQVpyYXBidw?oc=5",
-    "summary": "KDOL offers new way to file missed unemployment certifications during outage KWCH",
-    "source": "KWCH",
-    "category_hint": "Employment Law",
-    "priority": 10,
-    "published_at": "2026-12-19T23:00:00+00:00",
-    "collected_at": "2026-12-20T00:57:41.455868+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "f41197446ca9c13d00b814d3",
-    "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
-    "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
-    "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
-    "source": "NPR Top Stories",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-19T22:31:42+00:00",
-    "collected_at": "2026-12-20T22:23:47.384469+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "3bff39d7eb0c49874e53c89e",
-    "title": "Kansas Department of Labor launches alternative way to file missed weekly certifications - KAKE",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYk1FMlBXbk5hU3NyY2R4eXJvMDhRZnRxRXVqcE9BWmxCTmNOTk9LOFYwaDlNbXNDMDBEUXRtS1ZHcmFuVFBVemVRUWdUcERNaTlFMkJzbnBTTnMtNTF6VHpmeGZtYmNqWllhQmh5QnYyd0V6MUV0UWFXX2RPNDFZczlzYjdGenpuV1hHUzA2Rl9ka3pDaHRmaFM0Y2NIYlNncEdSc285M0pJdlg3NnRLSWdXOC0wS3lodU9hSzdLYUdlNjMyMV9sTWNRZVN3X3R0SUxlWmU0U05FZkRhNVJuZER4bEs1dnliT2c0aXpXbmprZmQzbWdF?oc=5",
-    "summary": "Kansas Department of Labor launches alternative way to file missed weekly certifications KAKE",
-    "source": "KAKE",
-    "category_hint": "Employment Law",
-    "priority": 10,
-    "published_at": "2026-12-19T22:30:00+00:00",
-    "collected_at": "2026-12-20T18:22:31.550212+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "badf60e4bfb0c11f3d8c2f35",
-    "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
-    "summary": "Yemen's Houthis threaten Saudi ports after Ras Isa operation Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-19T22:28:08+00:00",
-    "collected_at": "2026-12-20T06:19:18.683506+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "ac94a1d89c50d8d87aa86990",
-    "title": "Strictly Come Dancing crowns its latest winner",
-    "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
-    "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
-    "source": "BBC Entertainment & Arts",
-    "category_hint": "Entertainment & Culture",
-    "priority": 7,
-    "published_at": "2026-12-19T21:49:01+00:00",
-    "collected_at": "2026-12-22T08:54:21.385814+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "77ac8782a2ee53a081a97dfa",
-    "title": "Mariah Carey’s Son Moroccan Is ‘Sorry’ for Cursing on Dad Nick Cannon’s Show (Exclusive) - People.com",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSUkzR0dCQzdZbG9FUWs4dFQ0YkpDalJwekdWeHVkcm5iRkR0ajJ6clRhUWJFWUlZV3ZYalBMZ3NGYklFeS1vUWNmTHY1UXBvQjdpWVluZ3hQLUE0QkE5b1QzMlRQakd0ZGRmOGk2VkU1QU1BY0d1cXJHTUdHa0dMb05OMUgxSDB4bkhJQ281QURmYzlaZEpxT01lU24tUS1COENDRTJ6REFwZ2s0bWZLR3VIYXowVmh5bTlCZzZsbw?oc=5",
-    "summary": "Mariah Carey’s Son Moroccan Is ‘Sorry’ for Cursing on Dad Nick Cannon’s Show (Exclusive) People.com",
-    "source": "People.com",
-    "category_hint": "Entertainment & Culture",
-    "priority": 7,
-    "published_at": "2026-12-19T21:30:00+00:00",
-    "collected_at": "2026-12-21T02:04:32.761569+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "e45fcfbf7e07cd4e64b84549",
-    "title": "Meghan Markle Praises Leona Lewis’ Christmas Song — and the Singer Reacts - People.com",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdWVwNVRydVk0aTVtbkFPZGZfZXVZOVRwMWxnb2lpVWhPdnZqeUx5a0t0Z0VkRkZwMFNDVWNRQUx6clptTFdseFF2ajVRbzZHQzIwd1JRSV90Q1AtYzF1eExUY3ZZT19ocjdtLVBucGQ5LTFDUGdNdkJBR3IyVkJNU0VGajc5Snh0cVdZWVlDZ3N2bDF2?oc=5",
-    "summary": "Meghan Markle Praises Leona Lewis’ Christmas Song — and the Singer Reacts People.com",
-    "source": "People.com",
-    "category_hint": "Entertainment & Culture",
-    "priority": 7,
-    "published_at": "2026-12-19T21:16:06+00:00",
-    "collected_at": "2026-12-20T06:19:26.325200+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "08c770876f25ed4edd17126f",
-    "title": "Trump says he wants group probing alleged China interference to work longer - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnRXX3FaV3RQN0R2VE5IOEtRSzFPQUpnenI4NWI1S253XzE1R3lMVWRxbTB6LU03NEkxYklBREJZRWtoY0xGUUoyMVJCXzJGdV9DRlIyMVR2SnF6NTZyd0pkazV3Mk9sY1NNbGtlaVI4M2tVM1J0RWlVQkxzdEJjYks5cHREMXl5c19GVzh5TWI0M3JMenhvaG8wYnZwM0hROHVUQkI3aC0xV3NPSEdDUXlYX1c?oc=5",
-    "summary": "Trump says he wants group probing alleged China interference to work longer Reuters",
-    "source": "Reuters",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-19T21:13:06+00:00",
-    "collected_at": "2026-12-20T13:19:17.501667+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "8fcdbb0b45135523fc51d1fa",
-    "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands - NPR",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaa1lCdGpIZDdhZGhWWHZ4djROZTdSeHFkb0tfQzlxQXRxb3Y5WGxJYnI3QVE3cUc1dU1iSm1ta01WeW9DM3VTbnQ4WDV4V28tZDhaS21FRVU1bWJvOGQ5ZEdZU09jVzJMSzQ3elBrV2pNVnNwd1dtT1dKaTVUQQ?oc=5",
-    "summary": "Rubio says Somali refugees are a 'threat,' moves to deport thousands NPR",
-    "source": "NPR",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-19T21:00:36+00:00",
-    "collected_at": "2026-12-23T02:20:35.770951+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "b5f89f9754c52230cbddb4f8",
-    "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-    "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-    "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
-    "source": "NPR Top Stories",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-19T21:00:36+00:00",
-    "collected_at": "2026-12-20T13:19:15.954169+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "899d48bc2d239fc90a886016",
-    "title": "Tuberculosis cases confirmed at Appleton immigration prison - MPR News",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVXg0SnJrUzZzaDlfbTBhbU9rckZDVm1YRjVqYk5ZdFdMWVQ0Sk5QMWYxbmN6ZlBKMXVqVFRzb1lzakNlVUlDYUhCRWxuS3FlNzRDUGgwTll1am04Z1BET1pTZWNXVDZNejhjcmhwSVNQYXRoanhLc0lxWkdNX2tNZkNxQkU0T1NMWkJXUGFPdlpnZFc2aFBPb0ZZYTlXcHhQX0E?oc=5",
-    "summary": "Tuberculosis cases confirmed at Appleton immigration prison MPR News",
-    "source": "MPR News",
-    "category_hint": "Minnesota",
-    "priority": 9,
-    "published_at": "2026-12-19T20:23:11+00:00",
-    "collected_at": "2026-12-22T08:54:15.488474+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "8121982ef955b31569187bd2",
-    "title": "Alyssa Milano Shares ‘No Makeup, No Filter’ Selfie: ‘This Is 54’ - People.com",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZERoVlk4VTlxTDltYU9jWXpRMkRUYTAwNWpYb3ZJbGs1YXlaMmhidzliU3JEYldsdFNXWVRGV204NTR3VlFoRmlER3h3T3hfUy1XeW0tZWFrUktKblN2NWRIR3JIV1RaZlhBZFUxd3prX1l6Q3ItS1pILWt0cHVqUUFWaFJpNmp6ZGcwWEFqNA?oc=5",
-    "summary": "Alyssa Milano Shares ‘No Makeup, No Filter’ Selfie: ‘This Is 54’ People.com",
-    "source": "People.com",
-    "category_hint": "Entertainment & Culture",
-    "priority": 7,
-    "published_at": "2026-12-19T19:38:45+00:00",
-    "collected_at": "2026-12-22T01:25:31.067687+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "ffc959aa562797bbf97c19a7",
-    "title": "Holiday worker safety: OSHA has resources for supply chain industries - Safety+Health Magazine",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN0JNM0diVmx4NlZJbFc5dHpEbnJvREt1WUV5M2tGRGNFUW5oNndrNTM1bmF3UmpVeU5GdVRpREpRTEt2bGRabGJBRmRySVM2VnROVTFfd0RIckxuS2twV0Z1NVdyYWhReDFmNTQ2cjRPek5tS3RGdTNfOFlHaUlhTTBNZHZ1QWp2enJGNHd3eFRFbVF1eUNndzZHUU5YWHZtQU82TDh3ZzBGcGt0akE?oc=5",
-    "summary": "Holiday worker safety: OSHA has resources for supply chain industries Safety+Health Magazine",
-    "source": "Safety+Health Magazine",
-    "category_hint": "Employment Law",
-    "priority": 10,
-    "published_at": "2026-12-19T19:37:31+00:00",
-    "collected_at": "2026-12-21T08:54:16.078101+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "565e61e96676b6c568fcc304",
-    "title": "Tina Smith: As I leave office, I’ve been reflecting on the Minnesota way - Star Tribune",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWJwNnlHbExnVTRnM0VEV3NzSU9aZDA0Z2s0NXJleUV4V1BoRGlHUVhaYXFlTVU1NjVKR2pSWVBrOXlwVXY3YVNtZWNtZklGSG5rX0V0LTZ4YXVmUDdzbF80bWRYUFdtLTZzS1VmRDhlUnpVeTlUV25hZXdpYXFVSVhPdkpYdkF1?oc=5",
-    "summary": "Tina Smith: As I leave office, I’ve been reflecting on the Minnesota way Star Tribune",
-    "source": "Star Tribune",
-    "category_hint": "Minnesota",
-    "priority": 9,
-    "published_at": "2026-12-19T19:30:00+00:00",
-    "collected_at": "2026-12-21T08:54:12.493825+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "37b8b61b6d01bcc5b8d6916a",
-    "title": "Opinion | The Minnesota of yore is gone. Where do we find our Christmas magic now? - Star Tribune",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ3hJekhZNjhGbExWZGZhcWhPa3NWdHVjc1VWb00wNUdUWUJ3b2VIUzg4WFNjTFllTjNINC1OaWNxNHJ0ZnhjOW15Rkd5dXRZOG8ySXV4d090SDRtbTFiYzlnYy1WMWhkb05uQllLN0lmSF82UWN4amJKOW5GYzlVWk1LdUpPNmU3czBNaXBn?oc=5",
-    "summary": "Opinion | The Minnesota of yore is gone. Where do we find our Christmas magic now? Star Tribune",
-    "source": "Star Tribune",
-    "category_hint": "Minnesota",
-    "priority": 9,
-    "published_at": "2026-12-19T19:29:00+00:00",
-    "collected_at": "2026-12-21T08:54:12.494921+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "4d044b32ffbec2f4fd37196f",
-    "title": "Carrow Road in stadium-wide tribute to Norwich City coach Clement - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vX1NEVE1VN2V0bXZ4TDNwZXZIaVRZbW9Vb0pORHpENzBSOE5FTVBRNnY1VHNmQmdPaGhzX04zRHdTOV9UMXdadEJPV3htdlIwN28xYURrRnhSOVE?oc=5",
-    "summary": "Carrow Road in stadium-wide tribute to Norwich City coach Clement BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-12-19T19:16:53+00:00",
-    "collected_at": "2026-12-23T09:59:29.761393+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "21e0dcf416fb40d8e95f26e7",
-    "title": "Council asks for government help with investment debt - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QT1h1S1F6TnNLaHEzREVzbmNCY2ZUclFxM0o5MkVYUVZFU3owUC0wc3hOYjY1SUd6bUMwMnY5eWtWY1BTaFpUc3lJaGg3QUhURGtQSFZ5OVgtb00?oc=5",
-    "summary": "Council asks for government help with investment debt BBC",
-    "source": "BBC",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-19T19:13:33+00:00",
-    "collected_at": "2026-12-20T22:23:49.049886+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "eb831b2975a3af81ef46ed5a",
-    "title": "25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal - The Hollywood Reporter",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORmd3ck55N2tzYXE5S3lpMmM4QjRKVWpFdUZraXNjX2w5bzB3MC1KbUZxV0hhYzFKZ3JISWpXUFN1Y1FlbjlZMEtVemg4eHgySHZnN0lSQVg0LUR6bF9IWGN2aWFjOWhJRTNDelVhYXFweXJGMjFmNzh0U3BDaERoZXJLeEY3VnBxbnhEd1l1RkZiYjZCQjB6YlRac2ozOFBO?oc=5",
-    "summary": "25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal The Hollywood Reporter",
-    "source": "The Hollywood Reporter",
-    "category_hint": "Entertainment & Culture",
-    "priority": 7,
-    "published_at": "2026-12-19T19:12:47+00:00",
-    "collected_at": "2026-12-21T18:57:36.549242+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "d478abd2c483b87dd1d811c5",
-    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-    "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-    "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-12-19T19:12:38+00:00",
-    "collected_at": "2026-12-21T02:04:23.659669+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "4e84de826bad75b440fa7b95",
-    "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-    "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-    "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-    "source": "BBC World",
-    "category_hint": "Top News",
-    "priority": 8,
-    "published_at": "2026-12-19T19:07:20+00:00",
-    "collected_at": "2026-12-20T13:19:16.182986+00:00",
-    "origin": "rss"
-  },
-  {
-    "id": "45d38fde95c2b4912936d189",
-    "title": "Serbia seeks international help to investigate blasts at an explosives factory - AP News",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5",
-    "summary": "Serbia seeks international help to investigate blasts at an explosives factory AP News",
-    "source": "AP News",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-19T19:04:00+00:00",
-    "collected_at": "2026-12-21T02:04:25.042869+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "171d1e76384de5cd67b57cf8",
-    "title": "Her district is mostly White. She represents the future of Black political power. - The Washington Post",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYjRFeUpGSENReHVISmhiRk1pWThTSUZWMVhUdGNKMS1Wc2xGYURhOG82QkFFNDhac21RQTBsOFpnbHN5NTd6NmNxblFJTXgtSUpsbWx6SEF4b0ZHRWR5Tzc3bXhhdWpaSjBRcVlTckZkY29XWVFxVUNiNWhiV1RvR2VtUnpKcmNXNENjYmUwSktwM29DazNlcVA0QUplSENTSDl2cHEwSXlEYy1tN1dWekdTeVJyU0xVSlZ1Z0s5V1VrUQ?oc=5",
-    "summary": "Her district is mostly White. She represents the future of Black political power. The Washington Post",
-    "source": "The Washington Post",
-    "category_hint": "Top News",
-    "priority": 9,
-    "published_at": "2026-12-19T19:00:00+00:00",
-    "collected_at": "2026-12-22T08:54:14.503372+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "5cdb78f45fca24b2547aa89e",
-    "title": "Carey Hart Gets Massive N.Y.C.-Themed Skull Tattoo with His and Pink’s Kids’ Names amid Divorce - People.com",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX2N3bDF5MndYS1hQbE5Nb3Rjc19YR3NIWWx4TDFlQ1NQMEdhTE9hVzNORllDLWdCbU1jc3RSWmhyVkZLdGxRME1fMk1RN2ltRlNEcmYzaXRYUVJ2MzlsY1VfNmxWVWNuUE9UQ092aDZxcE96RUdxV0JldW1jcjhKMnA3Tk5WakpQTTNJT0dPOG5VN2dac1pDbVdGZzdoemk0S2hTb3hrQXlMa19L?oc=5",
-    "summary": "Carey Hart Gets Massive N.Y.C.-Themed Skull Tattoo with His and Pink’s Kids’ Names amid Divorce People.com",
-    "source": "People.com",
-    "category_hint": "Entertainment & Culture",
-    "priority": 7,
-    "published_at": "2026-12-19T18:40:00+00:00",
-    "collected_at": "2026-12-21T08:54:19.865311+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "fb611b953c360a1462bdaddc",
-    "title": "Ninth Circuit upholds controversial California law restricting employment arbitration - Norton Rose Fulbright",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLWM4cUlEM0dROTZLblVXb2x1ekkxcXVjanRJcG5wMmtacG9OTUVTbXJkM1d4WXdybnZHczJFS0picTgwNTNKOHBXUFQzWWVmUnJYcUE1cXlncHpZd0ppLWthcEpxbzUtS1pqZy13cml2NWhTQ2xJSVBtdEpZWFdjWjJNU0EyTF9Ia3dWel9DTjlHRnB3WHYxLVo1SFE3ZEMzZmFIa2plQVpiTVc3ZlBYQlc5bEJ4Q1dUT0x5djZYTGFkUEJvOUM0NzRGckhOeVhtLVBYQUczMkY3Vk52WkoyVi1GR3BTT0hTWlE?oc=5",
-    "summary": "Ninth Circuit upholds controversial California law restricting employment arbitration Norton Rose Fulbright",
-    "source": "Norton Rose Fulbright",
-    "category_hint": "Federal Courts",
-    "priority": 10,
-    "published_at": "2026-12-19T18:35:41+00:00",
-    "collected_at": "2026-12-29T18:00:27.387342+00:00",
-    "origin": "google_news"
-  },
-  {
-    "id": "b330c00a0306cfdabcde4eff",
-    "title": "Three dead in house fire in Londonderry - BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sSVppVGtGa1M1bUp3TXBLLWdCaTMtVmhjWUpmaDVvSWVpaWxOWDhDY3p6SFZ2aS16UkloaG4xZi1YLWVwMjZOT0FsVmp5UlgwY19LNTc2aXRLekk?oc=5",
-    "summary": "Three dead in house fire in Londonderry BBC",
-    "source": "BBC",
-    "category_hint": "Good News",
-    "priority": 7,
-    "published_at": "2026-12-19T18:27:37+00:00",
-    "collected_at": "2026-12-24T02:38:42.334680+00:00",
     "origin": "google_news"
   }
 ]
